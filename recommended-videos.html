@@ -6,75 +6,75 @@
 <meta charset="UTF-8">
 
 <meta
-  name="viewport"
-  content="width=device-width, initial-scale=1.0">
+ name="viewport"
+ content="width=device-width, initial-scale=1.0">
 
 <meta
-  name="referrer"
-  content="strict-origin-when-cross-origin">
+ name="referrer"
+ content="strict-origin-when-cross-origin">
 
 <title>Recommended Videos</title>
 
 <style>
 
 * {
-  box-sizing: border-box;
+ box-sizing: border-box;
 }
 
 html,
 body {
-  margin: 0;
-  padding: 0;
-  font-family: Arial, Helvetica, sans-serif;
-  background: #eeeeee;
+ margin: 0;
+ padding: 0;
+ font-family: Arial, Helvetica, sans-serif;
+ background: #eeeeee;
 }
 
 body {
-  padding: 24px;
+ padding: 24px;
 }
 
 
 /* =========================================
-   MAIN RECOMMENDED VIDEOS SCREEN
+ MAIN RECOMMENDED VIDEOS SCREEN
 ========================================= */
 
-.title {
- margin: 0 0 20px;
+.activity {
+ width: 100%;
+ max-width: 1200px;
+ margin: 0 auto;
 
- color: #ffffff;
+ display: flex;
+ align-items: stretch;
 
- font-family: Arial, Helvetica, sans-serif;
- font-size: 34px;
- font-weight: 400;
- line-height: 1.15;
- letter-spacing: 0;
- text-transform: uppercase;
+ padding: 24px;
+
+ background: #eeeeee;
 }
 
 
 /* LEFT ICON */
 
 .icon-area {
-  width: 220px;
-  min-width: 220px;
+ width: 220px;
+ min-width: 220px;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
 
-  padding: 25px;
+ padding: 25px;
 
-  border-right: 5px solid #f47721;
+ border-right: 5px solid #f47721;
 }
 
 
 .video-icon {
-  width: 155px;
-  height: 155px;
+ width: 155px;
+ height: 155px;
 
-  object-fit: contain;
+ object-fit: contain;
 
-  display: block;
+ display: block;
 }
 
 
@@ -90,6 +90,9 @@ body {
  background: #005b3b;
 }
 
+
+/* TITLE */
+
 .title {
  margin: 0 0 20px;
 
@@ -103,212 +106,213 @@ body {
 }
 
 
+/* INTRO */
 
 .intro {
-  margin: 0 0 25px;
+ margin: 0 0 25px;
 
-  color: #ffffff;
+ color: #ffffff;
 
-  font-size: 19px;
-  line-height: 1.45;
+ font-size: 19px;
+ line-height: 1.45;
 }
 
 
 /* VIDEO OPTIONS */
 
 .video-options {
-  display: grid;
+ display: grid;
 
-  grid-template-columns: 1fr 1fr;
+ grid-template-columns: 1fr 1fr;
 
-  gap: 18px;
+ gap: 18px;
 }
 
 
 .video-button {
-  width: 100%;
+ width: 100%;
 
-  min-height: 90px;
+ min-height: 90px;
 
-  padding: 18px 20px;
+ padding: 18px 20px;
 
-  border: none;
+ border: none;
 
-  background: #b7ddd5;
-  color: #17352d;
+ background: #b7ddd5;
+ color: #17352d;
 
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
 
-  gap: 18px;
+ gap: 18px;
 
-  text-align: left;
+ text-align: left;
 
-  cursor: pointer;
+ cursor: pointer;
 }
 
 
 .video-button:hover {
-  background: #c9e7e0;
+ background: #c9e7e0;
 }
 
 
 .video-button:focus {
-  outline: 4px solid #f47721;
-  outline-offset: 3px;
+ outline: 4px solid #f47721;
+ outline-offset: 3px;
 }
 
 
 .video-name {
-  font-size: 18px;
-  line-height: 1.35;
+ font-size: 18px;
+ line-height: 1.35;
 }
 
 
 .play-symbol {
-  width: 46px;
-  height: 46px;
+ width: 46px;
+ height: 46px;
 
-  flex: 0 0 46px;
+ flex: 0 0 46px;
 
-  border-radius: 50%;
+ border-radius: 50%;
 
-  background: rgba(0,91,59,0.10);
-  color: #005b3b;
+ background: rgba(0,91,59,0.10);
+ color: #005b3b;
 
-  display: flex;
-  align-items: center;
-  justify-content: center;
+ display: flex;
+ align-items: center;
+ justify-content: center;
 
-  font-size: 25px;
+ font-size: 25px;
 
-  padding-left: 3px;
+ padding-left: 3px;
 }
 
 
 /* =========================================
-   FULL VIDEO PAGE
+ FULL VIDEO PAGE
 ========================================= */
 
 .video-page {
-  width: 100%;
+ width: 100%;
+ max-width: 1100px;
 
-  max-width: 1100px;
+ margin: 0 auto;
 
-  margin: 0 auto;
+ padding: 28px;
 
-  padding: 28px;
-
-  background: #ffffff;
+ background: #ffffff;
 }
 
 
 .video-heading {
-  margin: 0 0 25px;
+ margin: 0 0 25px;
 
-  padding: 10px 14px;
+ padding: 10px 14px;
 
-  border: 3px solid #acd49d;
+ border: 3px solid #acd49d;
 
-  color: #18583c;
+ color: #18583c;
 
-  font-size: 32px;
-  line-height: 1.2;
+ font-size: 32px;
+ font-weight: 400;
+ line-height: 1.2;
 }
 
 
-/* SMALLER VIDEO SO EVERYTHING FITS */
+/* VIDEO */
 
 .video-container {
-  position: relative;
+ position: relative;
 
-  width: 75%;
-  max-width: 760px;
+ width: 75%;
+ max-width: 760px;
 
-  aspect-ratio: 16 / 9;
+ aspect-ratio: 16 / 9;
 
-  margin: 0 auto;
+ margin: 0 auto;
 
-  background: #000000;
+ background: #000000;
 }
 
 
 .video-container iframe {
-  position: absolute;
+ position: absolute;
 
-  inset: 0;
+ inset: 0;
 
-  width: 100%;
-  height: 100%;
+ width: 100%;
+ height: 100%;
 
-  border: 0;
+ border: 0;
 }
 
 
 /* SOURCE */
 
 .source {
-  width: 75%;
-  max-width: 760px;
+ width: 75%;
+ max-width: 760px;
 
-  margin: 15px auto 0;
+ margin: 15px auto 0;
 
-  text-align: right;
+ text-align: right;
 
-  color: #18583c;
+ color: #18583c;
 
-  font-size: 17px;
+ font-size: 17px;
 }
 
 
 /* FALLBACK */
 
 .fallback {
-  width: 75%;
-  max-width: 760px;
+ width: 75%;
+ max-width: 760px;
 
-  margin: 8px auto 0;
+ margin: 8px auto 0;
 
-  text-align: right;
+ text-align: right;
 
-  color: #555555;
+ color: #555555;
 
-  font-size: 14px;
+ font-size: 14px;
 }
 
 
 .fallback a {
-  color: #ef762f;
+ color: #ef762f;
 }
 
 
 /* CLOSE */
 
 .close-area {
-  margin-top: 22px;
+ margin-top: 22px;
 
-  text-align: center;
+ text-align: center;
 }
 
 
 .close-button {
-  padding: 13px 38px;
+ padding: 13px 38px;
 
-  border: none;
+ border: none;
 
-  background: #ef762f;
+ background: #ef762f;
 
-  color: #ffffff;
+ color: #ffffff;
 
-  font-size: 19px;
+ font-size: 19px;
 
-  cursor: pointer;
+ cursor: pointer;
 }
 
 
 .close-button:hover {
-  background: #d85e1d;
+ background: #d85e1d;
 }
 
 
@@ -316,44 +320,43 @@ body {
 
 @media (max-width: 800px) {
 
-  body {
-    padding: 10px;
-  }
+ body {
+  padding: 10px;
+ }
 
-  .activity {
-    flex-direction: column;
-  }
+ .activity {
+  flex-direction: column;
+ }
 
-  .icon-area {
-    width: 100%;
-    min-width: 0;
+ .icon-area {
+  width: 100%;
+  min-width: 0;
 
-    min-height: 170px;
+  min-height: 170px;
 
-    border-right: none;
+  border-right: none;
+  border-bottom: 5px solid #f47721;
+ }
 
-    border-bottom: 5px solid #f47721;
-  }
+ .video-icon {
+  width: 130px;
+  height: 130px;
+ }
 
-  .video-icon {
-    width: 130px;
-    height: 130px;
-  }
+ .green-panel {
+  margin-left: 0;
+  margin-top: 15px;
+ }
 
-  .green-panel {
-    margin-left: 0;
-    margin-top: 15px;
-  }
+ .video-options {
+  grid-template-columns: 1fr;
+ }
 
-  .video-options {
-    grid-template-columns: 1fr;
-  }
-
-  .video-container,
-  .source,
-  .fallback {
-    width: 100%;
-  }
+ .video-container,
+ .source,
+ .fallback {
+  width: 100%;
+ }
 
 }
 
@@ -366,323 +369,136 @@ body {
 
 
 <!-- ==========================================
-     MAIN SCREEN
+ MAIN SCREEN
 ========================================== -->
 
 <div
-  class="activity"
-  id="mainScreen">
+ class="activity"
+ id="mainScreen">
 
 
-  <!-- VIDEO ICON -->
+ <!-- VIDEO ICON -->
 
-  <div class="icon-area">
+ <div class="icon-area">
 
-    <img
-      src="video-play-icon.png"
-      alt="Recommended videos"
-      class="video-icon">
+  <img
+   src="video-play-icon.png"
+   alt="Recommended videos"
+   class="video-icon">
+
+ </div>
+
+
+ <!-- GREEN PANEL -->
+
+ <div class="green-panel">
+
+
+  <h1 class="title">
+   RECOMMENDED VIDEOS
+  </h1>
+
+
+  <p class="intro">
+
+   We recommend the following two videos as an introduction
+   to Amazon Go and real-time shelf monitoring technology.
+
+  </p>
+
+
+  <div class="video-options">
+
+
+   <!-- AMAZON -->
+
+   <button
+    class="video-button"
+    type="button"
+    onclick="openVideoPage('amazon')">
+
+    <span class="video-name">
+     Introducing Amazon Go
+    </span>
+
+    <span
+     class="play-symbol"
+     aria-hidden="true">
+     ▶
+    </span>
+
+   </button>
+
+
+   <!-- NEUROLABS -->
+
+   <button
+    class="video-button"
+    type="button"
+    onclick="openVideoPage('neurolabs')">
+
+    <span class="video-name">
+     Real-Time Shelf Monitoring Using Neurolabs
+    </span>
+
+    <span
+     class="play-symbol"
+     aria-hidden="true">
+     ▶
+    </span>
+
+   </button>
+
 
   </div>
 
-
-  <!-- GREEN PANEL -->
-
-  <div class="green-panel">
-
-
-    <h1 class="title">
-      RECOMMENDED VIDEOS
-    </h1>
-
-
-    <p class="intro">
-
-      We recommend the following two videos as an introduction
-      to Amazon Go and real-time shelf monitoring technology.
-
-    </p>
-
-
-    <div class="video-options">
-
-
-      <!-- AMAZON -->
-
-      <button
-        class="video-button"
-        type="button"
-        onclick="openVideoPage('amazon')">
-
-        <span class="video-name">
-          Introducing Amazon Go
-        </span>
-
-        <span
-          class="play-symbol"
-          aria-hidden="true">
-          ▶
-        </span>
-
-      </button>
-
-
-      <!-- NEUROLABS -->
-
-      <button
-        class="video-button"
-        type="button"
-        onclick="openVideoPage('neurolabs')">
-
-        <span class="video-name">
-          Real-Time Shelf Monitoring Using Neurolabs
-        </span>
-
-        <span
-          class="play-symbol"
-          aria-hidden="true">
-          ▶
-        </span>
-
-      </button>
-
-
-    </div>
-
-  </div>
+ </div>
 
 </div>
 
 
 
 <!-- ==========================================
-     FULL VIDEO SCREEN
+ FULL VIDEO SCREEN
 ========================================== -->
 
 <div
-  class="video-page"
-  id="videoPage"
-  hidden>
+ class="video-page"
+ id="videoPage"
+ hidden>
 
 
-  <h1
-    class="video-heading"
-    id="videoHeading">
-  </h1>
+ <h1
+  class="video-heading"
+  id="videoHeading">
+ </h1>
 
 
-  <div class="video-container">
+ <div class="video-container">
 
-    <iframe
-      id="youtubePlayer"
-      src="about:blank"
-      title="Recommended video"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      allowfullscreen>
-    </iframe>
+  <iframe
+   id="youtubePlayer"
+   src="about:blank"
+   title="Recommended video"
+   referrerpolicy="strict-origin-when-cross-origin"
+   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+   allowfullscreen>
+  </iframe>
 
-  </div>
+ </div>
 
 
-  <div
-    class="source"
-    id="videoSource">
-  </div>
+ <div
+  class="source"
+  id="videoSource">
+ </div>
 
 
-  <div class="fallback">
+ <div class="fallback">
 
-    If the video cannot be displayed,
+  If the video cannot be displayed,
 
-    <a
-      id="youtubeLink"
-      href="#"
-      target="_blank"
-      rel="noopener">
-
-      watch the video on YouTube.
-
-    </a>
-
-  </div>
-
-
-  <div class="close-area">
-
-    <button
-      class="close-button"
-      type="button"
-      onclick="closeVideoWindow()">
-
-      Close
-
-    </button>
-
-  </div>
-
-
-</div>
-
-
-
-<script>
-
-
-/* ==========================================
-   OPEN SEPARATE VIDEO WINDOW
-========================================== */
-
-function openVideoPage(video) {
-
-  var baseUrl =
-    window.location.href.split("?")[0];
-
-  var videoUrl =
-    baseUrl + "?video=" + video;
-
-  window.open(
-    videoUrl,
-    "_blank"
-  );
-
-}
-
-/* ==========================================
-   DETECT VIDEO PARAMETER
-========================================== */
-
-var parameters =
-  new URLSearchParams(
-    window.location.search
-  );
-
-
-var selectedVideo =
-  parameters.get("video");
-
-
-
-if (selectedVideo) {
-
-
-  document
-    .getElementById("mainScreen")
-    .style.display =
-    "none";
-
-
-  document
-    .getElementById("videoPage")
-    .hidden =
-    false;
-
-
-
-  var heading =
-    document.getElementById("videoHeading");
-
-
-  var player =
-    document.getElementById("youtubePlayer");
-
-
-  var source =
-    document.getElementById("videoSource");
-
-
-  var youtubeLink =
-    document.getElementById("youtubeLink");
-
-
-
-  /* AMAZON */
-
-  if (selectedVideo === "amazon") {
-
-
-    heading.textContent =
-      "Introducing Amazon Go";
-
-
-    player.src =
-      "https://www.youtube.com/embed/NrmMk1Myrxc?playsinline=1&rel=0";
-
-
-    source.textContent =
-      "Source: (Amazon, 2016)";
-
-
-    youtubeLink.href =
-      "https://www.youtube.com/watch?v=NrmMk1Myrxc";
-
-  }
-
-
-
-  /* NEUROLABS */
-
-  if (selectedVideo === "neurolabs") {
-
-
-    heading.textContent =
-      "Real-Time Shelf Monitoring Using Neurolabs";
-
-
-    player.src =
-      "https://www.youtube.com/embed/GnN1gvO9Yeo?playsinline=1&rel=0";
-
-
-    source.textContent =
-      "Source: (Neurolabs, 2021)";
-
-
-    youtubeLink.href =
-      "https://www.youtube.com/watch?v=GnN1gvO9Yeo";
-
-  }
-
-
-}
-
-
-
-/* ==========================================
-   CLOSE VIDEO WINDOW
-========================================== */
-
-function closeVideoWindow() {
-
-
-  /*
-    If the video opened as its own browser tab/window,
-    close it.
-  */
-
-  window.close();
-
-
-  /*
-    Some browsers may prevent script-close.
-    In that case, return to the main activity.
-  */
-
-  setTimeout(
-    function() {
-
-      window.location.href =
-        window.location.href.split("?")[0];
-
-    },
-    150
-  );
-
-}
-
-
-</script>
-
-
-</body>
-
-</html>
+  <a
+   id="youtubeLink"
+   href="#"
+   target=
