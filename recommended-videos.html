@@ -33,8 +33,9 @@ body {
   padding: 24px;
 }
 
+
 /* =========================================
-   MAIN ACTIVITY
+   MAIN RECOMMENDED VIDEOS SCREEN
 ========================================= */
 
 .activity {
@@ -42,38 +43,34 @@ body {
   max-width: 1200px;
   margin: 0 auto;
 
-  background: #eeeeee;
-
   display: flex;
   align-items: stretch;
 
-  padding: 25px;
+  padding: 24px;
+
+  background: #eeeeee;
 }
 
 
-/* =========================================
-   LEFT ICON AREA
-========================================= */
+/* LEFT ICON */
 
 .icon-area {
-  width: 230px;
-  min-width: 230px;
+  width: 220px;
+  min-width: 220px;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  padding: 30px;
+  padding: 25px;
 
   border-right: 5px solid #f47721;
 }
 
-.video-icon {
-  width: 165px;
-  height: 165px;
 
-  max-width: 165px;
-  max-height: 165px;
+.video-icon {
+  width: 155px;
+  height: 155px;
 
   object-fit: contain;
 
@@ -81,55 +78,44 @@ body {
 }
 
 
-/* =========================================
-   GREEN CONTENT PANEL
-========================================= */
+/* GREEN PANEL */
 
 .green-panel {
   flex: 1;
 
   margin-left: 18px;
 
-  background: #005b3b;
+  padding: 32px 36px;
 
-  padding: 35px 38px;
+  background: #005b3b;
 }
 
 
-/* TITLE */
-
 .title {
-  margin: 0 0 22px;
+  margin: 0 0 20px;
 
   color: #ffffff;
 
   font-size: 34px;
   line-height: 1.15;
-
-  font-weight: 700;
 }
 
 
-/* INTRODUCTION */
-
 .intro {
-  margin: 0 0 28px;
+  margin: 0 0 25px;
 
   color: #ffffff;
 
-  font-size: 20px;
+  font-size: 19px;
   line-height: 1.45;
 }
 
 
-/* =========================================
-   TWO VIDEO BUTTONS
-========================================= */
+/* VIDEO OPTIONS */
 
 .video-options {
-  width: 100%;
-
   display: grid;
+
   grid-template-columns: 1fr 1fr;
 
   gap: 18px;
@@ -138,9 +124,10 @@ body {
 
 .video-button {
   width: 100%;
-  min-height: 105px;
 
-  padding: 20px 22px;
+  min-height: 90px;
+
+  padding: 18px 20px;
 
   border: none;
 
@@ -151,7 +138,7 @@ body {
   align-items: center;
   justify-content: space-between;
 
-  gap: 20px;
+  gap: 18px;
 
   text-align: left;
 
@@ -160,7 +147,7 @@ body {
 
 
 .video-button:hover {
-  background: #c8e6df;
+  background: #c9e7e0;
 }
 
 
@@ -171,100 +158,64 @@ body {
 
 
 .video-name {
-  font-size: 19px;
+  font-size: 18px;
   line-height: 1.35;
 }
 
 
 .play-symbol {
-  width: 50px;
-  height: 50px;
+  width: 46px;
+  height: 46px;
 
-  flex: 0 0 50px;
+  flex: 0 0 46px;
 
   border-radius: 50%;
+
+  background: rgba(0,91,59,0.10);
+  color: #005b3b;
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  background: rgba(0, 91, 59, 0.10);
-
-  color: #005b3b;
-
-  font-size: 27px;
+  font-size: 25px;
 
   padding-left: 3px;
 }
 
 
 /* =========================================
-   MODAL BACKGROUND
+   FULL VIDEO PAGE
 ========================================= */
 
-.modal {
-  position: fixed;
+.video-page {
+  width: 100%;
 
-  inset: 0;
+  max-width: 1100px;
 
-  z-index: 1000;
+  margin: 0 auto;
 
-  padding: 25px;
-
-  background: rgba(16, 45, 35, 0.78);
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-
-.modal[hidden] {
-  display: none;
-}
-
-
-/* =========================================
-   WHITE VIDEO WINDOW
-========================================= */
-
-.modal-window {
-  width: min(1050px, 96%);
-
-  max-height: 95vh;
-
-  overflow-y: auto;
+  padding: 28px;
 
   background: #ffffff;
-
-  padding: 30px;
-
-  box-shadow:
-    0 10px 40px rgba(0,0,0,0.30);
 }
 
 
-/* VIDEO TITLE */
+.video-heading {
+  margin: 0 0 25px;
 
-.modal-heading {
-  margin: 0 0 28px;
+  padding: 10px 14px;
 
   border: 3px solid #acd49d;
 
   color: #18583c;
 
-  font-size: 31px;
+  font-size: 32px;
   line-height: 1.2;
-
-  padding: 10px 14px;
-
-  font-weight: 700;
 }
 
 
-/* =========================================
-   VIDEO
-========================================= */
+/* SMALLER VIDEO SO EVERYTHING FITS */
 
 .video-container {
   position: relative;
@@ -282,6 +233,7 @@ body {
 
 .video-container iframe {
   position: absolute;
+
   inset: 0;
 
   width: 100%;
@@ -291,31 +243,35 @@ body {
 }
 
 
-/* =========================================
-   SOURCE
-========================================= */
+/* SOURCE */
 
 .source {
-  margin-top: 18px;
+  width: 75%;
+  max-width: 760px;
+
+  margin: 15px auto 0;
 
   text-align: right;
 
   color: #18583c;
 
-  font-size: 18px;
+  font-size: 17px;
 }
 
 
 /* FALLBACK */
 
 .fallback {
-  margin-top: 10px;
+  width: 75%;
+  max-width: 760px;
+
+  margin: 8px auto 0;
 
   text-align: right;
 
-  font-size: 14px;
-
   color: #555555;
+
+  font-size: 14px;
 }
 
 
@@ -324,19 +280,17 @@ body {
 }
 
 
-/* =========================================
-   CLOSE BUTTON
-========================================= */
+/* CLOSE */
 
 .close-area {
-  margin-top: 25px;
+  margin-top: 22px;
 
   text-align: center;
 }
 
 
 .close-button {
-  padding: 13px 35px;
+  padding: 13px 38px;
 
   border: none;
 
@@ -344,7 +298,7 @@ body {
 
   color: #ffffff;
 
-  font-size: 20px;
+  font-size: 19px;
 
   cursor: pointer;
 }
@@ -355,15 +309,7 @@ body {
 }
 
 
-.close-button:focus {
-  outline: 4px solid #18583c;
-  outline-offset: 3px;
-}
-
-
-/* =========================================
-   RESPONSIVE
-========================================= */
+/* MOBILE */
 
 @media (max-width: 800px) {
 
@@ -373,15 +319,13 @@ body {
 
   .activity {
     flex-direction: column;
-
-    padding: 18px;
   }
 
   .icon-area {
     width: 100%;
     min-width: 0;
 
-    min-height: 180px;
+    min-height: 170px;
 
     border-right: none;
 
@@ -389,41 +333,23 @@ body {
   }
 
   .video-icon {
-    width: 140px;
-    height: 140px;
+    width: 130px;
+    height: 130px;
   }
 
   .green-panel {
     margin-left: 0;
-    margin-top: 18px;
-
-    padding: 26px 22px;
+    margin-top: 15px;
   }
 
   .video-options {
     grid-template-columns: 1fr;
   }
 
-  .title {
-    font-size: 27px;
-  }
-
-  .intro {
-    font-size: 18px;
-  }
-
-  .modal {
-    padding: 8px;
-  }
-
-  .modal-window {
+  .video-container,
+  .source,
+  .fallback {
     width: 100%;
-
-    padding: 18px;
-  }
-
-  .modal-heading {
-    font-size: 23px;
   }
 
 }
@@ -436,14 +362,16 @@ body {
 <body>
 
 
-<!-- =====================================
-     MAIN RECOMMENDED VIDEOS SCREEN
-===================================== -->
+<!-- ==========================================
+     MAIN SCREEN
+========================================== -->
 
-<div class="activity">
+<div
+  class="activity"
+  id="mainScreen">
 
 
-  <!-- LEFT VIDEO ICON -->
+  <!-- VIDEO ICON -->
 
   <div class="icon-area">
 
@@ -453,7 +381,6 @@ body {
       class="video-icon">
 
   </div>
-
 
 
   <!-- GREEN PANEL -->
@@ -474,40 +401,27 @@ body {
     </p>
 
 
-
-    <!-- VIDEO OPTIONS -->
-
     <div class="video-options">
 
 
-      <!-- AMAZON GO -->
+      <!-- AMAZON -->
 
       <button
         class="video-button"
         type="button"
-        onclick="openVideo(
-          'Introducing Amazon Go',
-          'NrmMk1Myrxc',
-          'Source: (Amazon, 2016)'
-        )">
+        onclick="openVideoPage('amazon')">
 
         <span class="video-name">
-
           Introducing Amazon Go
-
         </span>
-
 
         <span
           class="play-symbol"
           aria-hidden="true">
-
           ▶
-
         </span>
 
       </button>
-
 
 
       <!-- NEUROLABS -->
@@ -515,26 +429,16 @@ body {
       <button
         class="video-button"
         type="button"
-        onclick="openVideo(
-          'Real-Time Shelf Monitoring Using Neurolabs',
-          'GnN1gvO9Yeo',
-          'Source: (Neurolabs, 2021)'
-        )">
+        onclick="openVideoPage('neurolabs')">
 
         <span class="video-name">
-
-          Real-Time Shelf Monitoring
-          Using Neurolabs
-
+          Real-Time Shelf Monitoring Using Neurolabs
         </span>
-
 
         <span
           class="play-symbol"
           aria-hidden="true">
-
           ▶
-
         </span>
 
       </button>
@@ -548,96 +452,72 @@ body {
 
 
 
-<!-- =====================================
-     VIDEO POPUP
-===================================== -->
+<!-- ==========================================
+     FULL VIDEO SCREEN
+========================================== -->
 
 <div
-  class="modal"
-  id="videoModal"
-  role="dialog"
-  aria-modal="true"
-  aria-labelledby="videoTitle"
+  class="video-page"
+  id="videoPage"
   hidden>
 
 
-  <div class="modal-window">
+  <h1
+    class="video-heading"
+    id="videoHeading">
+  </h1>
 
 
-    <!-- TITLE -->
+  <div class="video-container">
 
-    <h2
-      class="modal-heading"
-      id="videoTitle">
-
-    </h2>
-
-
-
-    <!-- VIDEO -->
-
-    <div class="video-container">
-
-      <iframe
-        id="youtubePlayer"
-        src="about:blank"
-        title="Recommended video"
-        referrerpolicy="strict-origin-when-cross-origin"
-        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-        allowfullscreen>
-
-      </iframe>
-
-    </div>
-
-
-
-    <!-- SOURCE -->
-
-    <div
-      class="source"
-      id="videoSource">
-
-    </div>
-
-
-
-    <!-- FALLBACK -->
-
-    <div class="fallback">
-
-      If the video cannot be displayed,
-      <a
-        id="youtubeLink"
-        href="#"
-        target="_blank"
-        rel="noopener">
-
-        watch the video on YouTube.
-
-      </a>
-
-    </div>
-
-
-
-    <!-- CLOSE -->
-
-    <div class="close-area">
-
-      <button
-        class="close-button"
-        type="button"
-        onclick="closeVideo()">
-
-        Close
-
-      </button>
-
-    </div>
-
+    <iframe
+      id="youtubePlayer"
+      src="about:blank"
+      title="Recommended video"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen>
+    </iframe>
 
   </div>
+
+
+  <div
+    class="source"
+    id="videoSource">
+  </div>
+
+
+  <div class="fallback">
+
+    If the video cannot be displayed,
+
+    <a
+      id="youtubeLink"
+      href="#"
+      target="_blank"
+      rel="noopener">
+
+      watch the video on YouTube.
+
+    </a>
+
+  </div>
+
+
+  <div class="close-area">
+
+    <button
+      class="close-button"
+      type="button"
+      onclick="closeVideoWindow()">
+
+      Close
+
+    </button>
+
+  </div>
+
 
 </div>
 
@@ -646,127 +526,157 @@ body {
 <script>
 
 
-var modal =
-  document.getElementById("videoModal");
+/* ==========================================
+   OPEN SEPARATE VIDEO WINDOW
+========================================== */
+
+function openVideoPage(video) {
 
 
-var player =
-  document.getElementById("youtubePlayer");
+  var baseUrl =
+    window.location.href.split("?")[0];
 
 
-var title =
-  document.getElementById("videoTitle");
+  window.open(
+    baseUrl + "?video=" + video,
+    "_blank",
+    "noopener"
+  );
 
-
-var source =
-  document.getElementById("videoSource");
-
-
-var youtubeLink =
-  document.getElementById("youtubeLink");
-
-
-
-function openVideo(
-  videoTitle,
-  videoId,
-  sourceText
-) {
-
-
-  /* TITLE */
-
-  title.textContent =
-    videoTitle;
+}
 
 
 
-  /* SOURCE */
+/* ==========================================
+   DETECT VIDEO PARAMETER
+========================================== */
 
-  source.textContent =
-    sourceText;
-
-
-
-  /* YOUTUBE VIDEO */
-
-  player.src =
-    "https://www.youtube.com/embed/" +
-    videoId +
-    "?playsinline=1&rel=0";
+var parameters =
+  new URLSearchParams(
+    window.location.search
+  );
 
 
-
-  /* FALLBACK LINK */
-
-  youtubeLink.href =
-    "https://www.youtube.com/watch?v=" +
-    videoId;
+var selectedVideo =
+  parameters.get("video");
 
 
 
-  /* SHOW WINDOW */
+if (selectedVideo) {
 
-  modal.hidden =
+
+  document
+    .getElementById("mainScreen")
+    .style.display =
+    "none";
+
+
+  document
+    .getElementById("videoPage")
+    .hidden =
     false;
 
+
+
+  var heading =
+    document.getElementById("videoHeading");
+
+
+  var player =
+    document.getElementById("youtubePlayer");
+
+
+  var source =
+    document.getElementById("videoSource");
+
+
+  var youtubeLink =
+    document.getElementById("youtubeLink");
+
+
+
+  /* AMAZON */
+
+  if (selectedVideo === "amazon") {
+
+
+    heading.textContent =
+      "Introducing Amazon Go";
+
+
+    player.src =
+      "https://www.youtube.com/embed/NrmMk1Myrxc?playsinline=1&rel=0";
+
+
+    source.textContent =
+      "Source: (Amazon, 2016)";
+
+
+    youtubeLink.href =
+      "https://www.youtube.com/watch?v=NrmMk1Myrxc";
+
+  }
+
+
+
+  /* NEUROLABS */
+
+  if (selectedVideo === "neurolabs") {
+
+
+    heading.textContent =
+      "Real-Time Shelf Monitoring Using Neurolabs";
+
+
+    player.src =
+      "https://www.youtube.com/embed/GnN1gvO9Yeo?playsinline=1&rel=0";
+
+
+    source.textContent =
+      "Source: (Neurolabs, 2021)";
+
+
+    youtubeLink.href =
+      "https://www.youtube.com/watch?v=GnN1gvO9Yeo";
+
+  }
+
+
 }
 
 
 
-function closeVideo() {
+/* ==========================================
+   CLOSE VIDEO WINDOW
+========================================== */
+
+function closeVideoWindow() {
 
 
-  /* HIDE WINDOW */
+  /*
+    If the video opened as its own browser tab/window,
+    close it.
+  */
 
-  modal.hidden =
-    true;
+  window.close();
 
 
+  /*
+    Some browsers may prevent script-close.
+    In that case, return to the main activity.
+  */
 
-  /* STOP VIDEO */
+  setTimeout(
+    function() {
 
-  player.src =
-    "about:blank";
+      window.location.href =
+        window.location.href.split("?")[0];
+
+    },
+    150
+  );
 
 }
-
-
-
-/* CLICK OUTSIDE WHITE WINDOW TO CLOSE */
-
-modal.addEventListener(
-  "click",
-  function(event) {
-
-    if (event.target === modal) {
-
-      closeVideo();
-
-    }
-
-  }
-);
-
-
-
-/* ESCAPE KEY TO CLOSE */
-
-document.addEventListener(
-  "keydown",
-  function(event) {
-
-    if (
-      event.key === "Escape" &&
-      modal.hidden === false
-    ) {
-
-      closeVideo();
-
-    }
-
-  }
-);
 
 
 </script>
