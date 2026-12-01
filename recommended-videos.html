@@ -1,1 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <title>Recommended Videos</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 30px 20px;
+      background-color: #ffffff;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #ffffff;
+    }
+
+    .recommended-container {
+      width: 100%;
+      max-width: 1050px;
+      margin: 0 auto;
+      display: flex;
+      align-items: stretch;
+    }
+
+    /* LEFT VIDEO ICON */
+    .icon-section {
+      width: 170px;
+      min-width: 170px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 25px;
+    }
+
+    .video-icon {
+      width: 95px;
+      height: 70px;
+      background-color: #f58220;
+      border-radius: 8px;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .video-icon::before {
+      content: "";
+      width: 0;
+      height: 0;
+      border-top: 18px solid transparent;
+      border-bottom: 18px solid transparent;
+      border-left: 28px solid #ffffff;
+      margin-left: 7px;
+    }
+
+    /* ORANGE DIVIDER */
+    .orange-divider {
+      width: 5px;
+      background-color: #f58220;
+      flex-shrink: 0;
+    }
+
+    /* GREEN CONTENT PANEL */
+    .green-panel {
+      flex: 1;
+      background-color: #154734;
+      padding: 30px 35px 35px 35px;
+    }
+
+    .green-panel h2 {
+      margin: 0 0 12px 0;
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      color: #ffffff;
+    }
+
+    .green-panel p {
+      margin: 0 0 24px 0;
+      font-size: 16px;
+      line-height: 1.55;
+      color: #ffffff;
+    }
+
+    /* VIDEO LINKS */
+    .video-links {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .video-card {
+      flex: 1;
+      min-width: 230px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+
+      padding: 17px 20px;
+
+      background-color: #ffffff;
+      color: #154734;
+
+      text-decoration: none;
+      font-size: 15px;
+      font-weight: 700;
+
+      border-radius: 4px;
+      border-left: 5px solid #f58220;
+
+      transition: transform 0.2s ease, background-color 0.2s ease;
+    }
+
+    .video-card:hover {
+      background-color: #f4f4f4;
+      transform: translateY(-2px);
+    }
+
+    .play-circle {
+      width: 30px;
+      height: 30px;
+      min-width: 30px;
+
+      border-radius: 50%;
+      background-color: #f58220;
+
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      color: #ffffff;
+      font-size: 14px;
+      line-height: 1;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 700px) {
+      body {
+        padding: 15px;
+      }
+
+      .recommended-container {
+        flex-direction: column;
+      }
+
+      .icon-section {
+        width: 100%;
+        min-width: 100%;
+        padding: 20px;
+      }
+
+      .orange-divider {
+        width: 100%;
+        height: 5px;
+      }
+
+      .green-panel {
+        padding: 25px 20px;
+      }
+
+      .video-links {
+        flex-direction: column;
+      }
+
+      .video-card {
+        width: 100%;
+        min-width: 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="recommended-container">
+
+    <!-- VIDEO ICON -->
+    <div class="icon-section">
+      <div class="video-icon"></div>
+    </div>
+
+    <!-- ORANGE VERTICAL DIVIDER -->
+    <div class="orange-divider"></div>
+
+    <!-- GREEN PANEL -->
+    <div class="green-panel">
+
+      <h2>RECOMMENDED VIDEOS</h2>
+
+      <p>
+        We recommend the following two videos to learn more about
+        how technology and artificial intelligence are transforming
+        retail and distribution.
+      </p>
+
+      <div class="video-links">
+
+        <!-- VIDEO 1 -->
+        <a
+          class="video-card"
+          href="https://www.youtube.com/watch?v=NrmMk1Myrxc"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Introducing Amazon Go</span>
+          <span class="play-circle">▶</span>
+        </a>
+
+        <!-- VIDEO 2 -->
+        <a
+          class="video-card"
+          href="https://www.youtube.com/watch?v=GnN1gvO9Yeo"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>Real-Time Shelf Monitoring Using Neurolabs</span>
+          <span class="play-circle">▶</span>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</body>
+</html>
