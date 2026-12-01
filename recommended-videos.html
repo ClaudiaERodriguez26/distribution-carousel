@@ -501,4 +501,180 @@ body {
   <a
    id="youtubeLink"
    href="#"
-   target=
+   target="_blank"
+   rel="noopener">
+
+   watch the video on YouTube.
+
+  </a>
+
+ </div>
+
+
+ <div class="close-area">
+
+  <button
+   class="close-button"
+   type="button"
+   onclick="closeVideoWindow()">
+
+   Close
+
+  </button>
+
+ </div>
+
+
+</div>
+
+
+
+<script>
+
+
+/* ==========================================
+ OPEN SEPARATE VIDEO WINDOW
+========================================== */
+
+function openVideoPage(video) {
+
+ var baseUrl =
+  window.location.href.split("?")[0];
+
+ var videoUrl =
+  baseUrl + "?video=" + video;
+
+ window.open(
+  videoUrl,
+  "_blank"
+ );
+
+}
+
+
+/* ==========================================
+ DETECT VIDEO PARAMETER
+========================================== */
+
+var parameters =
+ new URLSearchParams(
+  window.location.search
+ );
+
+
+var selectedVideo =
+ parameters.get("video");
+
+
+if (selectedVideo) {
+
+
+ document
+  .getElementById("mainScreen")
+  .style.display =
+  "none";
+
+
+ document
+  .getElementById("videoPage")
+  .hidden =
+  false;
+
+
+ var heading =
+  document.getElementById("videoHeading");
+
+
+ var player =
+  document.getElementById("youtubePlayer");
+
+
+ var source =
+  document.getElementById("videoSource");
+
+
+ var youtubeLink =
+  document.getElementById("youtubeLink");
+
+
+
+ /* AMAZON */
+
+ if (selectedVideo === "amazon") {
+
+
+  heading.textContent =
+   "Introducing Amazon Go";
+
+
+  player.src =
+   "https://www.youtube.com/embed/NrmMk1Myrxc?playsinline=1&rel=0";
+
+
+  source.textContent =
+   "Source: (Amazon, 2016)";
+
+
+  youtubeLink.href =
+   "https://www.youtube.com/watch?v=NrmMk1Myrxc";
+
+ }
+
+
+
+ /* NEUROLABS */
+
+ if (selectedVideo === "neurolabs") {
+
+
+  heading.textContent =
+   "Real-Time Shelf Monitoring Using Neurolabs";
+
+
+  player.src =
+   "https://www.youtube.com/embed/GnN1gvO9Yeo?playsinline=1&rel=0";
+
+
+  source.textContent =
+   "Source: (Neurolabs, 2021)";
+
+
+  youtubeLink.href =
+   "https://www.youtube.com/watch?v=GnN1gvO9Yeo";
+
+ }
+
+
+}
+
+
+
+/* ==========================================
+ CLOSE VIDEO WINDOW
+========================================== */
+
+function closeVideoWindow() {
+
+
+ window.close();
+
+
+ setTimeout(
+  function() {
+
+   window.location.href =
+    window.location.href.split("?")[0];
+
+  },
+  150
+ );
+
+}
+
+
+</script>
+
+
+</body>
+
+</html>
