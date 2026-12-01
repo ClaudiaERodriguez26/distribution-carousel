@@ -532,20 +532,18 @@ body {
 
 function openVideoPage(video) {
 
-
   var baseUrl =
     window.location.href.split("?")[0];
 
+  var videoUrl =
+    baseUrl + "?video=" + video;
 
   window.open(
-    baseUrl + "?video=" + video,
-    "_blank",
-    "noopener"
+    videoUrl,
+    "_blank"
   );
 
 }
-
-
 
 /* ==========================================
    DETECT VIDEO PARAMETER
