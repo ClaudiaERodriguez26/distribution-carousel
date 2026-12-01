@@ -44,11 +44,12 @@ body {
 .activity {
  width: 100%;
 
- display: flex;
+ display: grid;
+ grid-template-columns: 282px 1fr;
+ column-gap: 20px;
  align-items: stretch;
- gap: 20px;
 
- padding: 28px 28px 28px 62px;
+ padding: 28px;
 
  background: #eeeeee;
 }
@@ -57,8 +58,8 @@ body {
 /* LEFT ICON */
 
 .icon-area {
- width: 220px;
- min-width: 220px;
+ width: 100%;
+ min-width: 0;
 
  display: flex;
  align-items: center;
