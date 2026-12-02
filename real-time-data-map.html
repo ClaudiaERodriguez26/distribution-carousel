@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +7,6 @@
 <title>Real-Time Data Map</title>
 
 <style>
-
 * {
   box-sizing: border-box;
 }
@@ -27,6 +25,7 @@ html, body {
 }
 
 .video-wrapper {
+  position: relative;
   width: 100%;
   background: #000000;
   overflow: hidden;
@@ -37,6 +36,44 @@ html, body {
   width: 100%;
   height: auto;
   background: #000000;
+}
+
+.fullscreen-button {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 8px 12px;
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 4px;
+  background: rgba(0,0,0,0.7);
+  color: #ffffff;
+  font-size: 15px;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.fullscreen-button:hover {
+  background: rgba(0,0,0,0.9);
+}
+
+.fullscreen-button:focus-visible {
+  outline: 3px solid #f47721;
+  outline-offset: 3px;
+}
+
+.video-wrapper:fullscreen {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  background: #000000;
+}
+
+.video-wrapper:fullscreen video {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
 }
 
 .source {
@@ -56,7 +93,6 @@ html, body {
     font-size: 14px;
   }
 }
-
 </style>
 </head>
 
@@ -64,9 +100,10 @@ html, body {
 
 <div class="map-container">
 
-  <div class="video-wrapper">
+  <div class="video-wrapper" id="videoWrapper">
 
     <video
+      id="dataMap"
       autoplay
       muted
       loop
@@ -82,13 +119,53 @@ html, body {
 
     </video>
 
+    <button
+      type="button"
+      class="fullscreen-button"
+      id="fullscreenButton"
+      aria-label="Enlarge map">
+      ⛶ Enlarge
+    </button>
+
   </div>
 
   <div class="source">
-    Gif adapted from: (Carna Botnet, 2012)
+    GIF adapted from: (Carna Botnet, 2012)
   </div>
 
 </div>
+
+<script>
+const wrapper = document.getElementById("videoWrapper");
+const button = document.getElementById("fullscreenButton");
+const video = document.getElementById("dataMap");
+
+button.addEventListener("click", async function() {
+  try {
+    if (!document.fullscreenElement) {
+      await wrapper.requestFullscreen();
+    } else {
+      await document.exitFullscreen();
+    }
+  } catch (error) {
+    alert("Fullscreen is not available in this browser or embedded page.");
+  }
+});
+
+document.addEventListener("fullscreenchange", function() {
+  const enlarged = !!document.fullscreenElement;
+
+  button.textContent = enlarged ? "⛶ Exit fullscreen" : "⛶ Enlarge";
+  button.setAttribute(
+    "aria-label",
+    enlarged ? "Exit fullscreen" : "Enlarge map"
+  );
+});
+
+video.play().catch(function() {
+  // Autoplay may be restricted by the browser.
+});
+</script>
 
 </body>
 </html>
