@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
@@ -9,6 +8,7 @@
 <title>Real-Time Data Map</title>
 
 <style>
+
 * {
   box-sizing: border-box;
 }
@@ -16,13 +16,12 @@
 html, body {
   margin: 0;
   padding: 0;
-  font-family: Arial, Helvetica, sans-serif;
   background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .map-container {
   width: 100%;
-  max-width: 1200px;
   margin: 0 auto;
   padding: 15px;
 }
@@ -40,58 +39,12 @@ html, body {
   background: #000000;
 }
 
-.controls {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-  gap: 12px;
-  margin-top: 18px;
-}
-
-.control-button {
-  background: #005b3b;
-  color: #ffffff;
-  border: none;
-  border-radius: 4px;
-  padding: 12px 24px;
-  font-size: 16px;
-  cursor: pointer;
-}
-
-.control-button:hover {
-  background: #08734e;
-}
-
-.control-button:focus-visible {
-  outline: 3px solid #f47721;
-  outline-offset: 3px;
-}
-
-.restart-button {
-  background: #f47721;
-}
-
-.restart-button:hover {
-  background: #d85e1d;
-}
-
 .source {
-  margin-top: 16px;
+  margin-top: 15px;
   text-align: right;
-  color: #333333;
-  font-size: 15px;
-}
-
-.status {
-  margin-top: 12px;
-  text-align: center;
-  color: #555555;
-  font-size: 14px;
-}
-
-.status a {
-  color: #005b3b;
+  color: #102820;
+  font-size: 18px;
+  line-height: 1.4;
 }
 
 @media (max-width: 600px) {
@@ -99,11 +52,11 @@ html, body {
     padding: 8px;
   }
 
-  .control-button {
-    padding: 11px 16px;
+  .source {
     font-size: 14px;
   }
 }
+
 </style>
 </head>
 
@@ -114,10 +67,11 @@ html, body {
   <div class="video-wrapper">
 
     <video
-      id="dataMap"
-      playsinline
-      preload="metadata"
+      autoplay
+      muted
       loop
+      playsinline
+      preload="auto"
       aria-label="Animated world map showing relative IPv4 utilization">
 
       <source
@@ -130,83 +84,11 @@ html, body {
 
   </div>
 
-  <div class="controls">
-
-    <button
-      type="button"
-      class="control-button"
-      id="playPauseButton">
-      ▶ Play
-    </button>
-
-    <button
-      type="button"
-      class="control-button restart-button"
-      id="restartButton">
-      ↻ Restart
-    </button>
-
+  <div class="source">
+    Gif adapted from: (Carna Botnet, 2012)
   </div>
 
-  <p class="status" id="videoStatus" role="status" aria-live="polite">
-    Press Play to start the animation.
-  </p>
-
-  <p class="source">
-    GIF adapted from: (Carna Botnet, 2012)
-  </p>
-
 </div>
-
-<script>
-const video = document.getElementById("dataMap");
-const playPauseButton = document.getElementById("playPauseButton");
-const restartButton = document.getElementById("restartButton");
-const videoStatus = document.getElementById("videoStatus");
-
-playPauseButton.addEventListener("click", async function() {
-  if (video.paused) {
-    try {
-      await video.play();
-    } catch (error) {
-      videoStatus.textContent =
-        "The animation could not be played. The external video source may be unavailable.";
-    }
-  } else {
-    video.pause();
-  }
-});
-
-restartButton.addEventListener("click", async function() {
-  video.pause();
-  video.currentTime = 0;
-
-  try {
-    await video.play();
-  } catch (error) {
-    videoStatus.textContent =
-      "The animation could not be restarted.";
-  }
-});
-
-video.addEventListener("play", function() {
-  playPauseButton.textContent = "❚❚ Pause";
-  videoStatus.textContent = "Animation playing.";
-});
-
-video.addEventListener("pause", function() {
-  playPauseButton.textContent = "▶ Play";
-  videoStatus.textContent = "Animation paused.";
-});
-
-video.addEventListener("error", function() {
-  videoStatus.innerHTML =
-    'The animation could not be loaded. ' +
-    '<a href="https://preview.redd.it/n2z5uomljbmd1.gif?width=1100&amp;format=mp4&amp;s=6292b453916ca28ed0c117214b761d3204cba6d7" ' +
-    'target="_blank" rel="noopener noreferrer">' +
-    'Open the original animation</a>.';
-});
-</script>
 
 </body>
 </html>
