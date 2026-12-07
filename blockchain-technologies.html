@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Blockchain Technologies</title>
 
 <style>
@@ -14,149 +13,406 @@
 body {
   margin: 0;
   background: #ffffff;
+  color: #092522;
   font-family: Arial, Helvetica, sans-serif;
-  color: #073b32;
+  font-size: 19px;
+  line-height: 1.55;
 }
 
 .page {
-  max-width: 1200px;
+  max-width: 1320px;
   margin: 0 auto;
-  padding: 35px 45px 70px;
+  padding: 35px 42px 80px;
 }
 
-.page-heading {
-  border-left: 6px solid #b7e1d2;
-  padding: 12px 0 12px 35px;
+h1, h2, h3 {
+  line-height: 1.15;
+}
+
+h1, h2 {
+  font-family: "Arial Narrow", "Roboto Condensed", Arial, sans-serif;
+}
+
+h1 {
+  font-size: 52px;
+  color: #005437;
+  margin: 0;
+}
+
+h2 {
+  font-size: 38px;
+  color: #005437;
+  margin: 65px 0 22px;
+}
+
+h3 {
+  color: #005437;
+  font-size: 26px;
+}
+
+/* MAIN HEADING */
+
+.top {
+  border-left: 6px solid #b7dfcf;
+  padding: 18px 0 18px 35px;
   margin-bottom: 20px;
 }
 
-.page-heading h1 {
-  margin: 0;
-  color: #005b3b;
-  font-size: clamp(32px, 4vw, 52px);
-  font-weight: 700;
-  line-height: 1.2;
-}
+/* BLOCKCHAIN IMAGE */
 
 .hero {
-  width: 100%;
   display: block;
-  aspect-ratio: 2.7 / 1;
-  object-fit: cover;
+  width: 100%;
+  height: auto;
   background: #000000;
 }
 
-.section-title {
-  margin: 85px 0 25px;
-  color: #082d2b;
-  font-size: 34px;
-}
+/* THREE INTERACTIVE ILLUSTRATIONS */
 
-.introduction {
-  font-size: 19px;
-  line-height: 1.7;
-  margin-bottom: 30px;
-}
-
-/* INTERACTIVE CARDS */
-
-.cards {
+.triad {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 18px;
-  margin: 30px 0;
+  margin-top: 30px;
 }
 
-.card {
-  border: 2px solid #b7e1d2;
-  background: #f2faf6;
-  padding: 25px;
+.concept {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.diagram {
+  height: 220px;
+  display: grid;
+  place-items: center;
+}
+
+.diagram svg {
+  width: 100%;
+  height: 100%;
+  max-width: 360px;
+}
+
+.diagram line,
+.diagram path,
+.diagram rect,
+.diagram circle,
+.diagram ellipse,
+.diagram polyline {
+  stroke: #005437;
+  stroke-width: 4;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* GREEN BUTTONS */
+
+.concept button {
+  background: #005437;
+  color: #ffffff;
+  border: none;
+  padding: 19px 20px;
+  font-size: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
   cursor: pointer;
   text-align: left;
-  color: #005b3b;
-  font-family: inherit;
-  font-size: 19px;
-  min-height: 130px;
+  min-height: 72px;
 }
 
-.card:hover {
-  background: #dcefe5;
+.concept button:hover {
+  background: #08714c;
 }
 
-.card:focus-visible {
-  outline: 3px solid #f47721;
-  outline-offset: 3px;
+.concept button:focus-visible {
+  outline: 3px solid #ed7934;
+  outline-offset: 2px;
 }
 
-.card.active {
-  background: #005b3b;
-  color: #ffffff;
+.concept button span:last-child {
+  font-size: 29px;
 }
 
-.explanation {
-  background: #edf7f1;
-  border-left: 5px solid #005b3b;
-  padding: 25px;
-  font-size: 19px;
-  line-height: 1.65;
-  min-height: 120px;
+/* POP-UP WINDOW */
+
+.modal[hidden] {
+  display: none;
 }
 
-.explanation h3 {
-  margin: 0 0 12px;
-  color: #005b3b;
-}
-
-/* PROCESS */
-
-.process {
-  margin-top: 55px;
-}
-
-.process h2 {
-  color: #005b3b;
-  font-size: 30px;
-}
-
-.steps {
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  z-index: 1000;
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 14px;
-  margin-top: 25px;
+  place-items: center;
+  padding: 18px;
 }
 
-.step {
-  background: #005b3b;
-  color: white;
-  padding: 22px 15px;
-  text-align: center;
+.dialog {
+  background: #ffffff;
+  width: min(960px, 100%);
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 28px 30px;
+  color: #005437;
+}
+
+.dialog h2 {
+  border: 4px solid #b8d8a6;
+  padding: 10px;
+  margin: 0 0 26px;
+  font-size: 44px;
+}
+
+.dialog ul {
+  font-size: 22px;
   line-height: 1.5;
 }
 
-.step strong {
+.close {
   display: block;
+  margin: 30px auto 0;
+  border: none;
+  background: #f47721;
+  color: #ffffff;
   font-size: 24px;
-  margin-bottom: 10px;
+  padding: 13px 35px;
+  cursor: pointer;
 }
 
+/* CONTENT SECTIONS */
+
+.cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: start;
+}
+
+.bullets {
+  padding-left: 27px;
+}
+
+.bullets li {
+  margin: 8px 0;
+}
+
+.panel {
+  background: #f2f8f5;
+  padding: 22px;
+  border-left: 5px solid #b7dfcf;
+}
+
+.flow {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px 0;
+}
+
+.flow .box {
+  padding: 14px 18px;
+  background: #b7dfcf;
+  text-align: center;
+}
+
+.flow .arrow {
+  color: #005437;
+  font-size: 30px;
+}
+
+.hash {
+  display: grid;
+  grid-template-columns: 100px 1fr;
+  gap: 12px;
+}
+
+.hash .cell {
+  padding: 13px;
+  background: #b7dfcf;
+  font-size: 16px;
+}
+
+.comparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.comparison article {
+  padding: 15px 22px;
+  background: #f8fbf9;
+}
+
+/* SUPPLY CHAIN */
+
+.supply {
+  overflow-x: auto;
+}
+
+.supply table {
+  width: 100%;
+  border-spacing: 7px;
+  min-width: 700px;
+  font-size: 16px;
+}
+
+.supply th {
+  background: #005437;
+  color: #ffffff;
+  padding: 12px;
+}
+
+.supply td {
+  background: #eeeeee;
+  padding: 14px;
+  vertical-align: middle;
+}
+
+.supply td:first-child {
+  background: #ffffff;
+}
+
+/* WEB 3.0 */
+
+.webs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.webbox {
+  border: 1px solid #b7dfcf;
+  padding: 20px;
+  text-align: center;
+}
+
+.webbox svg {
+  width: 100%;
+  height: 210px;
+}
+
+.webbox line,
+.webbox circle,
+.webbox rect {
+  stroke: #005437;
+  stroke-width: 3;
+  fill: #ffffff;
+}
+
+/* RECOMMENDED READINGS */
+
+.readings {
+  background: #eeeeee;
+  display: grid;
+  grid-template-columns: 190px 5px 1fr;
+  gap: 18px;
+  padding: 25px;
+  margin: 28px 0;
+}
+
+.book {
+  display: grid;
+  place-items: center;
+  color: #005437;
+  font-size: 80px;
+}
+
+.divider {
+  background: #f47721;
+}
+
+.readbox {
+  background: #005437;
+  color: #ffffff;
+  padding: 25px;
+}
+
+.readbox h2 {
+  color: #ffffff;
+  margin: 0 0 15px;
+}
+
+.readbox li {
+  margin: 8px 0;
+}
+
+.readbox a {
+  color: #ff843e;
+}
+
+/* EXPANDABLE LESSONS */
+
+.lessons details {
+  background: #eeeeee;
+  margin: 12px 0;
+}
+
+.lessons summary {
+  padding: 22px 25px;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.lessons details p {
+  padding: 0 25px 22px;
+}
+
+/* MOBILE */
+
 @media (max-width: 750px) {
+
   .page {
-    padding: 20px 15px 40px;
+    padding: 20px 15px 45px;
   }
 
-  .page-heading {
-    padding-left: 18px;
+  h1 {
+    font-size: 36px;
   }
 
-  .section-title {
-    margin-top: 45px;
-    font-size: 28px;
+  h2 {
+    font-size: 30px;
   }
 
-  .cards,
-  .steps {
+  .triad,
+  .cols,
+  .comparison,
+  .webs {
     grid-template-columns: 1fr;
   }
+
+  .diagram {
+    height: 180px;
+  }
+
+  .readings {
+    grid-template-columns: 55px 4px 1fr;
+    gap: 10px;
+    padding: 10px;
+  }
+
+  .book {
+    font-size: 40px;
+  }
+
+  .readbox {
+    padding: 14px;
+  }
+
+  .dialog h2 {
+    font-size: 30px;
+  }
+
+  .dialog ul {
+    font-size: 18px;
+  }
+
 }
 </style>
 </head>
@@ -165,166 +421,222 @@ body {
 
 <main class="page">
 
-  <!-- PAGE HEADING -->
+<!-- MAIN TITLE -->
 
-  <header class="page-heading">
-    <h1>Blockchain Technologies</h1>
-  </header>
+<header class="top">
+  <h1>Blockchain Technologies</h1>
+</header>
 
-  <!-- BLOCKCHAIN IMAGE -->
+<!-- BLOCKCHAIN NETWORK IMAGE -->
 
-  <img
-    class="hero"
-    src="blockchain-network.png"
-    alt="Interconnected digital blocks representing a blockchain network">
+<img
+  class="hero"
+  src="blockchain-network.png"
+  alt="Blockchain network illustration">
 
-  <!-- INTRODUCTION -->
+<!-- WHAT IS BLOCKCHAIN -->
 
-  <section>
+<section>
 
-    <h2 class="section-title">
-      What Is Blockchain?
-    </h2>
+<h2>What Is Blockchain?</h2>
 
-    <p class="introduction">
-      Blockchain is a distributed digital ledger that
-      records transactions across a network of computers.
-      Instead of relying on a single central authority,
-      participants maintain copies of a shared record.
-      Transactions are grouped into blocks, which are
-      connected using cryptographic techniques.
-    </p>
+<div class="triad">
 
-    <p class="introduction">
-      Explore the three fundamental characteristics
-      of blockchain technology by selecting each card.
-    </p>
+<!-- DECENTRALIZED -->
 
-    <!-- INTERACTIVE CARDS -->
+<div class="concept">
 
-    <div class="cards">
+<div class="diagram">
 
-      <button class="card active"
-        type="button"
-        data-topic="decentralization">
-        1. Decentralization
-      </button>
+<svg viewBox="0 0 320 210"
+     role="img"
+     aria-label="Six interconnected participants">
 
-      <button class="card"
-        type="button"
-        data-topic="transparency">
-        2. Transparency
-      </button>
+<line x1="60" y1="130" x2="110" y2="45"/>
+<line x1="110" y1="45" x2="240" y2="45"/>
+<line x1="240" y1="45" x2="270" y2="135"/>
+<line x1="270" y1="135" x2="155" y2="170"/>
+<line x1="155" y1="170" x2="60" y2="130"/>
+<line x1="60" y1="130" x2="160" y2="105"/>
+<line x1="160" y1="105" x2="240" y2="45"/>
+<line x1="160" y1="105" x2="270" y2="135"/>
+<line x1="110" y1="45" x2="160" y2="105"/>
+<line x1="155" y1="170" x2="160" y2="105"/>
 
-      <button class="card"
-        type="button"
-        data-topic="immutability">
-        3. Immutability
-      </button>
+<defs>
+<g id="person">
+  <ellipse cx="0" cy="0" rx="15" ry="20"/>
+  <path d="M-15 18 L-29 27 L-33 53
+           L33 53 L29 27 L15 18
+           M-6 21 L0 32 L6 21
+           M0 32 L-7 47 L0 53 L7 47 Z"/>
+</g>
+</defs>
 
-    </div>
+<use href="#person" transform="translate(110 17) scale(.65)"/>
+<use href="#person" transform="translate(240 17) scale(.65)"/>
+<use href="#person" transform="translate(60 105) scale(.65)"/>
+<use href="#person" transform="translate(160 80) scale(.65)"/>
+<use href="#person" transform="translate(270 110) scale(.65)"/>
+<use href="#person" transform="translate(155 145) scale(.65)"/>
 
-    <div class="explanation"
-      id="explanation"
-      aria-live="polite">
+</svg>
 
-      <h3>Decentralization</h3>
+</div>
 
-      <p>
-        Blockchain records can be maintained by multiple
-        computers rather than stored exclusively in one
-        central database. Network participants follow
-        agreed rules to validate and update the ledger.
-      </p>
+<button type="button" data-modal="decentralized">
+  Decentralized
+  <span>+</span>
+</button>
 
-    </div>
+</div>
 
-  </section>
+<!-- PEER TO PEER -->
 
-  <!-- PROCESS -->
+<div class="concept">
 
-  <section class="process">
+<div class="diagram">
 
-    <h2>How Does Blockchain Work?</h2>
+<svg viewBox="0 0 320 210"
+     role="img"
+     aria-label="Four participants connected in a diamond network">
 
-    <p class="introduction">
-      A simplified blockchain transaction follows
-      four stages:
-    </p>
+<polyline points="160,40 260,112 160,183 60,112 160,40"/>
 
-    <div class="steps">
+<defs>
+<g id="peer">
+  <circle cx="0" cy="0" r="16"/>
+  <path d="M-16 18 L-28 28 L-30 48
+           L30 48 L28 28 L16 18
+           M0 20 L-5 32 L0 44 L5 32 Z"/>
+</g>
+</defs>
 
-      <div class="step">
-        <strong>1</strong>
-        A transaction is proposed
-      </div>
+<use href="#peer" transform="translate(160 13) scale(.7)"/>
+<use href="#peer" transform="translate(60 85) scale(.7)"/>
+<use href="#peer" transform="translate(260 85) scale(.7)"/>
+<use href="#peer" transform="translate(160 156) scale(.7)"/>
 
-      <div class="step">
-        <strong>2</strong>
-        The network validates the transaction
-      </div>
+</svg>
 
-      <div class="step">
-        <strong>3</strong>
-        Validated transactions are recorded in a block
-      </div>
+</div>
 
-      <div class="step">
-        <strong>4</strong>
-        The block is linked to the existing chain
-      </div>
+<button type="button" data-modal="peer">
+  Peer-to-peer
+  <span>+</span>
+</button>
 
-    </div>
+</div>
 
-  </section>
+<!-- DISTRIBUTED -->
 
-</main>
+<div class="concept">
 
-<script>
+<div class="diagram">
 
-const explanations = {
+<svg viewBox="0 0 320 210"
+     role="img"
+     aria-label="Three interconnected computers">
 
-  decentralization: {
-    title: "Decentralization",
-    text: "Blockchain records can be maintained by multiple computers rather than stored exclusively in one central database. Network participants follow agreed rules to validate and update the ledger."
-  },
+<polyline points="160,68 65,170 255,170 160,68"/>
 
-  transparency: {
-    title: "Transparency",
-    text: "Blockchain can provide participants with a shared, auditable record of transactions. The information visible to each participant depends on the blockchain's design and access permissions."
-  },
+<defs>
+<g id="laptop">
+  <rect x="-33" y="-28" width="66" height="48" rx="2"/>
+  <path d="M-39 22 L39 22 L45 31 L-45 31 Z"/>
+</g>
+</defs>
 
-  immutability: {
-    title: "Immutability",
-    text: "Cryptographic links between blocks make unauthorized changes detectable and difficult to carry out. However, the strength of this protection depends on the network's consensus mechanism and security."
-  }
+<use href="#laptop" transform="translate(160 55)"/>
+<use href="#laptop" transform="translate(65 165) scale(.85)"/>
+<use href="#laptop" transform="translate(255 165) scale(.85)"/>
 
-};
+</svg>
 
-const cards = document.querySelectorAll(".card");
-const explanation = document.getElementById("explanation");
+</div>
 
-cards.forEach(function(card) {
+<button type="button" data-modal="distributed">
+  Distributed
+  <span>+</span>
+</button>
 
-  card.addEventListener("click", function() {
+</div>
 
-    cards.forEach(function(item) {
-      item.classList.remove("active");
-    });
+</div>
 
-    card.classList.add("active");
+</section>
 
-    const topic = explanations[card.dataset.topic];
+<!-- DISTRIBUTED SYSTEM FEATURES -->
 
-    explanation.innerHTML =
-      "<h3>" + topic.title + "</h3>" +
-      "<p>" + topic.text + "</p>";
+<section>
 
-  });
+<h2>Distributed System Features</h2>
 
-});
+<div class="cols">
 
-</script>
+<div>
 
-</body>
-</html>
+<ul class="bullets">
+  <li>Traceability</li>
+  <li>Public ledger</li>
+  <li>Accountability</li>
+  <li>Private keys</li>
+  <li>Proof of origin</li>
+  <li>End-to-end documentation</li>
+</ul>
+
+<div class="panel">
+
+<h3>Smart Contracts</h3>
+
+<p>
+Smart contracts are programs that automatically execute
+specified actions when predefined conditions are met.
+</p>
+
+<div class="flow">
+  <div class="box">Parties</div>
+  <span class="arrow">→</span>
+  <div class="box">Smart Contract</div>
+  <span class="arrow">→</span>
+  <div class="box">Execution</div>
+</div>
+
+</div>
+
+</div>
+
+<div>
+
+<h3>Cryptographic Hashing</h3>
+
+<div class="hash">
+  <div class="cell">SHA-256</div>
+  <div class="cell">Hash: 62f51643c1…</div>
+
+  <div class="cell">SHA-256</div>
+  <div class="cell">Hash: 3d039ef62e…</div>
+
+  <div class="cell">SHA-256</div>
+  <div class="cell">Hash: c43d862d88…</div>
+</div>
+
+<p style="font-size: 14px;">
+  Illustrative hash values for educational purposes.
+</p>
+
+<ul class="bullets">
+  <li>Distributed virtual machines</li>
+  <li>EVM framework</li>
+  <li>Substrate framework</li>
+  <li>On-chain computation</li>
+  <li>Custom applications</li>
+</ul>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BLOCKCHAIN VS
