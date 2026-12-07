@@ -568,77 +568,332 @@ h3 {
 
 <!-- DISTRIBUTED SYSTEM FEATURES -->
 
-<section>
+<!-- DISTRIBUTED SYSTEM FEATURES -->
 
-<h2>Distributed System Features</h2>
+<section style="margin-top: 70px;">
 
-<div class="cols">
+  <h2 style="
+    color: #005437;
+    font-size: 38px;
+    margin: 0 0 45px;
+    background: transparent;
+  ">
+    Distributed System Features
+  </h2>
 
-<div>
+  <div style="
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: start;
+  ">
 
-<ul class="bullets">
-  <li>Traceability</li>
-  <li>Public ledger</li>
-  <li>Accountability</li>
-  <li>Private keys</li>
-  <li>Proof of origin</li>
-  <li>End-to-end documentation</li>
-</ul>
+    <!-- LEFT COLUMN -->
 
-<div class="panel">
+    <div>
 
-<h3>Smart Contracts</h3>
+      <ul style="
+        font-size: 22px;
+        line-height: 1.55;
+        padding-left: 35px;
+        margin: 0;
+      ">
+        <li>Traceability</li>
+        <li>Public ledger</li>
+        <li>Accountability</li>
+        <li>Private keys</li>
+        <li>Proof of origin</li>
+        <li>End-to-end documentation</li>
+      </ul>
 
-<p>
-Smart contracts are programs that automatically execute
-specified actions when predefined conditions are met.
-</p>
+      <!-- SMART CONTRACT -->
 
-<div class="flow">
-  <div class="box">Parties</div>
-  <span class="arrow">→</span>
-  <div class="box">Smart Contract</div>
-  <span class="arrow">→</span>
-  <div class="box">Execution</div>
-</div>
+      <div style="
+        margin-top: 210px;
+        text-align: center;
+      ">
 
-</div>
+        <h3 style="
+          color: #005437;
+          font-size: 26px;
+          margin-bottom: 25px;
+        ">
+          Smart contract
+        </h3>
 
-</div>
+        <svg
+          viewBox="0 0 600 200"
+          style="width: 100%; height: auto;"
+          role="img"
+          aria-label="Parties connected to a smart contract, followed by execution">
 
-<div>
+          <!-- PARTIES -->
 
-<h3>Cryptographic Hashing</h3>
+          <g fill="none"
+             stroke="#005437"
+             stroke-width="4"
+             stroke-linecap="round"
+             stroke-linejoin="round">
 
-<div class="hash">
-  <div class="cell">SHA-256</div>
-  <div class="cell">Hash: 62f51643c1…</div>
+            <circle cx="55" cy="45" r="15"/>
+            <path d="M40 65 L25 90 L40 120 L65 120 L80 90 L70 65"/>
 
-  <div class="cell">SHA-256</div>
-  <div class="cell">Hash: 3d039ef62e…</div>
+            <circle cx="125" cy="45" r="15"/>
+            <path d="M110 65 L95 90 L110 120 L135 120 L150 90 L140 65"/>
 
-  <div class="cell">SHA-256</div>
-  <div class="cell">Hash: c43d862d88…</div>
-</div>
+            <path d="M70 85 L110 85"/>
 
-<p style="font-size: 14px;">
-  Illustrative hash values for educational purposes.
-</p>
+          </g>
 
-<ul class="bullets">
-  <li>Distributed virtual machines</li>
-  <li>EVM framework</li>
-  <li>Substrate framework</li>
-  <li>On-chain computation</li>
-  <li>Custom applications</li>
-</ul>
+          <!-- ARROW 1 -->
 
-</div>
+          <path
+            d="M175 90 H215"
+            stroke="#005437"
+            stroke-width="5"
+            fill="none"/>
 
-</div>
+          <path
+            d="M205 78 L220 90 L205 102"
+            fill="#005437"/>
+
+          <!-- CONTRACT -->
+
+          <g fill="none"
+             stroke="#005437"
+             stroke-width="4">
+
+            <rect x="245" y="30"
+                  width="105" height="125"
+                  rx="3"/>
+
+            <path d="M265 65 H330"/>
+            <path d="M265 85 H330"/>
+            <path d="M265 105 H330"/>
+            <path d="M265 125 H315"/>
+
+          </g>
+
+          <!-- ARROW 2 -->
+
+          <path
+            d="M370 90 H410"
+            stroke="#005437"
+            stroke-width="5"
+            fill="none"/>
+
+          <path
+            d="M400 78 L415 90 L400 102"
+            fill="#005437"/>
+
+          <!-- EXECUTION GEARS -->
+
+          <g fill="none"
+             stroke="#005437"
+             stroke-width="4">
+
+            <circle cx="475" cy="75" r="35"/>
+            <circle cx="475" cy="75" r="15"/>
+
+            <circle cx="540" cy="115" r="24"/>
+            <circle cx="540" cy="115" r="10"/>
+
+          </g>
+
+          <!-- LABELS -->
+
+          <g fill="#092522"
+             font-family="Arial, Helvetica, sans-serif"
+             font-size="20"
+             text-anchor="middle">
+
+            <text x="90" y="185">Parties</text>
+
+            <text x="300" y="185">
+              Smart contract
+            </text>
+
+            <text x="505" y="185">
+              Execution
+            </text>
+
+          </g>
+
+        </svg>
+
+      </div>
+
+    </div>
+
+
+    <!-- RIGHT COLUMN -->
+
+    <div>
+
+      <!-- SHA-256 DIAGRAM -->
+
+      <div style="
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        max-width: 510px;
+        margin: 0 auto;
+      ">
+
+        <!-- BLOCK 1 -->
+
+        <div style="
+          display: grid;
+          grid-template-columns: 120px 60px 1fr;
+          align-items: center;
+        ">
+
+          <div style="
+            background: #b7dfcf;
+            padding: 25px 12px;
+            text-align: center;
+            font-size: 22px;
+          ">
+            SHA<br>256
+          </div>
+
+          <div style="
+            color: #005437;
+            font-size: 48px;
+            text-align: center;
+          ">
+            ➜
+          </div>
+
+          <div style="
+            background: #b7dfcf;
+            padding: 25px 15px;
+            font-size: 17px;
+          ">
+            hash 62f51643c1...<br>
+            count 510144806912
+          </div>
+
+        </div>
+
+        <!-- DOWN ARROW -->
+
+        <div style="
+          margin-left: 35px;
+          color: #005437;
+          font-size: 58px;
+          line-height: 1.2;
+        ">
+          ↓
+        </div>
+
+        <!-- BLOCK 2 -->
+
+        <div style="
+          display: grid;
+          grid-template-columns: 120px 60px 1fr;
+          align-items: center;
+        ">
+
+          <div style="
+            background: #b7dfcf;
+            padding: 25px 12px;
+            text-align: center;
+            font-size: 22px;
+          ">
+            SHA<br>256
+          </div>
+
+          <div style="
+            color: #005437;
+            font-size: 48px;
+            text-align: center;
+          ">
+            ➜
+          </div>
+
+          <div style="
+            background: #b7dfcf;
+            padding: 25px 15px;
+            font-size: 17px;
+          ">
+            hash 3d039ef62e...<br>
+            count 510145855488
+          </div>
+
+        </div>
+
+        <!-- DOWN ARROW -->
+
+        <div style="
+          margin-left: 35px;
+          color: #005437;
+          font-size: 58px;
+          line-height: 1.2;
+        ">
+          ↓
+        </div>
+
+        <!-- BLOCK 3 -->
+
+        <div style="
+          display: grid;
+          grid-template-columns: 120px 60px 1fr;
+          align-items: center;
+        ">
+
+          <div style="
+            background: #b7dfcf;
+            padding: 25px 12px;
+            text-align: center;
+            font-size: 22px;
+          ">
+            SHA<br>256
+          </div>
+
+          <div style="
+            color: #005437;
+            font-size: 48px;
+            text-align: center;
+          ">
+            ➜
+          </div>
+
+          <div style="
+            background: #b7dfcf;
+            padding: 25px 15px;
+            font-size: 17px;
+          ">
+            hash c43d862d88...<br>
+            count 510146904064
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- FRAMEWORK FEATURES -->
+
+      <ul style="
+        margin-top: 45px;
+        font-size: 22px;
+        line-height: 1.55;
+        padding-left: 35px;
+      ">
+
+        <li>Distributed virtual machine</li>
+        <li>EVM framework</li>
+        <li>Substrate framework</li>
+        <li>On-chain computation</li>
+        <li>Custom applications</li>
+
+      </ul>
+
+    </div>
+
+  </div>
 
 </section>
-
 <!-- BLOCKCHAIN VS ERP -->
 
 <section class="comparison">
