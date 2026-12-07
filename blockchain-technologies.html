@@ -1,1 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>Blockchain Technologies</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #073b32;
+}
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 35px 45px 70px;
+}
+
+.page-heading {
+  border-left: 6px solid #b7e1d2;
+  padding: 12px 0 12px 35px;
+  margin-bottom: 20px;
+}
+
+.page-heading h1 {
+  margin: 0;
+  color: #005b3b;
+  font-size: clamp(32px, 4vw, 52px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.hero {
+  width: 100%;
+  display: block;
+  aspect-ratio: 2.7 / 1;
+  object-fit: cover;
+  background: #000000;
+}
+
+.section-title {
+  margin: 85px 0 25px;
+  color: #082d2b;
+  font-size: 34px;
+}
+
+.introduction {
+  font-size: 19px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* INTERACTIVE CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 30px 0;
+}
+
+.card {
+  border: 2px solid #b7e1d2;
+  background: #f2faf6;
+  padding: 25px;
+  cursor: pointer;
+  text-align: left;
+  color: #005b3b;
+  font-family: inherit;
+  font-size: 19px;
+  min-height: 130px;
+}
+
+.card:hover {
+  background: #dcefe5;
+}
+
+.card:focus-visible {
+  outline: 3px solid #f47721;
+  outline-offset: 3px;
+}
+
+.card.active {
+  background: #005b3b;
+  color: #ffffff;
+}
+
+.explanation {
+  background: #edf7f1;
+  border-left: 5px solid #005b3b;
+  padding: 25px;
+  font-size: 19px;
+  line-height: 1.65;
+  min-height: 120px;
+}
+
+.explanation h3 {
+  margin: 0 0 12px;
+  color: #005b3b;
+}
+
+/* PROCESS */
+
+.process {
+  margin-top: 55px;
+}
+
+.process h2 {
+  color: #005b3b;
+  font-size: 30px;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 14px;
+  margin-top: 25px;
+}
+
+.step {
+  background: #005b3b;
+  color: white;
+  padding: 22px 15px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.step strong {
+  display: block;
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 750px) {
+  .page {
+    padding: 20px 15px 40px;
+  }
+
+  .page-heading {
+    padding-left: 18px;
+  }
+
+  .section-title {
+    margin-top: 45px;
+    font-size: 28px;
+  }
+
+  .cards,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="page">
+
+  <!-- PAGE HEADING -->
+
+  <header class="page-heading">
+    <h1>Blockchain Technologies</h1>
+  </header>
+
+  <!-- BLOCKCHAIN IMAGE -->
+
+  <img
+    class="hero"
+    src="blockchain-network.png"
+    alt="Interconnected digital blocks representing a blockchain network">
+
+  <!-- INTRODUCTION -->
+
+  <section>
+
+    <h2 class="section-title">
+      What Is Blockchain?
+    </h2>
+
+    <p class="introduction">
+      Blockchain is a distributed digital ledger that
+      records transactions across a network of computers.
+      Instead of relying on a single central authority,
+      participants maintain copies of a shared record.
+      Transactions are grouped into blocks, which are
+      connected using cryptographic techniques.
+    </p>
+
+    <p class="introduction">
+      Explore the three fundamental characteristics
+      of blockchain technology by selecting each card.
+    </p>
+
+    <!-- INTERACTIVE CARDS -->
+
+    <div class="cards">
+
+      <button class="card active"
+        type="button"
+        data-topic="decentralization">
+        1. Decentralization
+      </button>
+
+      <button class="card"
+        type="button"
+        data-topic="transparency">
+        2. Transparency
+      </button>
+
+      <button class="card"
+        type="button"
+        data-topic="immutability">
+        3. Immutability
+      </button>
+
+    </div>
+
+    <div class="explanation"
+      id="explanation"
+      aria-live="polite">
+
+      <h3>Decentralization</h3>
+
+      <p>
+        Blockchain records can be maintained by multiple
+        computers rather than stored exclusively in one
+        central database. Network participants follow
+        agreed rules to validate and update the ledger.
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- PROCESS -->
+
+  <section class="process">
+
+    <h2>How Does Blockchain Work?</h2>
+
+    <p class="introduction">
+      A simplified blockchain transaction follows
+      four stages:
+    </p>
+
+    <div class="steps">
+
+      <div class="step">
+        <strong>1</strong>
+        A transaction is proposed
+      </div>
+
+      <div class="step">
+        <strong>2</strong>
+        The network validates the transaction
+      </div>
+
+      <div class="step">
+        <strong>3</strong>
+        Validated transactions are recorded in a block
+      </div>
+
+      <div class="step">
+        <strong>4</strong>
+        The block is linked to the existing chain
+      </div>
+
+    </div>
+
+  </section>
+
+</main>
+
+<script>
+
+const explanations = {
+
+  decentralization: {
+    title: "Decentralization",
+    text: "Blockchain records can be maintained by multiple computers rather than stored exclusively in one central database. Network participants follow agreed rules to validate and update the ledger."
+  },
+
+  transparency: {
+    title: "Transparency",
+    text: "Blockchain can provide participants with a shared, auditable record of transactions. The information visible to each participant depends on the blockchain's design and access permissions."
+  },
+
+  immutability: {
+    title: "Immutability",
+    text: "Cryptographic links between blocks make unauthorized changes detectable and difficult to carry out. However, the strength of this protection depends on the network's consensus mechanism and security."
+  }
+
+};
+
+const cards = document.querySelectorAll(".card");
+const explanation = document.getElementById("explanation");
+
+cards.forEach(function(card) {
+
+  card.addEventListener("click", function() {
+
+    cards.forEach(function(item) {
+      item.classList.remove("active");
+    });
+
+    card.classList.add("active");
+
+    const topic = explanations[card.dataset.topic];
+
+    explanation.innerHTML =
+      "<h3>" + topic.title + "</h3>" +
+      "<p>" + topic.text + "</p>";
+
+  });
+
+});
+
+</script>
+
+</body>
+</html>
