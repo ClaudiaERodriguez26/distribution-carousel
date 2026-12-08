@@ -39,6 +39,7 @@ body {
   color: #005437;
   font-family: "Arial Narrow", Impact, Arial, sans-serif;
   font-size: 52px;
+  font-weight: 400;
   line-height: 1.1;
 }
 
@@ -56,7 +57,7 @@ body {
   margin-top: 15px;
 }
 
-/* TWO INTERACTIVE CARDS */
+/* INTERACTIVE CARDS */
 
 .cards {
   display: grid;
@@ -124,7 +125,7 @@ body {
   outline-offset: 8px;
 }
 
-/* POP-UP WINDOW */
+/* POP-UP WINDOWS */
 
 .modal[hidden] {
   display: none;
@@ -155,6 +156,7 @@ body {
   color: #005437;
   font-family: "Arial Narrow", Impact, Arial, sans-serif;
   font-size: 42px;
+  font-weight: 400;
   padding: 10px;
 }
 
@@ -166,7 +168,7 @@ body {
 }
 
 .reference-list li {
-  margin-bottom: 12px;
+  margin-bottom: 15px;
 }
 
 .reference-list a {
@@ -198,7 +200,10 @@ body {
   outline-offset: 3px;
 }
 
+/* MOBILE */
+
 @media (max-width: 700px) {
+
   .page {
     padding: 20px;
   }
@@ -223,6 +228,7 @@ body {
   .reference-list {
     font-size: 16px;
   }
+
 }
 
 </style>
@@ -232,10 +238,12 @@ body {
 
 <main class="page">
 
-  <!-- HEADING -->
+  <!-- MAIN HEADING -->
 
   <div class="heading">
+
     <h1>References and Resources</h1>
+
   </div>
 
   <!-- INTRODUCTION -->
@@ -253,11 +261,11 @@ body {
     as of December 2024.
   </p>
 
-  <!-- INTERACTIVE CARDS -->
+  <!-- TWO INTERACTIVE CARDS -->
 
   <div class="cards">
 
-    <!-- REFERENCES -->
+    <!-- REFERENCES CARD -->
 
     <button
       class="card"
@@ -270,13 +278,14 @@ body {
 
         <div class="green-square">
 
-          <svg viewBox="0 0 180 180"
-               fill="none"
-               stroke="#ffffff"
-               stroke-width="4"
-               stroke-linecap="round"
-               stroke-linejoin="round"
-               aria-hidden="true">
+          <svg
+            viewBox="0 0 180 180"
+            fill="none"
+            stroke="#ffffff"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
 
             <path d="M90 42 C70 23 48 22 28 27
                      L25 116 C49 111 71 115 90 131"/>
@@ -302,7 +311,8 @@ body {
 
     </button>
 
-    <!-- RESOURCES -->
+
+    <!-- RESOURCES CARD -->
 
     <button
       class="card"
@@ -315,13 +325,14 @@ body {
 
         <div class="green-square">
 
-          <svg viewBox="0 0 180 180"
-               fill="none"
-               stroke="#ffffff"
-               stroke-width="4"
-               stroke-linecap="round"
-               stroke-linejoin="round"
-               aria-hidden="true">
+          <svg
+            viewBox="0 0 180 180"
+            fill="none"
+            stroke="#ffffff"
+            stroke-width="4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
 
             <path d="M20 45 H70 L85 60 H155 V130 H20 Z"/>
 
@@ -350,14 +361,18 @@ body {
 
 </main>
 
-<!-- REFERENCES POP-UP -->
+
+<!-- =====================================
+ REFERENCES POP-UP
+===================================== -->
 
 <div class="modal" id="referencesModal" hidden>
 
-  <div class="modal-content"
-       role="dialog"
-       aria-modal="true"
-       aria-labelledby="referencesTitle">
+  <div
+    class="modal-content"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="referencesTitle">
 
     <h2 class="modal-title" id="referencesTitle">
       References
@@ -365,68 +380,124 @@ body {
 
     <ul class="reference-list">
 
+      <!-- REFERENCE 1 -->
+
       <li>
         <em>Asian Paints: A Story of Distribution Excellence.</em>
         (2019).
       </li>
 
+      <!-- REFERENCE 2 -->
+
       <li>
         Bousquette, I. (2022, December 15).
         Blockchain fails to gain traction in the enterprise.
         <em>The Wall Street Journal.</em>
-        <a href="https://www.wsj.com/articles/blockchain-fails-to-gain-traction-in-the-enterprise-11671057528"
-           target="_blank" rel="noopener noreferrer">URL</a>
+
+        <a
+          href="https://www.wsj.com/articles/blockchain-fails-to-gain-traction-in-the-enterprise-11671057528"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- REFERENCE 3 -->
 
       <li>
         Crawley, J. (2022, November 17).
         <em>Australian Securities Exchange cancels
         blockchain-based clearing system at $168M cost.</em>
         CoinDesk.
-        <a href="https://www.coindesk.com/business/2022/11/17/australian-securities-exchange-cancels-blockchain-based-clearing-system-at-168m-cost?_gl=1*111xw8z*_up*MQ..*_ga*MTYwMzA3MDE1Ny4xNzA4NTEwOTY0*_ga_VM3STRYVN8*MTcwODUxMDk2Mi4xLjAuMTcwODUxMDk2Mi4wLjAuMA"
-           target="_blank" rel="noopener noreferrer">URL</a>
+
+        <a
+          href="https://www.coindesk.com/business/2022/11/17/australian-securities-exchange-cancels-blockchain-based-clearing-system-at-168m-cost?_gl=1*111xw8z*_up*MQ..*_ga*MTYwMzA3MDE1Ny4xNzA4NTEwOTY0*_ga_VM3STRYVN8*MTcwODUxMDk2Mi4xLjAuMTcwODUxMDk2Mi4wLjAuMA"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- REFERENCE 4 -->
 
       <li>
         Dornier, P.-P., &amp; Ernst, R. (1997).
-        The Logistics Impact of the Channel Tunnel.
-        Interfaces, 27(3), 298.
+        The logistics impact of the Channel Tunnel.
+        <em>Interfaces, 27</em>(3), 39–59.
+
+        <a
+          href="https://ideas.repec.org/a/inm/orinte/v27y1997i3p39-59.html"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- REFERENCE 5 -->
 
       <li>
         Gaiha, A., &amp; Gaur, V. (2020, May–June).
         Building a transparent supply chain.
         <em>Harvard Business Review.</em>
+
+        <a
+          href="https://store.hbr.org/product/building-a-transparent-supply-chain/R2003F"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
 
+      <!-- REFERENCE 6 -->
+
       <li>
-        Gupta, S., Duncan, S., Mondal, T., &amp; Madhur, M.
-        (2020, April). HFS top 10 enterprise blockchain
-        service 2020: Excerpt for EY.
+        Gupta, S., Duncan, S., Mondal, T.,
+        &amp; Madhur, M. (2020, April).
+        <em>HFS top 10 enterprise blockchain services
+        2020: Excerpt for EY.</em>
         HFS Research.
+
+        <a
+          href="https://www.readkong.com/page/hfs-top-10-enterprise-blockchain-services-2020-excerpt-3046858"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
 
+      <!-- REFERENCE 7 -->
+
       <li>
-        Kemmer L., et al. (2018).
-        Reinforcement learning for supply chain optimization.
+        Kemmer, L., et al. (2018).
+        <em>Reinforcement learning for supply chain
+        optimization.</em>
         GitHub.
+
+        <a
+          href="https://github.com/LukasKemmer/INF581"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- REFERENCE 8 -->
 
       <li>
         Jha, S. (2017, August 28).
         Revealed: How Asian Paints leveraged digital
         innovations to become customer centric.
-        Economic Times.
+        <em>Economic Times.</em>
+
+        <a
+          href="https://cio.economictimes.indiatimes.com/news/strategy-and-management/revealed-how-asian-paints-leveraged-digital-innovations-to-become-customer-centric/60053105"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- REFERENCE 9 -->
 
       <li>
         Lopez, E. (2022, November 30).
         Maersk, IBM to shut down blockchain joint venture
         TradeLens.
-        Supply Chain Dive.
-        <a href="https://www.supplychaindive.com/news/Maersk-IBM-shut-down-TradeLens/637580/"
-           target="_blank" rel="noopener noreferrer">URL</a>
+        <em>Supply Chain Dive.</em>
+
+        <a
+          href="https://www.supplychaindive.com/news/Maersk-IBM-shut-down-TradeLens/637580/"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- REFERENCE 10 -->
 
       <li>
         Lewison, D. M. (1996).
@@ -434,60 +505,89 @@ body {
         Dryden Press/Harcourt Brace College Publishers.
       </li>
 
+      <!-- REFERENCE 11 -->
+
       <li>
-        Lorimer, S. E., Sinha P., &amp; Zoltners, A. A.
-        (2004). <em>Sales force design for strategic
-        advantage</em> (p. 8).
+        Zoltners, A. A., Sinha, P.,
+        &amp; Lorimer, S. E. (2004).
+        <em>Sales force design for strategic advantage.</em>
         Palgrave Macmillan.
+
+        <a
+          href="https://link.springer.com/book/10.1057/9780230514928"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- REFERENCE 12 -->
 
       <li>
         Partz, H. (2023, May 8).
-        Tencent-backed Everledger collapses amid lack of
-        funding: Report.
-        Cointelegraph.
-        <a href="https://cointelegraph.com/news/tencent-backed-everledger-collapses-amid-lack-of-funding-report"
-           target="_blank" rel="noopener noreferrer">URL</a>
+        Tencent-backed Everledger collapses amid lack
+        of funding: Report.
+        <em>Cointelegraph.</em>
+
+        <a
+          href="https://cointelegraph.com/news/tencent-backed-everledger-collapses-amid-lack-of-funding-report"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- REFERENCE 13 -->
 
       <li>
         Wragg, E. (2022, June 6).
         <em>we.trade calls it quits after running out of cash.</em>
         Global Trade Review.
-        <a href="https://www.gtreview.com/news/top-stories/we-trade-calls-it-quits-after-running-out-of-cash/"
-           target="_blank" rel="noopener noreferrer">URL</a>
+
+        <a
+          href="https://www.gtreview.com/news/top-stories/we-trade-calls-it-quits-after-running-out-of-cash/"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- REFERENCE 14 -->
 
       <li>
         Wragg, E. (2023, February 23).
         <em>Marco Polo brings in liquidators as funds run dry.</em>
         Global Trade Review.
-        <a href="https://www.gtreview.com/news/top-stories/marco-polo-brings-in-liquidators-as-funds-run-dry/"
-           target="_blank" rel="noopener noreferrer">URL</a>
+
+        <a
+          href="https://www.gtreview.com/news/top-stories/marco-polo-brings-in-liquidators-as-funds-run-dry/"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
 
     </ul>
 
     <div class="close-area">
-      <button class="close-button"
-              type="button"
-              data-close="referencesModal">
+
+      <button
+        class="close-button"
+        type="button"
+        data-close="referencesModal">
         Close
       </button>
+
     </div>
 
   </div>
 
 </div>
 
-<!-- RESOURCES POP-UP -->
+
+<!-- =====================================
+ RESOURCES POP-UP
+===================================== -->
 
 <div class="modal" id="resourcesModal" hidden>
 
-  <div class="modal-content"
-       role="dialog"
-       aria-modal="true"
-       aria-labelledby="resourcesTitle">
+  <div
+    class="modal-content"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="resourcesTitle">
 
     <h2 class="modal-title" id="resourcesTitle">
       Resources
@@ -495,76 +595,124 @@ body {
 
     <ul class="reference-list">
 
-      <li>
-        Amazon. (2016, December 5).
-        <em>Introducing Amazon Go and the world's most
-        advanced shopping technology</em> [Video].
-        YouTube.
-        <a href="https://www.youtube.com/watch?v=NrmMk1Myrxc"
-           target="_blank" rel="noopener noreferrer">URL</a>
-      </li>
+      <!-- RESOURCE 1 -->
 
       <li>
-        Barinka, A., Patton, L., &amp; Schlangenstein, M.
-        (2013, December 26).
+        Amazon. (2016, December 5).
+        <em>Introducing Amazon Go and the world's
+        most advanced shopping technology</em>
+        [Video]. YouTube.
+
+        <a
+          href="https://www.youtube.com/watch?v=NrmMk1Myrxc"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
+      </li>
+
+      <!-- RESOURCE 2 -->
+
+      <li>
+        Barinka, A., Patton, L.,
+        &amp; Schlangenstein, M. (2013, December 26).
         <em>UPS shipping delays show perils of stores
         overpromising.</em>
         Bloomberg.
-        <a href="https://www.bloomberg.com/news/articles/2013-12-25/ups-says-some-shipments-not-delivered-by-today-on-volume#xj4y7vzkg"
-           target="_blank" rel="noopener noreferrer">URL</a>
+
+        <a
+          href="https://www.bloomberg.com/news/articles/2013-12-25/ups-says-some-shipments-not-delivered-by-today-on-volume#xj4y7vzkg"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- RESOURCE 3: CGI -->
 
       <li>
         CGI. (2017, January 12).
-        <em>CGI omnichannel – The future of retail</em>
+        <em>CGI Omnichannel – The Future of Retail</em>
         [Video]. YouTube.
+
+        <a
+          href="https://www.youtube.com/watch?v=XxeOl1CCNOw"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- RESOURCE 4: L'OREAL -->
 
       <li>
         L'Oréal Groupe. (2019, October 14).
-        <em>Lubomira Rochet, L'Oréal Chief Digital Officer
-        on CNBC</em> [Video]. YouTube.
+        <em>Lubomira Rochet, L'Oréal Chief Digital
+        Officer on CNBC</em>
+        [Video]. YouTube.
+
+        <a
+          href="https://www.youtube.com/watch?v=aMEsnLtFsU0"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- RESOURCE 5 -->
 
       <li>
         Markoff, R., &amp; Seifert, R. W.
         (2019, May 14).
         <em>Is demand planning ready for AI?</em>
         CSCMP's Supply Chain Quarterly.
-        <a href="https://www.thescxchange.com/articles/1928-is-demand-planning-ready-for-ai"
-           target="_blank" rel="noopener noreferrer">URL</a>
+
+        <a
+          href="https://www.thescxchange.com/articles/1928-is-demand-planning-ready-for-ai"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- RESOURCE 6 -->
 
       <li>
         Neurolabs. (2021, August 4).
         <em>Real-time shelf monitoring using Neurolabs</em>
         [Video]. YouTube.
-        <a href="https://www.youtube.com/watch?v=GnN1gvO9Yeo"
-           target="_blank" rel="noopener noreferrer">URL</a>
+
+        <a
+          href="https://www.youtube.com/watch?v=GnN1gvO9Yeo"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
+
+      <!-- RESOURCE 7 -->
 
       <li>
         Yarrow, J. (2012, June 22).
-        <em>If it weren't for Tim Cook, the iPad would have
-        cost $5,000.</em>
+        <em>If it weren't for Tim Cook, the iPad
+        would have cost $5,000.</em>
         Business Insider.
-        <a href="https://www.businessinsider.com/if-it-werent-for-tim-cook-the-ipad-would-have-cost-5000-2012-3"
-           target="_blank" rel="noopener noreferrer">URL</a>
+
+        <a
+          href="https://www.businessinsider.com/if-it-werent-for-tim-cook-the-ipad-would-have-cost-5000-2012-3"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
 
     </ul>
 
     <div class="close-area">
-      <button class="close-button"
-              type="button"
-              data-close="resourcesModal">
+
+      <button
+        class="close-button"
+        type="button"
+        data-close="resourcesModal">
         Close
       </button>
+
     </div>
 
   </div>
 
 </div>
+
+
+<!-- =====================================
+ INTERACTIVE JAVASCRIPT
+===================================== -->
 
 <script>
 
@@ -579,14 +727,22 @@ document.querySelectorAll("[data-modal]").forEach(function(button) {
     const modalName = button.dataset.modal + "Modal";
     const modal = document.getElementById(modalName);
 
+    if (!modal) {
+      return;
+    }
+
     modal.hidden = false;
 
     const closeButton = modal.querySelector(".close-button");
-    closeButton.focus();
+
+    if (closeButton) {
+      closeButton.focus();
+    }
 
   });
 
 });
+
 
 function closeModal(modal) {
 
@@ -598,16 +754,21 @@ function closeModal(modal) {
 
 }
 
+
 document.querySelectorAll("[data-close]").forEach(function(button) {
 
   button.addEventListener("click", function() {
 
     const modal = document.getElementById(button.dataset.close);
-    closeModal(modal);
+
+    if (modal) {
+      closeModal(modal);
+    }
 
   });
 
 });
+
 
 document.querySelectorAll(".modal").forEach(function(modal) {
 
@@ -620,6 +781,7 @@ document.querySelectorAll(".modal").forEach(function(modal) {
   });
 
 });
+
 
 document.addEventListener("keydown", function(event) {
 
