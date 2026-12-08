@@ -2,6 +2,7 @@
 <html lang="en">
 
 <head>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
@@ -232,6 +233,7 @@ body {
 }
 
 </style>
+
 </head>
 
 <body>
@@ -241,9 +243,7 @@ body {
   <!-- MAIN HEADING -->
 
   <div class="heading">
-
     <h1>References and Resources</h1>
-
   </div>
 
   <!-- INTRODUCTION -->
@@ -270,7 +270,8 @@ body {
     <button
       class="card"
       type="button"
-      data-modal="references">
+      data-modal="references"
+      aria-haspopup="dialog">
 
       <div class="icon-background">
 
@@ -311,13 +312,13 @@ body {
 
     </button>
 
-
     <!-- RESOURCES CARD -->
 
     <button
       class="card"
       type="button"
-      data-modal="resources">
+      data-modal="resources"
+      aria-haspopup="dialog">
 
       <div class="icon-background">
 
@@ -361,10 +362,7 @@ body {
 
 </main>
 
-
-<!-- =====================================
- REFERENCES POP-UP
-===================================== -->
+<!-- REFERENCES POP-UP -->
 
 <div class="modal" id="referencesModal" hidden>
 
@@ -372,7 +370,8 @@ body {
     class="modal-content"
     role="dialog"
     aria-modal="true"
-    aria-labelledby="referencesTitle">
+    aria-labelledby="referencesTitle"
+    tabindex="-1">
 
     <h2 class="modal-title" id="referencesTitle">
       References
@@ -380,11 +379,16 @@ body {
 
     <ul class="reference-list">
 
-      <!-- REFERENCE 1 -->
+      <!-- REFERENCE 1: ASIAN PAINTS -->
 
       <li>
         <em>Asian Paints: A Story of Distribution Excellence.</em>
         (2019).
+
+        <a
+          href="https://www.scribd.com/presentation/411605890/Asian-Paints"
+          target="_blank"
+          rel="noopener noreferrer">URL</a>
       </li>
 
       <!-- REFERENCE 2 -->
@@ -505,13 +509,13 @@ body {
         Dryden Press/Harcourt Brace College Publishers.
       </li>
 
-      <!-- REFERENCE 11 -->
+      <!-- REFERENCE 11: ORIGINAL AUTHOR ORDER -->
 
       <li>
-        Zoltners, A. A., Sinha, P.,
-        &amp; Lorimer, S. E. (2004).
-        <em>Sales force design for strategic advantage.</em>
-        Palgrave Macmillan.
+        Lorimer, S. E., Sinha, P., &amp; Zoltners, A. A.
+        (2004).
+        <em>Sales force design for strategic advantage</em>
+        (p. 8). Palgrave Macmillan.
 
         <a
           href="https://link.springer.com/book/10.1057/9780230514928"
@@ -576,10 +580,7 @@ body {
 
 </div>
 
-
-<!-- =====================================
- RESOURCES POP-UP
-===================================== -->
+<!-- RESOURCES POP-UP -->
 
 <div class="modal" id="resourcesModal" hidden>
 
@@ -587,7 +588,8 @@ body {
     class="modal-content"
     role="dialog"
     aria-modal="true"
-    aria-labelledby="resourcesTitle">
+    aria-labelledby="resourcesTitle"
+    tabindex="-1">
 
     <h2 class="modal-title" id="resourcesTitle">
       Resources
@@ -709,10 +711,7 @@ body {
 
 </div>
 
-
-<!-- =====================================
- INTERACTIVE JAVASCRIPT
-===================================== -->
+<!-- INTERACTIVE JAVASCRIPT -->
 
 <script>
 
@@ -743,7 +742,6 @@ document.querySelectorAll("[data-modal]").forEach(function(button) {
 
 });
 
-
 function closeModal(modal) {
 
   modal.hidden = true;
@@ -753,7 +751,6 @@ function closeModal(modal) {
   }
 
 }
-
 
 document.querySelectorAll("[data-close]").forEach(function(button) {
 
@@ -769,7 +766,6 @@ document.querySelectorAll("[data-close]").forEach(function(button) {
 
 });
 
-
 document.querySelectorAll(".modal").forEach(function(modal) {
 
   modal.addEventListener("click", function(event) {
@@ -781,7 +777,6 @@ document.querySelectorAll(".modal").forEach(function(modal) {
   });
 
 });
-
 
 document.addEventListener("keydown", function(event) {
 
