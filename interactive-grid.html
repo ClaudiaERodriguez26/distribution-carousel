@@ -5,8 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>AI Interactive Grid</title>
 
-<style>
+<!-- LOAD LATO FONT -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
 
+<style>
 /* GLOBAL SETTINGS */
 * {
  box-sizing: border-box;
@@ -17,9 +21,9 @@ html, body {
  min-height: 100%;
 }
 
-/* LATO EXTENDED FONT */
+/* LATO FONT - MATCHES CANVAS */
 body {
- font-family: "Lato Extended", "Lato", Arial, sans-serif;
+ font-family: "Lato", Arial, sans-serif;
  color: #ffffff;
 
  /* BACKGROUND IMAGE */
@@ -236,11 +240,9 @@ button {
 
   <!-- ROW 1 / COLUMN 1 -->
   <div class="item">
-
    <div class="item-title">
     Data Processing and Integration
    </div>
-
    <button
     class="open-btn"
     type="button"
@@ -252,16 +254,13 @@ button {
     )">
     +
    </button>
-
   </div>
 
   <!-- ROW 1 / COLUMN 2 -->
   <div class="item">
-
    <div class="item-title">
     Predictive Analytics
    </div>
-
    <button
     class="open-btn"
     type="button"
@@ -273,16 +272,13 @@ button {
     )">
     +
    </button>
-
   </div>
 
   <!-- ROW 1 / COLUMN 3 -->
   <div class="item">
-
    <div class="item-title">
     Clustering Algorithms
    </div>
-
    <button
     class="open-btn"
     type="button"
@@ -294,16 +290,13 @@ button {
     )">
     +
    </button>
-
   </div>
 
   <!-- ROW 2 / COLUMN 1 -->
   <div class="item">
-
    <div class="item-title">
     Optimization
    </div>
-
    <button
     class="open-btn"
     type="button"
@@ -315,16 +308,13 @@ button {
     )">
     +
    </button>
-
   </div>
 
   <!-- ROW 2 / COLUMN 2 -->
   <div class="item">
-
    <div class="item-title">
     Dynamic Adjustment
    </div>
-
    <button
     class="open-btn"
     type="button"
@@ -336,16 +326,13 @@ button {
     )">
     +
    </button>
-
   </div>
 
   <!-- ROW 2 / COLUMN 3 -->
   <div class="item">
-
    <div class="item-title">
     Route Optimization
    </div>
-
    <button
     class="open-btn"
     type="button"
@@ -357,16 +344,13 @@ button {
     )">
     +
    </button>
-
   </div>
 
   <!-- ROW 3 / COLUMN 1 -->
   <div class="item">
-
    <div class="item-title">
     Simulation and Scenario Analysis
    </div>
-
    <button
     class="open-btn"
     type="button"
@@ -378,16 +362,13 @@ button {
     )">
     +
    </button>
-
   </div>
 
   <!-- ROW 3 / COLUMN 2 -->
   <div class="item">
-
    <div class="item-title">
     Machine Learning
    </div>
-
    <button
     class="open-btn"
     type="button"
@@ -399,16 +380,13 @@ button {
     )">
     +
    </button>
-
   </div>
 
   <!-- ROW 3 / COLUMN 3 -->
   <div class="item">
-
    <div class="item-title">
     Salesforce Feedback Integration
    </div>
-
    <button
     class="open-btn"
     type="button"
@@ -420,7 +398,6 @@ button {
     )">
     +
    </button>
-
   </div>
 
  </div>
@@ -447,7 +424,6 @@ button {
   </div>
 
   <div class="close-area">
-
    <button
     class="close-btn"
     id="closeButton"
@@ -455,7 +431,6 @@ button {
     onclick="closeModal()">
     Close
    </button>
-
   </div>
 
  </div>
@@ -487,7 +462,6 @@ function openModal(button, title, text) {
  setTimeout(function() {
   closeButton.focus();
  }, 50);
-
 }
 
 function closeModal() {
@@ -499,7 +473,6 @@ function closeModal() {
  if (activeButton) {
   activeButton.focus();
  }
-
 }
 
 modal.addEventListener("click", function(event) {
@@ -507,7 +480,6 @@ modal.addEventListener("click", function(event) {
  if (event.target === modal) {
   closeModal();
  }
-
 });
 
 document.addEventListener("keydown", function(event) {
@@ -518,7 +490,6 @@ document.addEventListener("keydown", function(event) {
  ) {
   closeModal();
  }
-
 });
 
 </script>
