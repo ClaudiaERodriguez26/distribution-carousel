@@ -1,169 +1,163 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Distribution Models Carousel</title>
 
-<style>
+<!-- LOAD LATO FONT AS FALLBACK -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
 
+<style>
 * {
-  box-sizing: border-box;
+ box-sizing: border-box;
 }
 
 html,
 body {
-  margin: 0;
-  padding: 0;
-  background: #ffffff;
-  font-family: Arial, sans-serif;
-  color: #10201d;
+ margin: 0;
+ padding: 0;
+ background: #ffffff;
+ font-family: "Lato Extended", "Lato", Arial, sans-serif;
+ color: #10201d;
 }
 
 body {
-  padding: 20px;
+ padding: 20px;
 }
 
 /* MAIN CAROUSEL */
-
 .carousel {
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  border-top: 5px solid #f47721;
-  border-bottom: 5px solid #f47721;
-  padding: 25px 20px 18px;
+ width: 100%;
+ max-width: 1200px;
+ margin: 0 auto;
+ border-top: 5px solid #f47721;
+ border-bottom: 5px solid #f47721;
+ padding: 25px 20px 18px;
 }
 
 /* SLIDES */
-
 .slide {
-  display: none;
+ display: none;
 }
 
 .slide.active {
-  display: block;
+ display: block;
 }
 
 /* CONTENT AREA */
-
 .content {
-  display: flex;
-  gap: 30px;
-  align-items: flex-start;
-  min-height: 360px;
+ display: flex;
+ gap: 30px;
+ align-items: flex-start;
+ min-height: 360px;
 }
 
 /* IMAGE AREA */
-
 .image {
-  width: 46%;
-  height: 360px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+ width: 46%;
+ height: 360px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
 }
 
 .image img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-  display: block;
+ width: 100%;
+ height: 100%;
+ object-fit: contain;
+ display: block;
 }
 
 /* GREEN TEXT BOX */
-
 .description {
-  width: 54%;
-  border: 3px solid #a8d49f;
-  padding: 18px;
-  font-size: 18px;
-  line-height: 1.4;
-  align-self: flex-start;
+ width: 54%;
+ border: 3px solid #a8d49f;
+ padding: 18px;
+ font-size: 18px;
+ line-height: 1.4;
+ align-self: flex-start;
 }
 
 .description p {
-  margin: 0;
+ margin: 0;
 }
 
 .source {
-  margin-top: 18px;
-  text-align: right;
-  font-size: 15px;
+ margin-top: 18px;
+ text-align: right;
+ font-size: 15px;
 }
 
 /* NAVIGATION */
-
 .navigation {
-  width: 100%;
-  min-height: 60px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  margin-top: 20px;
+ width: 100%;
+ min-height: 60px;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ margin-top: 20px;
 }
 
 .navigation-space {
-  width: 140px;
+ width: 140px;
 }
 
 button {
-  min-width: 140px;
-  background-color: #f47721;
-  color: #ffffff;
-  border: none;
-  padding: 12px 20px;
-  font-size: 17px;
-  cursor: pointer;
+ font-family: inherit;
+ min-width: 140px;
+ background-color: #f47721;
+ color: #ffffff;
+ border: none;
+ padding: 12px 20px;
+ font-size: 17px;
+ cursor: pointer;
 }
 
 button:hover {
-  background-color: #d95f0e;
+ background-color: #d95f0e;
 }
 
 button:focus {
-  outline: 3px solid #00583d;
-  outline-offset: 3px;
+ outline: 3px solid #00583d;
+ outline-offset: 3px;
 }
 
 .counter {
-  color: #00583d;
-  font-size: 16px;
-  font-weight: bold;
-  text-align: center;
+ color: #00583d;
+ font-size: 16px;
+ font-weight: bold;
+ text-align: center;
 }
 
 /* MOBILE */
-
 @media (max-width: 750px) {
+ .content {
+  flex-direction: column;
+  min-height: 0;
+ }
 
-  .content {
-    flex-direction: column;
-    min-height: 0;
-  }
+ .image {
+  width: 100%;
+  height: 280px;
+ }
 
-  .image {
-    width: 100%;
-    height: 280px;
-  }
+ .description {
+  width: 100%;
+ }
 
-  .description {
-    width: 100%;
-  }
+ .navigation-space {
+  width: 90px;
+ }
 
-  .navigation-space {
-    width: 90px;
-  }
-
-  button {
-    min-width: auto;
-    padding: 10px 14px;
-    font-size: 15px;
-  }
+ button {
+  min-width: auto;
+  padding: 10px 14px;
+  font-size: 15px;
+ }
 }
-
 </style>
 </head>
 
@@ -171,270 +165,199 @@ button:focus {
 
 <div class="carousel">
 
-
 <!-- SLIDE 1 -->
-
 <div class="slide active">
-
-  <div class="content">
-
-    <div class="image">
-      <img
-        src="traditional-channel.png"
-        alt="Traditional marketing channel diagram">
-    </div>
-
-    <div class="description">
-
-      <p>
-        Traditional marketing channel decisions might look like this
-        as goods or services move to the consumers via simple intermediaries.
-      </p>
-
-    </div>
-
+ <div class="content">
+  <div class="image">
+   <img
+    src="traditional-channel.png"
+    alt="Traditional marketing channel diagram">
   </div>
-
+  <div class="description">
+   <p>
+    Traditional marketing channel decisions might look like this
+    as goods or services move to the consumers via simple intermediaries.
+   </p>
+  </div>
+ </div>
 </div>
-
 
 <!-- SLIDE 2 -->
-
 <div class="slide">
-
-  <div class="content">
-
-    <div class="image">
-      <img
-        src="electronic-channel.png"
-        alt="Electronic sales channel diagram">
-    </div>
-
-    <div class="description">
-
-      <p>
-        For the electronics sector, sales channels might see products
-        and services move from the producer to the customer like this.
-      </p>
-
-    </div>
-
+ <div class="content">
+  <div class="image">
+   <img
+    src="electronic-channel.png"
+    alt="Electronic sales channel diagram">
   </div>
-
+  <div class="description">
+   <p>
+    For the electronics sector, sales channels might see products
+    and services move from the producer to the customer like this.
+   </p>
+  </div>
+ </div>
 </div>
-
 
 <!-- SLIDE 3 -->
-
 <div class="slide">
-
-  <div class="content">
-
-    <div class="image">
-      <img
-        src="intensive-distribution.png"
-        alt="Intensive distribution diagram">
-    </div>
-
-    <div class="description">
-
-      <p>
-        As illustrated here, intensive distribution in sales involves
-        maximizing product availability by partnering with numerous
-        channels and outlets in a given market. This strategy aims to
-        saturate the market and make the product easily accessible to
-        a wide audience and is particularly suitable for high-demand,
-        commonly purchased items.
-      </p>
-
-      <div class="source">
-        Image adapted from: (Lewison, 1996)
-      </div>
-
-    </div>
-
+ <div class="content">
+  <div class="image">
+   <img
+    src="intensive-distribution.png"
+    alt="Intensive distribution diagram">
   </div>
-
+  <div class="description">
+   <p>
+    As illustrated here, intensive distribution in sales involves
+    maximizing product availability by partnering with numerous
+    channels and outlets in a given market. This strategy aims to
+    saturate the market and make the product easily accessible to
+    a wide audience and is particularly suitable for high-demand,
+    commonly purchased items.
+   </p>
+   <div class="source">
+    Image adapted from: (Lewison, 1996)
+   </div>
+  </div>
+ </div>
 </div>
-
 
 <!-- SLIDE 4 -->
-
 <div class="slide">
-
-  <div class="content">
-
-    <div class="image">
-      <img
-        src="selective-distribution.png"
-        alt="Selective distribution diagram">
-    </div>
-
-    <div class="description">
-
-      <p>
-        Selective distribution takes a more controlled approach by
-        strategically choosing specific channels for product distribution.
-        Outlets are carefully selected based on factors such as brand image,
-        target audience, and product characteristics. Again, AI can analyze
-        vast amounts of data to identify the most effective channels,
-        predict consumer preferences, and optimize inventory management.
-        This improves efficiency and tailors distribution efforts to
-        maximize the impact on sales and customer satisfaction.
-      </p>
-
-      <div class="source">
-        Image adapted from: (Lewison, 1996)
-      </div>
-
-    </div>
-
+ <div class="content">
+  <div class="image">
+   <img
+    src="selective-distribution.png"
+    alt="Selective distribution diagram">
   </div>
-
+  <div class="description">
+   <p>
+    Selective distribution takes a more controlled approach by
+    strategically choosing specific channels for product distribution.
+    Outlets are carefully selected based on factors such as brand image,
+    target audience, and product characteristics. Again, AI can analyze
+    vast amounts of data to identify the most effective channels,
+    predict consumer preferences, and optimize inventory management.
+    This improves efficiency and tailors distribution efforts to
+    maximize the impact on sales and customer satisfaction.
+   </p>
+   <div class="source">
+    Image adapted from: (Lewison, 1996)
+   </div>
+  </div>
+ </div>
 </div>
-
 
 <!-- SLIDE 5 -->
-
 <div class="slide">
-
-  <div class="content">
-
-    <div class="image">
-      <img
-        src="exclusive-distribution.png"
-        alt="Exclusive distribution diagram">
-    </div>
-
-    <div class="description">
-
-      <p>
-        Exclusive distribution focuses the number of outlets further
-        to a carefully chosen network. AI contributes by identifying
-        optimal partners, fine-tuning product placement, and enhancing
-        overall strategy. By incorporating AI into exclusive distribution
-        models, companies can ensure a more refined and targeted approach,
-        ultimately elevating the exclusivity and effectiveness of their
-        distribution strategy.
-      </p>
-
-      <div class="source">
-        Image adapted from: (Lewison, 1996)
-      </div>
-
-    </div>
-
+ <div class="content">
+  <div class="image">
+   <img
+    src="exclusive-distribution.png"
+    alt="Exclusive distribution diagram">
   </div>
-
+  <div class="description">
+   <p>
+    Exclusive distribution focuses the number of outlets further
+    to a carefully chosen network. AI contributes by identifying
+    optimal partners, fine-tuning product placement, and enhancing
+    overall strategy. By incorporating AI into exclusive distribution
+    models, companies can ensure a more refined and targeted approach,
+    ultimately elevating the exclusivity and effectiveness of their
+    distribution strategy.
+   </p>
+   <div class="source">
+    Image adapted from: (Lewison, 1996)
+   </div>
+  </div>
+ </div>
 </div>
-
 
 <!-- NAVIGATION -->
-
 <div class="navigation">
 
-  <div class="navigation-space">
+ <div class="navigation-space">
+  <button
+   id="previous"
+   type="button"
+   onclick="previousSlide()">
+   &#10094; Previous
+  </button>
+ </div>
 
-    <button
-      id="previous"
-      type="button"
-      onclick="previousSlide()">
-      &#10094; Previous
-    </button>
+ <div class="counter" id="counter">
+  1 of 5
+ </div>
 
-  </div>
-
-  <div
-    class="counter"
-    id="counter">
-    1 of 5
-  </div>
-
-  <div class="navigation-space">
-
-    <button
-      id="next"
-      type="button"
-      onclick="nextSlide()">
-      Next &#10095;
-    </button>
-
-  </div>
+ <div class="navigation-space">
+  <button
+   id="next"
+   type="button"
+   onclick="nextSlide()">
+   Next &#10095;
+  </button>
+ </div>
 
 </div>
 
 </div>
-
 
 <script>
-
 var current = 0;
 
 var slides =
-  document.querySelectorAll(".slide");
+ document.querySelectorAll(".slide");
 
 var previousButton =
-  document.getElementById("previous");
+ document.getElementById("previous");
 
 var nextButton =
-  document.getElementById("next");
+ document.getElementById("next");
 
 var counter =
-  document.getElementById("counter");
-
+ document.getElementById("counter");
 
 function showSlide() {
-
-  for (var i = 0; i < slides.length; i++) {
-
-    if (i === current) {
-      slides[i].classList.add("active");
-    } else {
-      slides[i].classList.remove("active");
-    }
-
-  }
-
-  counter.textContent =
-    (current + 1) + " of " + slides.length;
-
-  if (current === 0) {
-    previousButton.style.visibility = "hidden";
+ for (var i = 0; i < slides.length; i++) {
+  if (i === current) {
+   slides[i].classList.add("active");
   } else {
-    previousButton.style.visibility = "visible";
+   slides[i].classList.remove("active");
   }
+ }
 
-  if (current === slides.length - 1) {
-    nextButton.style.visibility = "hidden";
-  } else {
-    nextButton.style.visibility = "visible";
-  }
+ counter.textContent =
+  (current + 1) + " of " + slides.length;
 
+ if (current === 0) {
+  previousButton.style.visibility = "hidden";
+ } else {
+  previousButton.style.visibility = "visible";
+ }
+
+ if (current === slides.length - 1) {
+  nextButton.style.visibility = "hidden";
+ } else {
+  nextButton.style.visibility = "visible";
+ }
 }
-
 
 function nextSlide() {
-
-  if (current < slides.length - 1) {
-    current = current + 1;
-    showSlide();
-  }
-
+ if (current < slides.length - 1) {
+  current = current + 1;
+  showSlide();
+ }
 }
-
 
 function previousSlide() {
-
-  if (current > 0) {
-    current = current - 1;
-    showSlide();
-  }
-
+ if (current > 0) {
+  current = current - 1;
+  showSlide();
+ }
 }
 
-
 showSlide();
-
 </script>
 
 </body>
