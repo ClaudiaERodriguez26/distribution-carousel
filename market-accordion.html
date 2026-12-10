@@ -1,283 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>Market Overview</title>
 
-<style>
+<!-- LOAD LATO FONT AS FALLBACK -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
 
+<style>
 * {
-  box-sizing: border-box;
+ box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  padding: 16px 0;
-  background: #ffffff;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #062b2b;
+ margin: 0;
+ padding: 16px 0;
+ background: #ffffff;
+ font-family: "Lato Extended", "Lato", Arial, Helvetica, sans-serif;
+ color: #062b2b;
 }
 
 /* MAIN ACCORDION - CENTERED WITH WHITE SPACE ON BOTH SIDES */
 .accordion {
-  width: 74%;
-  max-width: 1500px;
-  margin: 0 auto;
+ width: 74%;
+ max-width: 1500px;
+ margin: 0 auto;
 }
 
 /* EACH SECTION */
 .section {
-  width: 100%;
-  margin-bottom: 10px;
+ width: 100%;
+ margin-bottom: 10px;
 }
 
 /* GRAY HEADER */
 .accordion-button {
-  width: 100%;
-  min-height: 70px;
-
-  border: none;
-  background-color: #eeeeee;
-
-  color: #006747;
-
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 22px;
-  font-weight: 500;
-
-  padding: 0 24px;
-
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  cursor: pointer;
-  text-align: left;
+ width: 100%;
+ min-height: 70px;
+ border: none;
+ background-color: #eeeeee;
+ color: #006747;
+ font-family: inherit;
+ font-size: 22px;
+ font-weight: 500;
+ padding: 0 24px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ cursor: pointer;
+ text-align: left;
 }
 
 /* KEEP HEADER GRAY WHEN OPEN */
 .accordion-button.active {
-  background-color: #eeeeee;
+ background-color: #eeeeee;
 }
 
 /* PLUS / MINUS */
 .symbol {
-  color: #006747;
-  font-size: 26px;
-  font-weight: 400;
-  line-height: 1;
-  margin-left: 20px;
+ color: #006747;
+ font-size: 26px;
+ font-weight: 400;
+ line-height: 1;
+ margin-left: 20px;
 }
 
 /* CONTENT AREA */
 .content {
-  display: none;
-  padding: 14px 0 6px 0;
+ display: none;
+ padding: 14px 0 6px 0;
 }
 
 .content.open {
-  display: block;
+ display: block;
 }
 
 /* LIGHT GREEN BORDERED BOX */
 .content-box {
-  width: 100%;
-
-  border: 3px solid #a7d39d;
-  border-radius: 4px;
-
-  background: #ffffff;
-
-  padding: 5px 20px 5px 34px;
-
-  color: #062b2b;
-
-  font-size: 20px;
-  line-height: 1.4;
+ width: 100%;
+ border: 3px solid #a7d39d;
+ border-radius: 4px;
+ background: #ffffff;
+ padding: 5px 20px 5px 34px;
+ color: #062b2b;
+ font-size: 20px;
+ line-height: 1.4;
 }
 
 /* LIST */
 .content-box ul {
-  margin: 0;
-  padding-left: 27px;
+ margin: 0;
+ padding-left: 27px;
 }
 
 .content-box li {
-  padding: 2px 0;
+ padding: 2px 0;
 }
 
 /* TABLET */
 @media (max-width: 1000px) {
-
-  .accordion {
-    width: 88%;
-  }
-
+ .accordion {
+  width: 88%;
+ }
 }
 
 /* MOBILE */
 @media (max-width: 700px) {
+ body {
+  padding: 8px 0;
+ }
 
-  body {
-    padding: 8px 0;
-  }
+ .accordion {
+  width: 94%;
+ }
 
-  .accordion {
-    width: 94%;
-  }
+ .accordion-button {
+  min-height: 60px;
+  font-size: 21px;
+  padding: 0 16px;
+ }
 
-  .accordion-button {
-    min-height: 60px;
-    font-size: 21px;
-    padding: 0 16px;
-  }
+ .symbol {
+  font-size: 26px;
+ }
 
-  .symbol {
-    font-size: 26px;
-  }
+ .content {
+  padding: 10px 0 5px 0;
+ }
 
-  .content {
-    padding: 10px 0 5px 0;
-  }
-
-  .content-box {
-    font-size: 18px;
-    padding: 8px 12px 8px 22px;
-  }
-
+ .content-box {
+  font-size: 18px;
+  padding: 8px 12px 8px 22px;
+ }
 }
-
 </style>
-
 </head>
 
 <body>
 
 <div class="accordion">
 
-  <!-- SEGMENTS -->
+ <!-- SEGMENTS -->
+ <div class="section">
 
-  <div class="section">
+  <button
+   class="accordion-button"
+   aria-expanded="false">
+   <span>Segments</span>
+   <span class="symbol">+</span>
+  </button>
 
-    <button class="accordion-button" aria-expanded="false">
-
-      <span>Segments</span>
-      <span class="symbol">+</span>
-
-    </button>
-
-    <div class="content">
-
-      <div class="content-box">
-
-        <ul>
-          <li>Industrial – 30%</li>
-          <li>Decorative/architectural – 70%</li>
-          <li>Segments are dispersed across urban, semi-urban, and rural areas</li>
-        </ul>
-
-      </div>
-
-    </div>
-
+  <div class="content">
+   <div class="content-box">
+    <ul>
+     <li>Industrial – 30%</li>
+     <li>Decorative/architectural – 70%</li>
+     <li>Segments are dispersed across urban, semi-urban, and rural areas</li>
+    </ul>
+   </div>
   </div>
 
+ </div>
 
-  <!-- COMPETITORS -->
+ <!-- COMPETITORS -->
+ <div class="section">
 
-  <div class="section">
+  <button
+   class="accordion-button"
+   aria-expanded="false">
+   <span>Competitors</span>
+   <span class="symbol">+</span>
+  </button>
 
-    <button class="accordion-button" aria-expanded="false">
-
-      <span>Competitors</span>
-      <span class="symbol">+</span>
-
-    </button>
-
-    <div class="content">
-
-      <div class="content-box">
-
-        <ul>
-          <li>Traditionally focused on urban markets</li>
-          <li>Controlled distribution channel through exclusive dealers</li>
-        </ul>
-
-      </div>
-
-    </div>
-
+  <div class="content">
+   <div class="content-box">
+    <ul>
+     <li>Traditionally focused on urban markets</li>
+     <li>Controlled distribution channel through exclusive dealers</li>
+    </ul>
+   </div>
   </div>
 
+ </div>
 
-  <!-- DEMAND -->
+ <!-- DEMAND -->
+ <div class="section">
 
-  <div class="section">
+  <button
+   class="accordion-button"
+   aria-expanded="false">
+   <span>Demand</span>
+   <span class="symbol">+</span>
+  </button>
 
-    <button class="accordion-button" aria-expanded="false">
-
-      <span>Demand</span>
-      <span class="symbol">+</span>
-
-    </button>
-
-    <div class="content">
-
-      <div class="content-box">
-
-        <ul>
-          <li>
-            Decorative demand: seasonal low in monsoon peaks (June–August)
-            and during festival season (October–December)
-          </li>
-        </ul>
-
-      </div>
-
-    </div>
-
+  <div class="content">
+   <div class="content-box">
+    <ul>
+     <li>
+      Decorative demand: seasonal low in monsoon peaks (June–August)
+      and during festival season (October–December)
+     </li>
+    </ul>
+   </div>
   </div>
+
+ </div>
 
 </div>
 
-
 <script>
-
 const buttons = document.querySelectorAll(".accordion-button");
 
 buttons.forEach(button => {
 
-  button.addEventListener("click", function () {
+ button.addEventListener("click", function () {
 
-    const content = this.nextElementSibling;
-    const symbol = this.querySelector(".symbol");
-    const isOpen = content.classList.contains("open");
+  const content = this.nextElementSibling;
+  const symbol = this.querySelector(".symbol");
+  const isOpen = content.classList.contains("open");
 
-    if (isOpen) {
+  if (isOpen) {
 
-      content.classList.remove("open");
-      this.classList.remove("active");
-      symbol.textContent = "+";
-      this.setAttribute("aria-expanded", "false");
+   content.classList.remove("open");
+   this.classList.remove("active");
+   symbol.textContent = "+";
+   this.setAttribute("aria-expanded", "false");
 
-    } else {
+  } else {
 
-      content.classList.add("open");
-      this.classList.add("active");
-      symbol.textContent = "−";
-      this.setAttribute("aria-expanded", "true");
+   content.classList.add("open");
+   this.classList.add("active");
+   symbol.textContent = "−";
+   this.setAttribute("aria-expanded", "true");
 
-    }
+  }
 
-  });
+ });
 
 });
-
 </script>
 
 </body>
-
 </html>
