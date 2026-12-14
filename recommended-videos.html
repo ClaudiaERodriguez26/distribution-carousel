@@ -2,12 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta
- name="viewport"
- content="width=device-width, initial-scale=1.0">
-<meta
- name="referrer"
- content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Recommended Videos</title>
 
 <!-- LOAD LATO FONT AS FALLBACK -->
@@ -28,9 +24,7 @@ body {
  background: #eeeeee;
 }
 
-/* =========================================
- MAIN SCREEN - MATCHES RECOMMENDED READINGS
-========================================= */
+/* MAIN SCREEN */
 body {
  margin: 0;
  padding: 0;
@@ -73,7 +67,7 @@ body {
  min-width: 0;
 }
 
-/* TITLE - MATCHES READINGS */
+/* TITLE */
 .title {
  margin: 0 0 25px 0;
  color: #ffffff;
@@ -83,7 +77,7 @@ body {
  line-height: 1.15;
 }
 
-/* INTRO */
+/* INTRODUCTION */
 .intro {
  margin: 0 0 25px 0;
  color: #ffffff;
@@ -95,22 +89,25 @@ body {
 
 /* VIDEO OPTIONS */
 .video-options {
- display: grid;
- grid-template-columns: 1fr 1fr;
- gap: 18px;
+ display: flex;
+ flex-wrap: wrap;
+ align-items: center;
+ gap: 18px 35px;
 }
 
+/* ORANGE CLICKABLE VIDEO TEXT */
 .video-button {
- width: 100%;
- min-height: 90px;
- padding: 18px 20px;
+ width: fit-content;
+ max-width: 100%;
+ min-height: 0;
+ padding: 0;
  border: none;
- background: #b7ddd5;
- color: #17352d;
- display: flex;
+ background: transparent;
+ color: #f47721;
+ display: inline-flex;
  align-items: center;
- justify-content: space-between;
- gap: 18px;
+ justify-content: flex-start;
+ gap: 8px;
  font-family: inherit;
  font-weight: 400;
  text-align: left;
@@ -118,43 +115,49 @@ body {
 }
 
 .video-button:hover {
- background: #c9e7e0;
+ background: transparent;
+ color: #ff9652;
 }
 
-.video-button:focus {
- outline: 4px solid #f47721;
- outline-offset: 3px;
+.video-button:focus-visible {
+ outline: 3px solid #f47721;
+ outline-offset: 5px;
 }
 
 .video-name {
  font-family: inherit;
  font-size: 18px;
- font-weight: 400;
+ font-weight: 700;
  line-height: 1.35;
+ text-decoration: underline;
+ text-underline-offset: 4px;
 }
 
+/* SMALL PLAY INDICATOR */
 .play-symbol {
- width: 46px;
- height: 46px;
- flex: 0 0 46px;
- border-radius: 50%;
- background: rgba(0,91,59,0.10);
- color: #005b3b;
- display: flex;
+ width: auto;
+ height: auto;
+ flex: 0 0 auto;
+ border-radius: 0;
+ background: transparent;
+ color: inherit;
+ display: inline-flex;
  align-items: center;
  justify-content: center;
- font-size: 25px;
- padding-left: 3px;
+ font-size: 19px;
+ padding-left: 0;
 }
 
-/* =========================================
- FULL VIDEO PAGE
-========================================= */
+/* FULL VIDEO PAGE */
 .video-page {
  width: 100%;
  margin: 0 auto;
  padding: 28px;
  background: #ffffff;
+}
+
+.video-page[hidden] {
+ display: none;
 }
 
 .video-heading {
@@ -210,7 +213,7 @@ body {
  color: #ef762f;
 }
 
-/* CLOSE */
+/* CLOSE BUTTON */
 .close-area {
  margin-top: 22px;
  text-align: center;
@@ -230,12 +233,10 @@ body {
  background: #d85e1d;
 }
 
-/* =========================================
- MOBILE
-========================================= */
+/* MOBILE */
 @media (max-width: 800px) {
  .activity {
-  flex-direction: column;
+  grid-template-columns: 1fr;
   padding: 20px;
  }
 
@@ -257,7 +258,8 @@ body {
  }
 
  .video-options {
-  grid-template-columns: 1fr;
+  flex-direction: column;
+  align-items: flex-start;
  }
 
  .video-container,
@@ -271,12 +273,8 @@ body {
 
 <body>
 
-<!-- ==========================================
- MAIN SCREEN
-========================================== -->
-<div
- class="activity"
- id="mainScreen">
+<!-- MAIN SCREEN -->
+<div class="activity" id="mainScreen">
 
  <!-- VIDEO ICON -->
  <div class="icon-area">
@@ -300,7 +298,7 @@ body {
 
   <div class="video-options">
 
-   <!-- AMAZON -->
+   <!-- AMAZON GO -->
    <button
     class="video-button"
     type="button"
@@ -310,9 +308,7 @@ body {
      Introducing Amazon Go
     </span>
 
-    <span
-     class="play-symbol"
-     aria-hidden="true">
+    <span class="play-symbol" aria-hidden="true">
      ▶
     </span>
 
@@ -328,9 +324,7 @@ body {
      Real-Time Shelf Monitoring Using Neurolabs
     </span>
 
-    <span
-     class="play-symbol"
-     aria-hidden="true">
+    <span class="play-symbol" aria-hidden="true">
      ▶
     </span>
 
@@ -340,17 +334,10 @@ body {
  </div>
 </div>
 
-<!-- ==========================================
- FULL VIDEO SCREEN
-========================================== -->
-<div
- class="video-page"
- id="videoPage"
- hidden>
+<!-- FULL VIDEO SCREEN -->
+<div class="video-page" id="videoPage" hidden>
 
- <h2
-  class="video-heading"
-  id="videoHeading">
+ <h2 class="video-heading" id="videoHeading">
  </h2>
 
  <div class="video-container">
@@ -364,9 +351,7 @@ body {
   </iframe>
  </div>
 
- <div
-  class="source"
-  id="videoSource">
+ <div class="source" id="videoSource">
  </div>
 
  <div class="fallback">
@@ -465,7 +450,6 @@ if (selectedVideo) {
   youtubeLink.href =
    "https://www.youtube.com/watch?v=GnN1gvO9Yeo";
  }
-
 }
 
 function closeVideoWindow() {
