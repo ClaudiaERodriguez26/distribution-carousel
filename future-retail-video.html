@@ -8,6 +8,7 @@
 <meta
  name="referrer"
  content="strict-origin-when-cross-origin">
+
 <title>Recommended Video: The Future of Retail</title>
 
 <!-- LOAD LATO FONT AS FALLBACK -->
@@ -84,7 +85,7 @@ body.modal-open {
  justify-content: center;
 }
 
-/* HEADING */
+/* HEADING - NO BORDER */
 .heading {
  margin: 0 0 22px;
  color: #ffffff;
@@ -101,51 +102,54 @@ body.modal-open {
  line-height: 1.5;
 }
 
-/* VIDEO CARD */
+/* ORANGE CLICKABLE VIDEO TEXT */
 .video-card {
- width: 440px;
- max-width: 86%;
- padding: 17px 19px;
+ width: fit-content;
+ max-width: 100%;
+ padding: 0;
  border: none;
- background: #b7ddd5;
- color: #173e35;
- display: flex;
+ background: transparent;
+ color: #f47721;
+ display: inline-flex;
  align-items: center;
- justify-content: space-between;
- gap: 18px;
+ justify-content: flex-start;
+ gap: 8px;
  text-align: left;
  cursor: pointer;
  font-family: inherit;
 }
 
 .video-card:hover {
- background: #cce9e3;
+ background: transparent;
+ color: #ff9652;
 }
 
-.video-card:focus {
- outline: 4px solid #f47721;
- outline-offset: 4px;
+.video-card:focus-visible {
+ outline: 3px solid #f47721;
+ outline-offset: 5px;
 }
 
 .video-card-text {
  font-size: 18px;
  line-height: 1.35;
  font-weight: 700;
+ text-decoration: underline;
+ text-underline-offset: 4px;
 }
 
-/* PLAY SYMBOL */
+/* SMALL LINK INDICATOR */
 .play-icon {
- width: 48px;
- height: 48px;
- flex: 0 0 48px;
- border-radius: 50%;
- background: #075b3e;
- color: #ffffff;
- display: flex;
+ width: auto;
+ height: auto;
+ flex: 0 0 auto;
+ border-radius: 0;
+ background: transparent;
+ color: inherit;
+ display: inline-flex;
  align-items: center;
  justify-content: center;
- padding-left: 4px;
- font-size: 22px;
+ padding-left: 0;
+ font-size: 19px;
 }
 
 /* MODAL OVERLAY */
@@ -290,7 +294,7 @@ body.modal-open {
  }
 
  .video-card {
-  width: 100%;
+  width: fit-content;
   max-width: 100%;
  }
 
@@ -344,6 +348,7 @@ body.modal-open {
     Watch this video about the future of retail.
    </p>
 
+   <!-- ORANGE CLICKABLE VIDEO TITLE -->
    <button
     class="video-card"
     id="openVideoButton"
