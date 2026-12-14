@@ -1,1 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Territory Design Interactive</title>
 
+<!-- LATO FONT FALLBACK -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #092522;
+  font-family: "Lato Extended", "Lato", Arial, sans-serif;
+}
+
+.territory-interactive {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 35px 40px 55px;
+}
+
+/* CLICK INDICATOR */
+.click-instruction {
+  text-align: center;
+  margin-bottom: 35px;
+  color: #00583d;
+}
+
+.click-instruction span {
+  display: inline-block;
+  font-size: 40px;
+  color: #f47721;
+}
+
+/* TWO COLUMNS */
+.territory-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 65px;
+}
+
+.column-title {
+  min-height: 75px;
+  margin: 0 0 25px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.25;
+  color: #092522;
+}
+
+/* ACCORDION ITEMS */
+.accordion-item {
+  margin-bottom: 12px;
+}
+
+.accordion-button {
+  width: 100%;
+  min-height: 100px;
+  padding: 22px 24px;
+  border: none;
+  background: #eaeaea;
+  color: #092522;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  text-align: left;
+  font-family: inherit;
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.3;
+  cursor: pointer;
+}
+
+.accordion-button:hover {
+  background: #e3e3e3;
+}
+
+.accordion-button:focus-visible {
+  outline: 3px solid #f47721;
+  outline-offset: 3px;
+}
+
+.accordion-button[aria-expanded="true"] {
+  color: #205337;
+}
+
+.symbol {
+  flex: 0 0 auto;
+  color: inherit;
+  font-size: 34px;
+  line-height: 1;
+  font-weight: 400;
+}
+
+/* EXPANDED DESCRIPTION */
+.accordion-content {
+  padding: 20px 0 8px;
+}
+
+.accordion-content[hidden] {
+  display: none;
+}
+
+.description {
+  margin: 0;
+  padding: 10px 14px;
+  border: 4px solid #b7d7a8;
+  border-radius: 5px;
+  background: #ffffff;
+  color: #092522;
+  font-size: 22px;
+  line-height: 1.45;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+  .territory-grid {
+    gap: 30px;
+  }
+
+  .column-title {
+    font-size: 24px;
+  }
+
+  .accordion-button {
+    font-size: 21px;
+    min-height: 85px;
+  }
+
+  .description {
+    font-size: 19px;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .territory-interactive {
+    padding: 25px 18px 40px;
+  }
+
+  .territory-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .column-title {
+    min-height: auto;
+    margin-bottom: 20px;
+    font-size: 24px;
+  }
+
+  .accordion-button {
+    min-height: 75px;
+    padding: 18px;
+    font-size: 20px;
+  }
+
+  .symbol {
+    font-size: 28px;
+  }
+
+  .description {
+    font-size: 18px;
+    padding: 12px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="territory-interactive">
+
+  <!-- CLICK INDICATOR -->
+  <div class="click-instruction" aria-hidden="true">
+    <span>☝</span>
+  </div>
+
+  <div class="territory-grid">
+
+    <!-- =====================================
+         COLUMN 1: OBJECTIVES
+    ====================================== -->
+    <section class="territory-column">
+
+      <h2 class="column-title">
+        Objectives of Territory Design
+      </h2>
+
+      <!-- BALANCE -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="balance-content">
+          <span>Balance</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="balance-content"
+             hidden>
+          <p class="description">
+            Territories should be designed to be as equitable
+            as possible in terms of workload and sales potential.
+            Balance prevents overworking some sales representatives
+            while others have too little to do.
+          </p>
+        </div>
+      </div>
+
+      <!-- COVERAGE -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="coverage-content">
+          <span>Coverage</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="coverage-content"
+             hidden>
+          <p class="description">
+            Full market coverage ensures that all potential
+            customers within a geographical area are served,
+            enhancing customer satisfaction and loyalty.
+          </p>
+        </div>
+      </div>
+
+      <!-- EFFICIENCY -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="efficiency-content">
+          <span>Efficiency</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="efficiency-content"
+             hidden>
+          <p class="description">
+            Reducing travel time and costs is a significant goal.
+            Efficient territory design means sales reps can
+            spend less time traveling and more time selling.
+          </p>
+        </div>
+      </div>
+
+      <!-- COST EFFECTIVENESS -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="cost-content">
+          <span>Cost Effectiveness</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="cost-content"
+             hidden>
+          <p class="description">
+            The design should be cost-effective by ensuring
+            the sales generated from a territory justify
+            the costs of serving it.
+          </p>
+        </div>
+      </div>
+
+      <!-- FLEXIBILITY -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="flexibility-content">
+          <span>Flexibility</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="flexibility-content"
+             hidden>
+          <p class="description">
+            Territories should be adaptable to changes in the
+            market, customer base, or sales force.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =====================================
+         COLUMN 2: STEPS
+    ====================================== -->
+    <section class="territory-column">
+
+      <h2 class="column-title">
+        Steps in Territory Design
+      </h2>
+
+      <!-- MARKET SEGMENTATION -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="segmentation-content">
+          <span>Market Segmentation</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="segmentation-content"
+             hidden>
+          <p class="description">
+            Identify how the market is segmented, whether
+            geographically, by industry, customer size,
+            or buying behavior, and align territories accordingly.
+          </p>
+        </div>
+      </div>
+
+      <!-- SALES POTENTIAL ASSESSMENT -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="potential-content">
+          <span>Sales Potential Assessment</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="potential-content"
+             hidden>
+          <p class="description">
+            Evaluate the sales potential of each segment using
+            historical sales data, market research,
+            and predictive analytics.
+          </p>
+        </div>
+      </div>
+
+      <!-- RESOURCE ALLOCATION -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="allocation-content">
+          <span>Resource Allocation</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="allocation-content"
+             hidden>
+          <p class="description">
+            Assign sales personnel based on the assessed sales
+            potential, individual strengths, and capabilities
+            of the sales reps.
+          </p>
+        </div>
+      </div>
+
+      <!-- TERRITORY SHAPING -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="shaping-content">
+          <span>Territory Shaping</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="shaping-content"
+             hidden>
+          <p class="description">
+            Draw territory boundaries considering
+            geographical practicalities, potential for growth,
+            and customer distribution.
+          </p>
+        </div>
+      </div>
+
+      <!-- MONITORING AND EVALUATION -->
+      <div class="accordion-item">
+        <button class="accordion-button"
+                type="button"
+                aria-expanded="false"
+                aria-controls="monitoring-content">
+          <span>Monitoring and Evaluation</span>
+          <span class="symbol" aria-hidden="true">+</span>
+        </button>
+
+        <div class="accordion-content"
+             id="monitoring-content"
+             hidden>
+          <p class="description">
+            Regularly review territory alignments to adapt to
+            market changes, sales force turnover,
+            or shifts in company strategy.
+          </p>
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+</main>
+
+<script>
+const accordionButtons =
+  document.querySelectorAll(".accordion-button");
+
+accordionButtons.forEach(function(button) {
+
+  button.addEventListener("click", function() {
+
+    const contentId =
+      button.getAttribute("aria-controls");
+
+    const content =
+      document.getElementById(contentId);
+
+    const symbol =
+      button.querySelector(".symbol");
+
+    const isExpanded =
+      button.getAttribute("aria-expanded") === "true";
+
+    button.setAttribute(
+      "aria-expanded",
+      String(!isExpanded)
+    );
+
+    content.hidden = isExpanded;
+
+    symbol.textContent = isExpanded ? "+" : "−";
+
+  });
+
+});
+</script>
+
+</body>
+</html>
