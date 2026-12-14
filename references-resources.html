@@ -1,774 +1,655 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
 <title>References and Resources</title>
 
+<!-- LOAD LATO FONT AS FALLBACK -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-
 /* GENERAL */
-
 * {
-  box-sizing: border-box;
+ box-sizing: border-box;
 }
 
 body {
-  margin: 0;
-  background: #ffffff;
-  font-family: Arial, Helvetica, sans-serif;
-  color: #092522;
+ margin: 0;
+ background: #ffffff;
+ font-family: "Lato Extended", "Lato", Arial, Helvetica, sans-serif;
+ color: #092522;
 }
 
 .page {
-  max-width: 1250px;
-  margin: 0 auto;
-  padding: 35px 45px 70px;
+ max-width: 1250px;
+ margin: 0 auto;
+ padding: 35px 45px 70px;
 }
 
 /* MAIN HEADING */
-
 .heading {
-  border-left: 6px solid #f47721;
-  padding: 20px 0 20px 35px;
-  margin-bottom: 35px;
+ border-left: 6px solid #f47721;
+ padding: 20px 0 20px 35px;
+ margin-bottom: 35px;
 }
 
 .heading h1 {
-  margin: 0;
-  color: #005437;
-  font-family: "Arial Narrow", Impact, Arial, sans-serif;
-  font-size: 52px;
-  font-weight: 400;
-  line-height: 1.1;
+ margin: 0;
+ color: #005437;
+ font-family: "Lato Extended", "Lato", Arial, Helvetica, sans-serif;
+ font-size: 52px;
+ font-weight: 400;
+ line-height: 1.1;
 }
 
 /* INTRODUCTION */
-
 .introduction {
-  font-size: 20px;
-  line-height: 1.55;
-  margin-bottom: 15px;
+ font-size: 20px;
+ line-height: 1.55;
+ margin-bottom: 15px;
 }
 
 .updated {
-  font-size: 19px;
-  font-style: italic;
-  margin-top: 15px;
+ font-size: 19px;
+ font-style: italic;
+ margin-top: 15px;
 }
 
 /* INTERACTIVE CARDS */
-
 .cards {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 65px;
-  margin-top: 75px;
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 65px;
+ margin-top: 75px;
 }
 
 .card {
-  border: none;
-  background: transparent;
-  cursor: pointer;
-
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-
-  gap: 25px;
-  font-family: Arial, Helvetica, sans-serif;
+ border: none;
+ background: transparent;
+ cursor: pointer;
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+ gap: 25px;
+ font-family: inherit;
 }
 
 /* HIGH-RESOLUTION IMAGES */
-
 .icon-background {
-  width: 200px;
-  height: 200px;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
+ width: 200px;
+ height: 200px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
 }
 
 .card-image {
-  display: block;
-  width: 200px;
-  height: 200px;
-  object-fit: contain;
+ display: block;
+ width: 200px;
+ height: 200px;
+ object-fit: contain;
 }
 
 .card-label {
-  color: #39745c;
-  font-size: 28px;
-  font-weight: 600;
+ color: #39745c;
+ font-size: 28px;
+ font-weight: 600;
 }
 
 .card:hover .card-image {
-  opacity: 0.88;
+ opacity: 0.88;
 }
 
 .card:focus-visible {
-  outline: 3px solid #f47721;
-  outline-offset: 8px;
+ outline: 3px solid #f47721;
+ outline-offset: 8px;
 }
 
 /* POP-UP WINDOWS */
-
 .modal[hidden] {
-  display: none;
+ display: none;
 }
 
 .modal {
-  position: fixed;
-  inset: 0;
-
-  background: rgba(0,0,0,0.55);
-  z-index: 1000;
-
-  display: flex;
-  align-items: center;
-  justify-content: center;
-
-  padding: 20px;
+ position: fixed;
+ inset: 0;
+ background: rgba(0,0,0,0.55);
+ z-index: 1000;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ padding: 20px;
 }
 
 .modal-content {
-  background: #ffffff;
-
-  width: min(1050px, 100%);
-  max-height: 90vh;
-
-  overflow-y: auto;
-  padding: 30px;
+ background: #ffffff;
+ width: min(1050px, 100%);
+ max-height: 90vh;
+ overflow-y: auto;
+ padding: 30px;
 }
 
 .modal-title {
-  margin: 0 0 30px;
-
-  border: 3px solid #acd49d;
-
-  color: #005437;
-
-  font-family: "Arial Narrow", Impact, Arial, sans-serif;
-  font-size: 42px;
-  font-weight: 400;
-
-  padding: 10px;
+ margin: 0 0 30px;
+ border: 3px solid #acd49d;
+ color: #005437;
+ font-family: "Lato Extended", "Lato", Arial, Helvetica, sans-serif;
+ font-size: 42px;
+ font-weight: 400;
+ padding: 10px;
 }
 
 /* COMPACT SPACING FOR REFERENCES AND RESOURCES */
-
 .reference-list {
-  padding-left: 35px;
-
-  color: #205337;
-
-  font-size: 19px;
-  line-height: 1.3;
+ padding-left: 35px;
+ color: #205337;
+ font-size: 19px;
+ line-height: 1.3;
 }
 
 .reference-list li {
-  margin-bottom: 7px;
+ margin-bottom: 7px;
 }
 
 .reference-list a {
-  color: #f47721;
-  text-decoration: underline;
+ color: #f47721;
+ text-decoration: underline;
 }
 
 /* CLOSE BUTTONS */
-
 .close-area {
-  display: flex;
-  justify-content: flex-end;
-  margin-top: 30px;
+ display: flex;
+ justify-content: flex-end;
+ margin-top: 30px;
 }
 
 .close-button {
-  border: none;
-
-  background: #ef762f;
-  color: #ffffff;
-
-  padding: 12px 35px;
-  font-size: 23px;
-
-  cursor: pointer;
+ border: none;
+ background: #ef762f;
+ color: #ffffff;
+ padding: 12px 35px;
+ font-family: inherit;
+ font-size: 23px;
+ cursor: pointer;
 }
 
 .close-button:hover {
-  background: #d85e1d;
+ background: #d85e1d;
 }
 
 .close-button:focus-visible {
-  outline: 3px solid #005437;
-  outline-offset: 3px;
+ outline: 3px solid #005437;
+ outline-offset: 3px;
 }
 
 /* MOBILE */
-
 @media (max-width: 700px) {
+ .page {
+  padding: 20px;
+ }
 
-  .page {
-    padding: 20px;
-  }
+ .heading h1 {
+  font-size: 36px;
+ }
 
-  .heading h1 {
-    font-size: 36px;
-  }
+ .cards {
+  grid-template-columns: 1fr;
+  gap: 45px;
+ }
 
-  .cards {
-    grid-template-columns: 1fr;
-    gap: 45px;
-  }
+ .modal-content {
+  padding: 18px;
+ }
 
-  .modal-content {
-    padding: 18px;
-  }
+ .modal-title {
+  font-size: 32px;
+ }
 
-  .modal-title {
-    font-size: 32px;
-  }
-
-  .reference-list {
-    font-size: 16px;
-  }
-
+ .reference-list {
+  font-size: 16px;
+ }
 }
-
 </style>
-
 </head>
 
 <body>
 
 <main class="page">
 
-  <!-- MAIN HEADING -->
+ <!-- MAIN HEADING -->
+ <div class="heading">
+  <h1>References and Resources</h1>
+ </div>
 
-  <div class="heading">
+ <!-- INTRODUCTION -->
+ <p class="introduction">
+  The resources below include some of the research that
+  has informed this module. Although you are not required
+  to read them, these sources have been compiled to help
+  you further your understanding of the course material.
+  Some of them may require subscription or paid access.
+ </p>
 
-    <h1>References and Resources</h1>
+ <p class="updated">
+  The links to the following sources have been updated
+  as of December 2024.
+ </p>
 
-  </div>
+ <!-- TWO INTERACTIVE CARDS -->
+ <div class="cards">
 
-  <!-- INTRODUCTION -->
+  <!-- REFERENCES CARD -->
+  <button
+   class="card"
+   type="button"
+   data-modal="references"
+   aria-haspopup="dialog">
 
-  <p class="introduction">
-    The resources below include some of the research that
-    has informed this module. Although you are not required
-    to read them, these sources have been compiled to help
-    you further your understanding of the course material.
-    Some of them may require subscription or paid access.
-  </p>
+   <div class="icon-background">
+    <img
+     src="references-icon.png"
+     alt=""
+     class="card-image">
+   </div>
 
-  <p class="updated">
-    The links to the following sources have been updated
-    as of December 2024.
-  </p>
+   <span class="card-label">
+    References
+   </span>
 
-  <!-- TWO INTERACTIVE CARDS -->
+  </button>
 
-  <div class="cards">
+  <!-- RESOURCES CARD -->
+  <button
+   class="card"
+   type="button"
+   data-modal="resources"
+   aria-haspopup="dialog">
 
-    <!-- REFERENCES CARD -->
+   <div class="icon-background">
+    <img
+     src="resources-icon.png"
+     alt=""
+     class="card-image">
+   </div>
 
-    <button
-      class="card"
-      type="button"
-      data-modal="references"
-      aria-haspopup="dialog">
+   <span class="card-label">
+    Resources
+   </span>
 
-      <div class="icon-background">
+  </button>
 
-        <img
-          src="references-icon.png"
-          alt=""
-          class="card-image">
-
-      </div>
-
-      <span class="card-label">
-        References
-      </span>
-
-    </button>
-
-
-    <!-- RESOURCES CARD -->
-
-    <button
-      class="card"
-      type="button"
-      data-modal="resources"
-      aria-haspopup="dialog">
-
-      <div class="icon-background">
-
-        <img
-          src="resources-icon.png"
-          alt=""
-          class="card-image">
-
-      </div>
-
-      <span class="card-label">
-        Resources
-      </span>
-
-    </button>
-
-  </div>
-
+ </div>
 </main>
-
 
 <!-- =========================================
  REFERENCES POP-UP
 ========================================= -->
-
 <div class="modal" id="referencesModal" hidden>
 
-  <div
-    class="modal-content"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="referencesTitle"
-    tabindex="-1">
+ <div
+  class="modal-content"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="referencesTitle"
+  tabindex="-1">
 
-    <h2 class="modal-title" id="referencesTitle">
-      References
-    </h2>
+  <h2 class="modal-title" id="referencesTitle">
+   References
+  </h2>
 
-    <ul class="reference-list">
+  <ul class="reference-list">
 
-      <!-- REFERENCE 1 -->
+   <!-- REFERENCE 1 -->
+   <li>
+    <em>Asian Paints: A Story of Distribution Excellence.</em>
+    (2019).
+    <a
+     href="https://www.scribd.com/presentation/411605890/Asian-Paints"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <li>
-        <em>Asian Paints: A Story of Distribution Excellence.</em>
-        (2019).
+   <!-- REFERENCE 2 -->
+   <li>
+    Bousquette, I. (2022, December 15).
+    Blockchain fails to gain traction in the enterprise.
+    <em>The Wall Street Journal.</em>
+    <a
+     href="https://www.wsj.com/articles/blockchain-fails-to-gain-traction-in-the-enterprise-11671057528"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-        <a
-          href="https://www.scribd.com/presentation/411605890/Asian-Paints"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
+   <!-- REFERENCE 3 -->
+   <li>
+    Crawley, J. (2022, November 17).
+    <em>Australian Securities Exchange cancels
+    blockchain-based clearing system at $168M cost.</em>
+    CoinDesk.
+    <a
+     href="https://www.coindesk.com/business/2022/11/17/australian-securities-exchange-cancels-blockchain-based-clearing-system-at-168m-cost?_gl=1*111xw8z*_up*MQ..*_ga*MTYwMzA3MDE1Ny4xNzA4NTEwOTY0*_ga_VM3STRYVN8*MTcwODUxMDk2Mi4xLjAuMTcwODUxMDk2Mi4wLjAuMA"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <!-- REFERENCE 2 -->
+   <!-- REFERENCE 4 -->
+   <li>
+    Dornier, P.-P., &amp; Ernst, R. (1997).
+    The logistics impact of the Channel Tunnel.
+    <em>Interfaces, 27</em>(3), 39–59.
+    <a
+     href="https://ideas.repec.org/a/inm/orinte/v27y1997i3p39-59.html"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <li>
-        Bousquette, I. (2022, December 15).
-        Blockchain fails to gain traction in the enterprise.
-        <em>The Wall Street Journal.</em>
+   <!-- REFERENCE 5 -->
+   <li>
+    Gaiha, A., &amp; Gaur, V. (2020, May–June).
+    Building a transparent supply chain.
+    <em>Harvard Business Review.</em>
+    <a
+     href="https://store.hbr.org/product/building-a-transparent-supply-chain/R2003F"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-        <a
-          href="https://www.wsj.com/articles/blockchain-fails-to-gain-traction-in-the-enterprise-11671057528"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
+   <!-- REFERENCE 6 -->
+   <li>
+    Gupta, S., Duncan, S., Mondal, T.,
+    &amp; Madhur, M. (2020, April).
+    <em>HFS top 10 enterprise blockchain services
+    2020: Excerpt for EY.</em>
+    HFS Research.
+    <a
+     href="https://www.readkong.com/page/hfs-top-10-enterprise-blockchain-services-2020-excerpt-3046858"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <!-- REFERENCE 3 -->
+   <!-- REFERENCE 7 -->
+   <li>
+    Kemmer, L., et al. (2018).
+    <em>Reinforcement learning for supply chain
+    optimization.</em>
+    GitHub.
+    <a
+     href="https://github.com/LukasKemmer/INF581"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <li>
-        Crawley, J. (2022, November 17).
-        <em>Australian Securities Exchange cancels
-        blockchain-based clearing system at $168M cost.</em>
-        CoinDesk.
+   <!-- REFERENCE 8 -->
+   <li>
+    Jha, S. (2017, August 28).
+    Revealed: How Asian Paints leveraged digital
+    innovations to become customer centric.
+    <em>Economic Times.</em>
+    <a
+     href="https://cio.economictimes.indiatimes.com/news/strategy-and-management/revealed-how-asian-paints-leveraged-digital-innovations-to-become-customer-centric/60053105"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-        <a
-          href="https://www.coindesk.com/business/2022/11/17/australian-securities-exchange-cancels-blockchain-based-clearing-system-at-168m-cost?_gl=1*111xw8z*_up*MQ..*_ga*MTYwMzA3MDE1Ny4xNzA4NTEwOTY0*_ga_VM3STRYVN8*MTcwODUxMDk2Mi4xLjAuMTcwODUxMDk2Mi4wLjAuMA"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
+   <!-- REFERENCE 9 -->
+   <li>
+    Lopez, E. (2022, November 30).
+    Maersk, IBM to shut down blockchain joint venture
+    TradeLens.
+    <em>Supply Chain Dive.</em>
+    <a
+     href="https://www.supplychaindive.com/news/Maersk-IBM-shut-down-TradeLens/637580/"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <!-- REFERENCE 4 -->
+   <!-- REFERENCE 10 -->
+   <li>
+    Lewison, D. M. (1996).
+    <em>Marketing management: An overview.</em>
+    Dryden Press/Harcourt Brace College Publishers.
+   </li>
 
-      <li>
-        Dornier, P.-P., &amp; Ernst, R. (1997).
-        The logistics impact of the Channel Tunnel.
-        <em>Interfaces, 27</em>(3), 39–59.
+   <!-- REFERENCE 11 -->
+   <li>
+    Lorimer, S. E., Sinha, P., &amp; Zoltners, A. A.
+    (2004).
+    <em>Sales force design for strategic advantage</em>
+    (p. 8). Palgrave Macmillan.
+    <a
+     href="https://link.springer.com/book/10.1057/9780230514928"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-        <a
-          href="https://ideas.repec.org/a/inm/orinte/v27y1997i3p39-59.html"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
+   <!-- REFERENCE 12 -->
+   <li>
+    Partz, H. (2023, May 8).
+    Tencent-backed Everledger collapses amid lack
+    of funding: Report.
+    <em>Cointelegraph.</em>
+    <a
+     href="https://cointelegraph.com/news/tencent-backed-everledger-collapses-amid-lack-of-funding-report"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <!-- REFERENCE 5 -->
+   <!-- REFERENCE 13 -->
+   <li>
+    Wragg, E. (2022, June 6).
+    <em>we.trade calls it quits after running out of cash.</em>
+    Global Trade Review.
+    <a
+     href="https://www.gtreview.com/news/top-stories/we-trade-calls-it-quits-after-running-out-of-cash/"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <li>
-        Gaiha, A., &amp; Gaur, V. (2020, May–June).
-        Building a transparent supply chain.
-        <em>Harvard Business Review.</em>
+   <!-- REFERENCE 14 -->
+   <li>
+    Wragg, E. (2023, February 23).
+    <em>Marco Polo brings in liquidators as funds run dry.</em>
+    Global Trade Review.
+    <a
+     href="https://www.gtreview.com/news/top-stories/marco-polo-brings-in-liquidators-as-funds-run-dry/"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-        <a
-          href="https://store.hbr.org/product/building-a-transparent-supply-chain/R2003F"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
+  </ul>
 
-      <!-- REFERENCE 6 -->
-
-      <li>
-        Gupta, S., Duncan, S., Mondal, T.,
-        &amp; Madhur, M. (2020, April).
-        <em>HFS top 10 enterprise blockchain services
-        2020: Excerpt for EY.</em>
-        HFS Research.
-
-        <a
-          href="https://www.readkong.com/page/hfs-top-10-enterprise-blockchain-services-2020-excerpt-3046858"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- REFERENCE 7 -->
-
-      <li>
-        Kemmer, L., et al. (2018).
-        <em>Reinforcement learning for supply chain
-        optimization.</em>
-        GitHub.
-
-        <a
-          href="https://github.com/LukasKemmer/INF581"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- REFERENCE 8 -->
-
-      <li>
-        Jha, S. (2017, August 28).
-        Revealed: How Asian Paints leveraged digital
-        innovations to become customer centric.
-        <em>Economic Times.</em>
-
-        <a
-          href="https://cio.economictimes.indiatimes.com/news/strategy-and-management/revealed-how-asian-paints-leveraged-digital-innovations-to-become-customer-centric/60053105"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- REFERENCE 9 -->
-
-      <li>
-        Lopez, E. (2022, November 30).
-        Maersk, IBM to shut down blockchain joint venture
-        TradeLens.
-        <em>Supply Chain Dive.</em>
-
-        <a
-          href="https://www.supplychaindive.com/news/Maersk-IBM-shut-down-TradeLens/637580/"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- REFERENCE 10 -->
-
-      <li>
-        Lewison, D. M. (1996).
-        <em>Marketing management: An overview.</em>
-        Dryden Press/Harcourt Brace College Publishers.
-      </li>
-
-      <!-- REFERENCE 11 -->
-
-      <li>
-        Lorimer, S. E., Sinha, P., &amp; Zoltners, A. A.
-        (2004).
-        <em>Sales force design for strategic advantage</em>
-        (p. 8). Palgrave Macmillan.
-
-        <a
-          href="https://link.springer.com/book/10.1057/9780230514928"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- REFERENCE 12 -->
-
-      <li>
-        Partz, H. (2023, May 8).
-        Tencent-backed Everledger collapses amid lack
-        of funding: Report.
-        <em>Cointelegraph.</em>
-
-        <a
-          href="https://cointelegraph.com/news/tencent-backed-everledger-collapses-amid-lack-of-funding-report"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- REFERENCE 13 -->
-
-      <li>
-        Wragg, E. (2022, June 6).
-        <em>we.trade calls it quits after running out of cash.</em>
-        Global Trade Review.
-
-        <a
-          href="https://www.gtreview.com/news/top-stories/we-trade-calls-it-quits-after-running-out-of-cash/"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- REFERENCE 14 -->
-
-      <li>
-        Wragg, E. (2023, February 23).
-        <em>Marco Polo brings in liquidators as funds run dry.</em>
-        Global Trade Review.
-
-        <a
-          href="https://www.gtreview.com/news/top-stories/marco-polo-brings-in-liquidators-as-funds-run-dry/"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-    </ul>
-
-    <div class="close-area">
-
-      <button
-        class="close-button"
-        type="button"
-        data-close="referencesModal">
-        Close
-      </button>
-
-    </div>
-
+  <div class="close-area">
+   <button
+    class="close-button"
+    type="button"
+    data-close="referencesModal">
+    Close
+   </button>
   </div>
 
+ </div>
 </div>
-
 
 <!-- =========================================
  RESOURCES POP-UP
 ========================================= -->
-
 <div class="modal" id="resourcesModal" hidden>
 
-  <div
-    class="modal-content"
-    role="dialog"
-    aria-modal="true"
-    aria-labelledby="resourcesTitle"
-    tabindex="-1">
+ <div
+  class="modal-content"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="resourcesTitle"
+  tabindex="-1">
 
-    <h2 class="modal-title" id="resourcesTitle">
-      Resources
-    </h2>
+  <h2 class="modal-title" id="resourcesTitle">
+   Resources
+  </h2>
 
-    <ul class="reference-list">
+  <ul class="reference-list">
 
-      <!-- RESOURCE 1 -->
+   <!-- RESOURCE 1 -->
+   <li>
+    Amazon. (2016, December 5).
+    <em>Introducing Amazon Go and the world's
+    most advanced shopping technology</em>
+    [Video]. YouTube.
+    <a
+     href="https://www.youtube.com/watch?v=NrmMk1Myrxc"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <li>
-        Amazon. (2016, December 5).
-        <em>Introducing Amazon Go and the world's
-        most advanced shopping technology</em>
-        [Video]. YouTube.
+   <!-- RESOURCE 2 -->
+   <li>
+    Barinka, A., Patton, L.,
+    &amp; Schlangenstein, M. (2013, December 26).
+    <em>UPS shipping delays show perils of stores
+    overpromising.</em>
+    Bloomberg.
+    <a
+     href="https://www.bloomberg.com/news/articles/2013-12-25/ups-says-some-shipments-not-delivered-by-today-on-volume#xj4y7vzkg"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-        <a
-          href="https://www.youtube.com/watch?v=NrmMk1Myrxc"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
+   <!-- RESOURCE 3 -->
+   <li>
+    CGI. (2017, January 12).
+    <em>CGI Omnichannel – The Future of Retail</em>
+    [Video]. YouTube.
+    <a
+     href="https://www.youtube.com/watch?v=XxeOl1CCNOw"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <!-- RESOURCE 2 -->
+   <!-- RESOURCE 4 -->
+   <li>
+    L'Oréal Groupe. (2019, October 14).
+    <em>Lubomira Rochet, L'Oréal Chief Digital
+    Officer on CNBC</em>
+    [Video]. YouTube.
+    <a
+     href="https://www.youtube.com/watch?v=aMEsnLtFsU0"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <li>
-        Barinka, A., Patton, L.,
-        &amp; Schlangenstein, M. (2013, December 26).
-        <em>UPS shipping delays show perils of stores
-        overpromising.</em>
-        Bloomberg.
+   <!-- RESOURCE 5 -->
+   <li>
+    Markoff, R., &amp; Seifert, R. W.
+    (2019, May 14).
+    <em>Is demand planning ready for AI?</em>
+    CSCMP's Supply Chain Quarterly.
+    <a
+     href="https://www.thescxchange.com/articles/1928-is-demand-planning-ready-for-ai"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-        <a
-          href="https://www.bloomberg.com/news/articles/2013-12-25/ups-says-some-shipments-not-delivered-by-today-on-volume#xj4y7vzkg"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
+   <!-- RESOURCE 6 -->
+   <li>
+    Neurolabs. (2021, August 4).
+    <em>Real-time shelf monitoring using Neurolabs</em>
+    [Video]. YouTube.
+    <a
+     href="https://www.youtube.com/watch?v=GnN1gvO9Yeo"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <!-- RESOURCE 3 -->
+   <!-- RESOURCE 7 -->
+   <li>
+    Yarrow, J. (2012, June 22).
+    <em>If it weren't for Tim Cook, the iPad
+    would have cost $5,000.</em>
+    Business Insider.
+    <a
+     href="https://www.businessinsider.com/if-it-werent-for-tim-cook-the-ipad-would-have-cost-5000-2012-3"
+     target="_blank"
+     rel="noopener noreferrer">URL</a>
+   </li>
 
-      <li>
-        CGI. (2017, January 12).
-        <em>CGI Omnichannel – The Future of Retail</em>
-        [Video]. YouTube.
+  </ul>
 
-        <a
-          href="https://www.youtube.com/watch?v=XxeOl1CCNOw"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- RESOURCE 4 -->
-
-      <li>
-        L'Oréal Groupe. (2019, October 14).
-        <em>Lubomira Rochet, L'Oréal Chief Digital
-        Officer on CNBC</em>
-        [Video]. YouTube.
-
-        <a
-          href="https://www.youtube.com/watch?v=aMEsnLtFsU0"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- RESOURCE 5 -->
-
-      <li>
-        Markoff, R., &amp; Seifert, R. W.
-        (2019, May 14).
-        <em>Is demand planning ready for AI?</em>
-        CSCMP's Supply Chain Quarterly.
-
-        <a
-          href="https://www.thescxchange.com/articles/1928-is-demand-planning-ready-for-ai"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- RESOURCE 6 -->
-
-      <li>
-        Neurolabs. (2021, August 4).
-        <em>Real-time shelf monitoring using Neurolabs</em>
-        [Video]. YouTube.
-
-        <a
-          href="https://www.youtube.com/watch?v=GnN1gvO9Yeo"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-      <!-- RESOURCE 7 -->
-
-      <li>
-        Yarrow, J. (2012, June 22).
-        <em>If it weren't for Tim Cook, the iPad
-        would have cost $5,000.</em>
-        Business Insider.
-
-        <a
-          href="https://www.businessinsider.com/if-it-werent-for-tim-cook-the-ipad-would-have-cost-5000-2012-3"
-          target="_blank"
-          rel="noopener noreferrer">URL</a>
-      </li>
-
-    </ul>
-
-    <div class="close-area">
-
-      <button
-        class="close-button"
-        type="button"
-        data-close="resourcesModal">
-        Close
-      </button>
-
-    </div>
-
+  <div class="close-area">
+   <button
+    class="close-button"
+    type="button"
+    data-close="resourcesModal">
+    Close
+   </button>
   </div>
 
+ </div>
 </div>
-
 
 <!-- =========================================
  INTERACTIVE JAVASCRIPT
 ========================================= -->
-
 <script>
-
 let lastTrigger = null;
 
 document.querySelectorAll("[data-modal]").forEach(function(button) {
+ button.addEventListener("click", function() {
+  lastTrigger = button;
 
-  button.addEventListener("click", function() {
+  const modalName = button.dataset.modal + "Modal";
+  const modal = document.getElementById(modalName);
 
-    lastTrigger = button;
+  if (!modal) {
+   return;
+  }
 
-    const modalName = button.dataset.modal + "Modal";
-    const modal = document.getElementById(modalName);
+  modal.hidden = false;
 
-    if (!modal) {
-      return;
-    }
+  const closeButton = modal.querySelector(".close-button");
 
-    modal.hidden = false;
-
-    const closeButton = modal.querySelector(".close-button");
-
-    if (closeButton) {
-      closeButton.focus();
-    }
-
-  });
-
+  if (closeButton) {
+   closeButton.focus();
+  }
+ });
 });
-
 
 function closeModal(modal) {
+ modal.hidden = true;
 
-  modal.hidden = true;
-
-  if (lastTrigger) {
-    lastTrigger.focus();
-  }
-
+ if (lastTrigger) {
+  lastTrigger.focus();
+ }
 }
 
-
 document.querySelectorAll("[data-close]").forEach(function(button) {
+ button.addEventListener("click", function() {
+  const modal = document.getElementById(button.dataset.close);
 
-  button.addEventListener("click", function() {
-
-    const modal = document.getElementById(button.dataset.close);
-
-    if (modal) {
-      closeModal(modal);
-    }
-
-  });
-
+  if (modal) {
+   closeModal(modal);
+  }
+ });
 });
-
 
 document.querySelectorAll(".modal").forEach(function(modal) {
-
-  modal.addEventListener("click", function(event) {
-
-    if (event.target === modal) {
-      closeModal(modal);
-    }
-
-  });
-
+ modal.addEventListener("click", function(event) {
+  if (event.target === modal) {
+   closeModal(modal);
+  }
+ });
 });
-
 
 document.addEventListener("keydown", function(event) {
-
-  if (event.key === "Escape") {
-
-    document.querySelectorAll(".modal").forEach(function(modal) {
-
-      if (!modal.hidden) {
-        closeModal(modal);
-      }
-
-    });
-
-  }
-
+ if (event.key === "Escape") {
+  document.querySelectorAll(".modal").forEach(function(modal) {
+   if (!modal.hidden) {
+    closeModal(modal);
+   }
+  });
+ }
 });
-
 </script>
 
 </body>
