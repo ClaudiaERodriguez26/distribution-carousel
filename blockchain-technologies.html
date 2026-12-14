@@ -5,93 +5,105 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Blockchain Technologies</title>
 
+<!-- LATO FONT FALLBACK -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
+
+/* GENERAL */
 * {
-  box-sizing: border-box;
+ box-sizing: border-box;
 }
 
+html,
 body {
-  margin: 0;
-  background: #ffffff;
-  color: #092522;
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 19px;
-  line-height: 1.55;
+ margin: 0;
+ padding: 0;
+ background: #ffffff;
+ color: #092522;
+ font-family: "Lato Extended", "Lato", Arial, sans-serif;
+ font-size: 19px;
+ line-height: 1.55;
+}
+
+button,
+a,
+summary {
+ font-family: inherit;
 }
 
 .page {
-  max-width: 1320px;
-  margin: 0 auto;
-  padding: 35px 42px 80px;
+ max-width: 1320px;
+ margin: 0 auto;
+ padding: 35px 42px 80px;
 }
 
-h1, h2, h3 {
-  line-height: 1.15;
-}
-
-h1, h2 {
-  font-family: "Arial Narrow", "Roboto Condensed", Arial, sans-serif;
+h1,
+h2,
+h3 {
+ font-family: "Lato Extended", "Lato", Arial, sans-serif;
+ line-height: 1.15;
 }
 
 h1 {
-  font-size: 52px;
-  color: #005437;
-  margin: 0;
+ font-size: 52px;
+ color: #005437;
+ margin: 0;
 }
 
 h2 {
-  font-size: 38px;
-  color: #005437;
-  margin: 65px 0 22px;
+ font-size: 38px;
+ color: #005437;
+ margin: 65px 0 22px;
 }
 
 h3 {
-  color: #005437;
-  font-size: 26px;
+ color: #005437;
+ font-size: 26px;
 }
 
 /* MAIN HEADING */
-
 .top {
-  border-left: 6px solid #b7dfcf;
-  padding: 18px 0 18px 35px;
-  margin-bottom: 20px;
+ border-left: 6px solid #b7dfcf;
+ padding: 18px 0 18px 35px;
+ margin-bottom: 20px;
 }
 
-/* BLOCKCHAIN IMAGE */
-
+/* BLOCKCHAIN BANNER */
 .hero {
-  display: block;
-  width: 100%;
-  height: auto;
-  background: #000000;
+ display: block;
+ width: 100%;
+ max-width: 1100px;
+ height: auto;
+ margin: 0 auto 35px;
 }
 
 /* THREE INTERACTIVE ILLUSTRATIONS */
-
 .triad {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
-  margin-top: 30px;
+ display: grid;
+ grid-template-columns: repeat(3, minmax(0, 1fr));
+ gap: 18px;
+ margin-top: 30px;
 }
 
 .concept {
-  display: flex;
-  flex-direction: column;
-  min-width: 0;
+ display: flex;
+ flex-direction: column;
+ min-width: 0;
 }
 
 .diagram {
-  height: 220px;
-  display: grid;
-  place-items: center;
+ height: 220px;
+ display: grid;
+ place-items: center;
 }
 
 .diagram svg {
-  width: 100%;
-  height: 100%;
-  max-width: 360px;
+ width: 100%;
+ height: 100%;
+ max-width: 360px;
 }
 
 .diagram line,
@@ -100,479 +112,367 @@ h3 {
 .diagram circle,
 .diagram ellipse,
 .diagram polyline {
-  stroke: #005437;
-  stroke-width: 4;
-  fill: none;
-  stroke-linecap: round;
-  stroke-linejoin: round;
+ stroke: #005437;
+ stroke-width: 4;
+ fill: none;
+ stroke-linecap: round;
+ stroke-linejoin: round;
 }
 
-/* GREEN BUTTONS */
-
+/* GREEN INTERACTIVE BUTTONS */
 .concept button {
-  background: #005437;
-  color: #ffffff;
-  border: none;
-  padding: 19px 20px;
-  font-size: 20px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  cursor: pointer;
-  text-align: left;
-  min-height: 72px;
+ background: #005437;
+ color: #ffffff;
+ border: none;
+ padding: 19px 20px;
+ font-size: 20px;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ cursor: pointer;
+ text-align: left;
+ min-height: 72px;
 }
 
 .concept button:hover {
-  background: #08714c;
+ background: #08714c;
 }
 
 .concept button:focus-visible {
-  outline: 3px solid #ed7934;
-  outline-offset: 2px;
+ outline: 3px solid #ed7934;
+ outline-offset: 2px;
 }
 
 .concept button span:last-child {
-  font-size: 29px;
+ font-size: 29px;
 }
 
-/* POP-UP WINDOW */
-
+/* POPUP */
 .modal[hidden] {
-  display: none;
+ display: none;
 }
 
 .modal {
-  position: fixed;
-  inset: 0;
-  background: rgba(0, 0, 0, 0.65);
-  z-index: 1000;
-  display: grid;
-  place-items: center;
-  padding: 18px;
+ position: fixed;
+ inset: 0;
+ background: rgba(0, 0, 0, 0.65);
+ z-index: 1000;
+ display: grid;
+ place-items: center;
+ padding: 18px;
 }
 
 .dialog {
-  background: #ffffff;
-  width: min(960px, 100%);
-  max-height: 90vh;
-  overflow-y: auto;
-  padding: 28px 30px;
-  color: #005437;
+ background: #ffffff;
+ width: min(960px, 100%);
+ max-height: 90vh;
+ overflow-y: auto;
+ padding: 28px 30px;
+ color: #005437;
 }
 
 .dialog h2 {
-  border: 4px solid #b8d8a6;
-  padding: 10px;
-  margin: 0 0 26px;
-  font-size: 44px;
+ border: 4px solid #b8d8a6;
+ padding: 10px;
+ margin: 0 0 26px;
+ font-size: 44px;
 }
 
 .dialog ul {
-  font-size: 22px;
-  line-height: 1.5;
+ font-size: 22px;
+ line-height: 1.5;
 }
 
 .close {
-  display: block;
-  margin: 30px auto 0;
-  border: none;
-  background: #f47721;
-  color: #ffffff;
-  font-size: 24px;
-  padding: 13px 35px;
-  cursor: pointer;
+ display: block;
+ margin: 30px auto 0;
+ border: none;
+ background: #f47721;
+ color: #ffffff;
+ font-size: 24px;
+ padding: 13px 35px;
+ cursor: pointer;
 }
 
 /* CONTENT SECTIONS */
-
 .cols {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 45px;
-  align-items: start;
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 45px;
+ align-items: start;
 }
 
 .bullets {
-  padding-left: 27px;
+ padding-left: 27px;
 }
 
 .bullets li {
-  margin: 8px 0;
+ margin: 8px 0;
 }
 
 .panel {
-  background: #f2f8f5;
-  padding: 22px;
-  border-left: 5px solid #b7dfcf;
+ background: #f2f8f5;
+ padding: 22px;
+ border-left: 5px solid #b7dfcf;
 }
 
 .flow {
-  display: flex;
-  gap: 10px;
-  align-items: center;
-  justify-content: center;
-  flex-wrap: wrap;
-  padding: 20px 0;
+ display: flex;
+ gap: 10px;
+ align-items: center;
+ justify-content: center;
+ flex-wrap: wrap;
+ padding: 20px 0;
 }
 
 .flow .box {
-  padding: 14px 18px;
-  background: #b7dfcf;
-  text-align: center;
+ padding: 14px 18px;
+ background: #b7dfcf;
+ text-align: center;
 }
 
 .flow .arrow {
-  color: #005437;
-  font-size: 30px;
+ color: #005437;
+ font-size: 30px;
 }
 
 .hash {
-  display: grid;
-  grid-template-columns: 100px 1fr;
-  gap: 12px;
+ display: grid;
+ grid-template-columns: 100px 1fr;
+ gap: 12px;
 }
 
 .hash .cell {
-  padding: 13px;
-  background: #b7dfcf;
-  font-size: 16px;
+ padding: 13px;
+ background: #b7dfcf;
+ font-size: 16px;
 }
 
 .comparison {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 32px;
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 32px;
 }
 
 .comparison article {
-  padding: 15px 22px;
-  background: #f8fbf9;
+ padding: 15px 22px;
+ background: #f8fbf9;
 }
 
 /* SUPPLY CHAIN */
-
 .supply {
-  overflow-x: auto;
+ overflow-x: auto;
 }
 
 .supply table {
-  width: 100%;
-  border-spacing: 7px;
-  min-width: 700px;
-  font-size: 16px;
+ width: 100%;
+ border-spacing: 7px;
+ min-width: 700px;
+ font-size: 16px;
 }
 
 .supply th {
-  background: #005437;
-  color: #ffffff;
-  padding: 12px;
+ background: #005437;
+ color: #ffffff;
+ padding: 12px;
 }
 
 .supply td {
-  background: #eeeeee;
-  padding: 14px;
-  vertical-align: middle;
+ background: #eeeeee;
+ padding: 14px;
+ vertical-align: middle;
 }
 
 .supply td:first-child {
-  background: #ffffff;
+ background: #ffffff;
 }
 
 /* WEB 3.0 */
-
 .webs {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 24px;
+ display: grid;
+ grid-template-columns: 1fr 1fr;
+ gap: 24px;
 }
 
 .webbox {
-  border: 1px solid #b7dfcf;
-  padding: 20px;
-  text-align: center;
+ border: 1px solid #b7dfcf;
+ padding: 20px;
+ text-align: center;
 }
 
 .webbox svg {
-  width: 100%;
-  height: 210px;
+ width: 100%;
+ height: 210px;
 }
 
 .webbox line,
 .webbox circle,
 .webbox rect {
-  stroke: #005437;
-  stroke-width: 3;
-  fill: #ffffff;
+ stroke: #005437;
+ stroke-width: 3;
+ fill: #ffffff;
 }
 
-<!-- RECOMMENDED READING -->
+/* BLOCKCHAIN FAILURES */
+.blockchain-failures {
+ width: 100%;
+ max-width: none;
+ margin: 0;
+ padding: 5px 0 0;
+}
 
-<div style="
-  background: #eeeeee;
-  padding: 28px;
-  margin: 25px 0;
-  display: flex;
-  align-items: stretch;
-  gap: 20px;
-  font-family: Arial, Helvetica, sans-serif;
-">
+/* RECOMMENDED READING */
+.recommended-reading {
+ background: #eeeeee;
+ padding: 28px;
+ margin: 25px 0;
+ display: flex;
+ align-items: stretch;
+ gap: 20px;
+}
 
-  <!-- BOOK ICON -->
+.reading-icon {
+ width: 220px;
+ min-width: 220px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ padding: 20px;
+ border-right: 5px solid #f47721;
+}
 
-  <div style="
-    width: 220px;
-    min-width: 220px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 20px;
-    border-right: 5px solid #f47721;
-  ">
+.reading-panel {
+ flex: 1;
+ min-width: 0;
+ background: #005437;
+ padding: 35px 38px;
+ color: #ffffff;
+}
 
-    <svg
-      width="155"
-      height="155"
-      viewBox="0 0 180 180"
-      role="img"
-      aria-label="Recommended reading book icon"
-      style="display: block;"
-    >
+.reading-panel h2 {
+ margin: 0 0 25px;
+ color: #ffffff;
+ font-size: 42px;
+ font-weight: 700;
+ line-height: 1.1;
+}
 
-      <g
-        fill="none"
-        stroke="#005437"
-        stroke-width="4"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      >
+.reading-panel p {
+ margin: 0 0 15px;
+ color: #ffffff;
+ font-size: 20px;
+ line-height: 1.45;
+}
 
-        <!-- LEFT PAGE -->
-        <path d="
-          M90 42
-          C70 23, 48 22, 28 27
-          L25 116
-          C49 111, 71 115, 90 131
-        "/>
+.reading-panel ul {
+ margin: 0;
+ padding-left: 35px;
+ color: #ffffff;
+ font-size: 20px;
+ line-height: 1.55;
+}
 
-        <!-- RIGHT PAGE -->
-        <path d="
-          M90 42
-          C110 23, 132 22, 152 27
-          L155 116
-          C131 111, 109 115, 90 131
-        "/>
+.reading-panel a {
+ color: #ff6c18;
+ text-decoration: underline;
+}
 
-        <!-- CENTER FOLD -->
-        <path d="M90 42 L90 131"/>
-
-        <!-- OUTER BOOK -->
-        <path d="
-          M18 39
-          L12 40
-          L9 131
-          C40 126, 66 132, 82 147
-          C87 153, 93 153, 98 147
-          C114 132, 140 126, 171 131
-          L168 40
-          L162 39
-        "/>
-
-      </g>
-
-    </svg>
-
-  </div>
-
-
-  <!-- DARK GREEN PANEL -->
-
-  <div style="
-    flex: 1;
-    min-width: 0;
-    background: #005437;
-    padding: 35px 38px;
-    color: #ffffff;
-  ">
-
-    <!-- HEADING -->
-
-    <h2 style="
-      margin: 0 0 25px;
-      color: #ffffff;
-      font-family: 'Arial Narrow', Impact, Arial, sans-serif;
-      font-size: 42px;
-      font-weight: 700;
-      line-height: 1.1;
-      letter-spacing: 0.3px;
-    ">
-      RECOMMENDED READING
-    </h2>
-
-
-    <!-- INTRODUCTION -->
-
-    <p style="
-      margin: 0 0 15px;
-      color: #ffffff;
-      font-size: 20px;
-      line-height: 1.45;
-    ">
-      To read more about these failures, please read
-      the following articles:
-    </p>
-
-
-    <!-- ARTICLE LINKS -->
-
-    <ul style="
-      margin: 0;
-      padding-left: 35px;
-      color: #ffffff;
-      font-size: 20px;
-      line-height: 1.55;
-    ">
-
-      <li>
-        <a
-          href="https://www.supplychaindive.com/news/Maersk-IBM-shut-down-TradeLens/637580/"
-          target="_blank"
-          rel="noopener noreferrer"
-          style="color: #ff6c18; text-decoration: underline;"
-        >
-          Maersk, IBM to Shut Down Blockchain Joint Venture TradeLens
-        </a>
-      </li>
-
-      <li>
-        <a
-          href="https://www.gtreview.com/news/top-stories/we-trade-calls-it-quits-after-running-out-of-cash/"
-          target="_blank"
-          rel="noopener noreferrer"
-          style="color: #ff6c18; text-decoration: underline;"
-        >
-          we.trade Calls it Quits After Running Out of Cash
-        </a>
-      </li>
-
-      <li>
-        <a
-          href="https://cointelegraph.com/news/tencent-backed-everledger-collapses-amid-lack-of-funding-report"
-          target="_blank"
-          rel="noopener noreferrer"
-          style="color: #ff6c18; text-decoration: underline;"
-        >
-          Tencent-backed Everledger Collapses Amid Lack of Funding: Report.
-        </a>
-      </li>
-
-      <li>
-        <a
-          href="https://www.wsj.com/articles/blockchain-fails-to-gain-traction-in-the-enterprise-11671057528"
-          target="_blank"
-          rel="noopener noreferrer"
-          style="color: #ff6c18; text-decoration: underline;"
-        >
-          Blockchain Fails to Gain Traction in the Enterprise.
-        </a>
-      </li>
-
-      <li>
-        <a
-          href="https://www.coindesk.com/business/2022/11/17/australian-securities-exchange-cancels-blockchain-based-clearing-system-at-168m-cost?_gl=1*111xw8z*_up*MQ..*_ga*MTYwMzA3MDE1Ny4xNzA4NTEwOTY0*_ga_VM3STRYVN8*MTcwODUxMDk2Mi4xLjAuMTcwODUxMDk2Mi4wLjAuMA"
-          target="_blank"
-          rel="noopener noreferrer"
-          style="color: #ff6c18; text-decoration: underline;"
-        >
-          Australian Securities Exchange Cancels Blockchain-Based
-          Clearing System at $168M Cost.
-        </a>
-      </li>
-
-      <li>
-        <a
-          href="https://www.gtreview.com/news/top-stories/marco-polo-brings-in-liquidators-as-funds-run-dry/"
-          target="_blank"
-          rel="noopener noreferrer"
-          style="color: #ff6c18; text-decoration: underline;"
-        >
-          Marco Polo Brings in Liquidators as Funds Run Dry.
-        </a>
-      </li>
-
-    </ul>
-
-  </div>
-
-</div>
-  
 /* EXPANDABLE LESSONS */
-
 .lessons details {
-  background: #eeeeee;
-  margin: 12px 0;
+ background: #eeeeee;
+ margin: 12px 0;
 }
 
 .lessons summary {
-  padding: 22px 25px;
-  cursor: pointer;
-  font-size: 20px;
+ padding: 22px 25px;
+ cursor: pointer;
+ font-size: 20px;
 }
 
 .lessons details p {
-  padding: 0 25px 22px;
+ padding: 0 25px 22px;
+}
+
+/* BACK BUTTON */
+.back-area {
+ display: flex;
+ justify-content: flex-end;
+ max-width: 1320px;
+ margin: 35px auto 40px;
+ padding: 0 42px;
+}
+
+.back-button {
+ display: inline-flex;
+ align-items: center;
+ justify-content: center;
+ gap: 18px;
+ background: #f47721;
+ color: #ffffff;
+ padding: 14px 28px;
+ min-width: 150px;
+ font-size: 22px;
+ text-decoration: none;
 }
 
 /* MOBILE */
-
 @media (max-width: 750px) {
 
-  .page {
-    padding: 20px 15px 45px;
-  }
+ .page {
+  padding: 20px 15px 45px;
+ }
 
-  h1 {
-    font-size: 36px;
-  }
+ h1 {
+  font-size: 36px;
+ }
 
-  h2 {
-    font-size: 30px;
-  }
+ h2 {
+  font-size: 30px;
+ }
 
-  .triad,
-  .cols,
-  .comparison,
-  .webs {
-    grid-template-columns: 1fr;
-  }
+ .triad,
+ .cols,
+ .comparison,
+ .webs {
+  grid-template-columns: 1fr;
+ }
 
-  .diagram {
-    height: 180px;
-  }
+ .diagram {
+  height: 180px;
+ }
 
-  .readings {
-    grid-template-columns: 55px 4px 1fr;
-    gap: 10px;
-    padding: 10px;
-  }
+ .dialog h2 {
+  font-size: 30px;
+ }
 
-  .book {
-    font-size: 40px;
-  }
+ .dialog ul {
+  font-size: 18px;
+ }
 
-  .readbox {
-    padding: 14px;
-  }
+ .recommended-reading {
+  flex-direction: column;
+ }
 
-  .dialog h2 {
-    font-size: 30px;
-  }
+ .reading-icon {
+  width: 100%;
+  min-width: 0;
+  border-right: none;
+  border-bottom: 5px solid #f47721;
+ }
 
-  .dialog ul {
-    font-size: 18px;
-  }
+ .reading-panel {
+  padding: 25px 20px;
+ }
 
+ .reading-panel h2 {
+  font-size: 30px;
+ }
+
+ .back-area {
+  padding: 0 15px;
+ }
 }
+
 </style>
 </head>
 
@@ -581,65 +481,40 @@ h3 {
 <main class="page">
 
 <!-- MAIN TITLE -->
-
 <header class="top">
-  <h1>Blockchain Technologies</h1>
+ <h1>Blockchain Technologies</h1>
 </header>
 
-<!-- BLOCKCHAIN NETWORK IMAGE -->
-
+<!-- NEW BLOCKCHAIN BANNER -->
 <img
-  src="blockchain-network.png"
-  alt="Blockchain network illustration"
-  style="
-    display: block;
-    width: 100%;
-    max-width: 1100px;
-    height: 400px;
-    object-fit: cover;
-    margin: 0 auto 35px;
-  "
->
-
+ class="hero"
+ src="Blockchain Tecnologies Banner.png"
+ alt="Blockchain network illustration"
+/>
 
 <!-- WHAT IS BLOCKCHAIN -->
-
 <section>
 
 <h2>What Is Blockchain?</h2>
-  <!-- CLICK ARROW -->
 
-<div style="
-  width: 100%;
-  text-align: center;
-  margin: 15px 0 20px;
-">
-
-  <img
-    src="click-arrow.png"
-    alt="Click the interactive illustrations below"
-    style="
-      display: block;
-      width: 75px;
-      height: 75px;
-      object-fit: contain;
-      margin: 0 auto;
-    "
-  />
-
+<!-- CLICK ARROW -->
+<div style="width:100%; text-align:center; margin:15px 0 20px;">
+ <img
+  src="click-arrow.png"
+  alt="Click the interactive illustrations below"
+  style="display:block; width:75px; height:75px; object-fit:contain; margin:0 auto;"
+ />
 </div>
 
 <div class="triad">
 
 <!-- DECENTRALIZED -->
-
 <div class="concept">
 
 <div class="diagram">
-
 <svg viewBox="0 0 320 210"
-     role="img"
-     aria-label="Six interconnected participants">
+ role="img"
+ aria-label="Six interconnected participants">
 
 <line x1="60" y1="130" x2="110" y2="45"/>
 <line x1="110" y1="45" x2="240" y2="45"/>
@@ -654,11 +529,11 @@ h3 {
 
 <defs>
 <g id="person">
-  <ellipse cx="0" cy="0" rx="15" ry="20"/>
-  <path d="M-15 18 L-29 27 L-33 53
-           L33 53 L29 27 L15 18
-           M-6 21 L0 32 L6 21
-           M0 32 L-7 47 L0 53 L7 47 Z"/>
+ <ellipse cx="0" cy="0" rx="15" ry="20"/>
+ <path d="M-15 18 L-29 27 L-33 53
+ L33 53 L29 27 L15 18
+ M-6 21 L0 32 L6 21
+ M0 32 L-7 47 L0 53 L7 47 Z"/>
 </g>
 </defs>
 
@@ -670,34 +545,31 @@ h3 {
 <use href="#person" transform="translate(155 145) scale(.65)"/>
 
 </svg>
-
 </div>
 
 <button type="button" data-modal="decentralized">
-  Decentralized
-  <span>+</span>
+ Decentralized
+ <span>+</span>
 </button>
 
 </div>
 
 <!-- PEER TO PEER -->
-
 <div class="concept">
 
 <div class="diagram">
-
 <svg viewBox="0 0 320 210"
-     role="img"
-     aria-label="Four participants connected in a diamond network">
+ role="img"
+ aria-label="Four participants connected in a diamond network">
 
 <polyline points="160,40 260,112 160,183 60,112 160,40"/>
 
 <defs>
 <g id="peer">
-  <circle cx="0" cy="0" r="16"/>
-  <path d="M-16 18 L-28 28 L-30 48
-           L30 48 L28 28 L16 18
-           M0 20 L-5 32 L0 44 L5 32 Z"/>
+ <circle cx="0" cy="0" r="16"/>
+ <path d="M-16 18 L-28 28 L-30 48
+ L30 48 L28 28 L16 18
+ M0 20 L-5 32 L0 44 L5 32 Z"/>
 </g>
 </defs>
 
@@ -707,32 +579,29 @@ h3 {
 <use href="#peer" transform="translate(160 156) scale(.7)"/>
 
 </svg>
-
 </div>
 
 <button type="button" data-modal="peer">
-  Peer-to-peer
-  <span>+</span>
+ Peer-to-peer
+ <span>+</span>
 </button>
 
 </div>
 
 <!-- DISTRIBUTED -->
-
 <div class="concept">
 
 <div class="diagram">
-
 <svg viewBox="0 0 320 210"
-     role="img"
-     aria-label="Three interconnected computers">
+ role="img"
+ aria-label="Three interconnected computers">
 
 <polyline points="160,68 65,170 255,170 160,68"/>
 
 <defs>
 <g id="laptop">
-  <rect x="-33" y="-28" width="66" height="48" rx="2"/>
-  <path d="M-39 22 L39 22 L45 31 L-45 31 Z"/>
+ <rect x="-33" y="-28" width="66" height="48" rx="2"/>
+ <path d="M-39 22 L39 22 L45 31 L-45 31 Z"/>
 </g>
 </defs>
 
@@ -741,329 +610,162 @@ h3 {
 <use href="#laptop" transform="translate(255 165) scale(.85)"/>
 
 </svg>
-
 </div>
 
 <button type="button" data-modal="distributed">
-  Distributed
-  <span>+</span>
+ Distributed
+ <span>+</span>
 </button>
 
 </div>
 
 </div>
-
 </section>
 
 <!-- DISTRIBUTED SYSTEM FEATURES -->
+<section style="margin-top:70px;">
 
-<!-- DISTRIBUTED SYSTEM FEATURES -->
+<h2 style="color:#005437; font-size:38px; margin:0 0 45px;">
+ Distributed System Features
+</h2>
 
-<section style="margin-top: 70px;">
+<div style="display:grid; grid-template-columns:1fr 1fr; gap:55px; align-items:start;">
 
-  <h2 style="
-    color: #005437;
-    font-size: 38px;
-    margin: 0 0 45px;
-    background: transparent;
-  ">
-    Distributed System Features
-  </h2>
+<!-- LEFT COLUMN -->
+<div>
 
-  <div style="
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 55px;
-    align-items: start;
-  ">
+<ul style="font-size:22px; line-height:1.55; padding-left:35px; margin:0;">
+ <li>Traceability</li>
+ <li>Public ledger</li>
+ <li>Accountability</li>
+ <li>Private keys</li>
+ <li>Proof of origin</li>
+ <li>End-to-end documentation</li>
+</ul>
 
-    <!-- LEFT COLUMN -->
-
-    <div>
-
-      <ul style="
-        font-size: 22px;
-        line-height: 1.55;
-        padding-left: 35px;
-        margin: 0;
-      ">
-        <li>Traceability</li>
-        <li>Public ledger</li>
-        <li>Accountability</li>
-        <li>Private keys</li>
-        <li>Proof of origin</li>
-        <li>End-to-end documentation</li>
-      </ul>
-
-  <!-- SMART CONTRACT -->
-
-<div style="margin-top: 180px; text-align: center;">
-
-  <img
-    src="smart-contract.png"
-    alt="Smart contract process showing parties, a smart contract, and execution"
-    style="
-      display: block;
-      width: 100%;
-      max-width: 600px;
-      height: auto;
-      margin: 0 auto;
-    "
-  />
-
+<!-- SMART CONTRACT -->
+<div style="margin-top:180px; text-align:center;">
+ <img
+  src="smart-contract.png"
+  alt="Smart contract process showing parties, a smart contract, and execution"
+  style="display:block; width:100%; max-width:600px; height:auto; margin:0 auto;"
+ />
 </div>
 
 </div>
 
 <!-- RIGHT COLUMN -->
+<div>
 
+<!-- SHA-256 DIAGRAM -->
+<div style="display:flex; flex-direction:column; gap:0; max-width:510px; margin:0 auto;">
 
-    <!-- RIGHT COLUMN -->
+<!-- BLOCK 1 -->
+<div style="display:grid; grid-template-columns:120px 60px 1fr; align-items:center;">
+ <div style="background:#b7dfcf; padding:25px 12px; text-align:center; font-size:22px;">
+  SHA<br>256
+ </div>
+ <div style="color:#005437; font-size:48px; text-align:center;">➜</div>
+ <div style="background:#b7dfcf; padding:25px 15px; font-size:17px;">
+  hash 62f51643c1...<br>
+  count 510144806912
+ </div>
+</div>
 
-    <div>
+<div style="margin-left:35px; color:#005437; font-size:58px; line-height:1.2;">↓</div>
 
-      <!-- SHA-256 DIAGRAM -->
+<!-- BLOCK 2 -->
+<div style="display:grid; grid-template-columns:120px 60px 1fr; align-items:center;">
+ <div style="background:#b7dfcf; padding:25px 12px; text-align:center; font-size:22px;">
+  SHA<br>256
+ </div>
+ <div style="color:#005437; font-size:48px; text-align:center;">➜</div>
+ <div style="background:#b7dfcf; padding:25px 15px; font-size:17px;">
+  hash 3d039ef62e...<br>
+  count 510145855488
+ </div>
+</div>
 
-      <div style="
-        display: flex;
-        flex-direction: column;
-        gap: 0;
-        max-width: 510px;
-        margin: 0 auto;
-      ">
+<div style="margin-left:35px; color:#005437; font-size:58px; line-height:1.2;">↓</div>
 
-        <!-- BLOCK 1 -->
+<!-- BLOCK 3 -->
+<div style="display:grid; grid-template-columns:120px 60px 1fr; align-items:center;">
+ <div style="background:#b7dfcf; padding:25px 12px; text-align:center; font-size:22px;">
+  SHA<br>256
+ </div>
+ <div style="color:#005437; font-size:48px; text-align:center;">➜</div>
+ <div style="background:#b7dfcf; padding:25px 15px; font-size:17px;">
+  hash c43d862d88...<br>
+  count 510146904064
+ </div>
+</div>
 
-        <div style="
-          display: grid;
-          grid-template-columns: 120px 60px 1fr;
-          align-items: center;
-        ">
+</div>
 
-          <div style="
-            background: #b7dfcf;
-            padding: 25px 12px;
-            text-align: center;
-            font-size: 22px;
-          ">
-            SHA<br>256
-          </div>
+<!-- FRAMEWORK FEATURES -->
+<ul style="margin-top:45px; font-size:22px; line-height:1.55; padding-left:35px;">
+ <li>Distributed virtual machine</li>
+ <li>EVM framework</li>
+ <li>Substrate framework</li>
+ <li>On-chain computation</li>
+ <li>Custom applications</li>
+</ul>
 
-          <div style="
-            color: #005437;
-            font-size: 48px;
-            text-align: center;
-          ">
-            ➜
-          </div>
-
-          <div style="
-            background: #b7dfcf;
-            padding: 25px 15px;
-            font-size: 17px;
-          ">
-            hash 62f51643c1...<br>
-            count 510144806912
-          </div>
-
-        </div>
-
-        <!-- DOWN ARROW -->
-
-        <div style="
-          margin-left: 35px;
-          color: #005437;
-          font-size: 58px;
-          line-height: 1.2;
-        ">
-          ↓
-        </div>
-
-        <!-- BLOCK 2 -->
-
-        <div style="
-          display: grid;
-          grid-template-columns: 120px 60px 1fr;
-          align-items: center;
-        ">
-
-          <div style="
-            background: #b7dfcf;
-            padding: 25px 12px;
-            text-align: center;
-            font-size: 22px;
-          ">
-            SHA<br>256
-          </div>
-
-          <div style="
-            color: #005437;
-            font-size: 48px;
-            text-align: center;
-          ">
-            ➜
-          </div>
-
-          <div style="
-            background: #b7dfcf;
-            padding: 25px 15px;
-            font-size: 17px;
-          ">
-            hash 3d039ef62e...<br>
-            count 510145855488
-          </div>
-
-        </div>
-
-        <!-- DOWN ARROW -->
-
-        <div style="
-          margin-left: 35px;
-          color: #005437;
-          font-size: 58px;
-          line-height: 1.2;
-        ">
-          ↓
-        </div>
-
-        <!-- BLOCK 3 -->
-
-        <div style="
-          display: grid;
-          grid-template-columns: 120px 60px 1fr;
-          align-items: center;
-        ">
-
-          <div style="
-            background: #b7dfcf;
-            padding: 25px 12px;
-            text-align: center;
-            font-size: 22px;
-          ">
-            SHA<br>256
-          </div>
-
-          <div style="
-            color: #005437;
-            font-size: 48px;
-            text-align: center;
-          ">
-            ➜
-          </div>
-
-          <div style="
-            background: #b7dfcf;
-            padding: 25px 15px;
-            font-size: 17px;
-          ">
-            hash c43d862d88...<br>
-            count 510146904064
-          </div>
-
-        </div>
-
-      </div>
-
-      <!-- FRAMEWORK FEATURES -->
-
-      <ul style="
-        margin-top: 45px;
-        font-size: 22px;
-        line-height: 1.55;
-        padding-left: 35px;
-      ">
-
-        <li>Distributed virtual machine</li>
-        <li>EVM framework</li>
-        <li>Substrate framework</li>
-        <li>On-chain computation</li>
-        <li>Custom applications</li>
-
-      </ul>
-
-    </div>
-
-  </div>
-
+</div>
+</div>
 </section>
-<!-- BLOCKCHAIN VS ERP -->
 
+<!-- BLOCKCHAIN VS ERP -->
 <section class="comparison">
 
 <article>
-
 <h2>Blockchain vs. ERP Systems</h2>
-
 <ul class="bullets">
-  <li>Data integrity</li>
-  <li>Smart contracts</li>
-  <li>State proofs and fraud detection</li>
-  <li>Proof of Stake</li>
-  <li>Proof of Work</li>
-  <li>Immutable records</li>
+ <li>Data integrity</li>
+ <li>Smart contracts</li>
+ <li>State proofs and fraud detection</li>
+ <li>Proof of Stake</li>
+ <li>Proof of Work</li>
+ <li>Immutable records</li>
 </ul>
-
 </article>
 
 <article>
-
 <h2>Private Blockchains</h2>
-
 <ul class="bullets">
-  <li>Secure access</li>
-  <li>Permissioned participation</li>
-  <li>Customizable consensus mechanisms</li>
-  <li>Interoperability</li>
-  <li>Tokenization</li>
-  <li>Scalable architecture</li>
+ <li>Secure access</li>
+ <li>Permissioned participation</li>
+ <li>Customizable consensus mechanisms</li>
+ <li>Interoperability</li>
+ <li>Tokenization</li>
+ <li>Scalable architecture</li>
 </ul>
-
 </article>
 
 </section>
 
 <!-- CONNECTING WITH SUPPLY CHAIN -->
+<section style="margin-top:65px;">
 
-<section style="margin-top: 65px;">
+<h2 style="color:#005437; font-size:38px; margin:0 0 30px;">
+ Connecting with Supply Chain
+</h2>
 
-  <h2 style="
-    color: #005437;
-    font-size: 38px;
-    margin: 0 0 30px;
-  ">
-    Connecting With Supply Chain
-  </h2>
+<img
+ src="supply-chain-part1.png"
+ alt="Supply chain comparison between conventional recordkeeping and blockchain, steps 1 through 4"
+ style="display:block; width:100%; height:auto; margin:0;"
+/>
 
-  <!-- PART 1: STEPS 1–4 -->
-
-  <img
-    src="supply-chain-part1.png"
-    alt="Supply chain comparison between conventional recordkeeping and blockchain, steps 1 through 4"
-    style="
-      display: block;
-      width: 100%;
-      height: auto;
-      margin: 0;
-    "
-  />
-
-  <!-- PART 2: STEPS 5–6 -->
-
-  <img
-    src="supply-chain-part2.png"
-    alt="Supply chain comparison between conventional recordkeeping and blockchain, steps 5 and 6"
-    style="
-      display: block;
-      width: 100%;
-      height: auto;
-      margin: 0;
-    "
-  />
+<img
+ src="supply-chain-part2.png"
+ alt="Supply chain comparison between conventional recordkeeping and blockchain, steps 5 and 6"
+ style="display:block; width:100%; height:auto; margin:0;"
+/>
 
 </section>
 
 <!-- BLOCKCHAIN AND WEB 3.0 -->
-
 <section>
 
 <h2>Blockchain and Web 3.0</h2>
@@ -1080,314 +782,224 @@ applications through distributed records,
 programmable transactions, and decentralized networks.
 </p>
 
-<!-- WEB 2.0 AND WEB 3.0 NETWORK DIAGRAM -->
-
-<div style="
-  width: 100%;
-  margin: 0 auto 5px;
-  text-align: center;
-">
-
-  <img
-    src="web2-web3-network.png"
-    alt="Web 2.0 centralized and Web 3.0 decentralized networks"
-    style="
-      display: block;
-      width: 75%;
-      max-width: 900px;
-      height: auto;
-      margin: 0 auto;
-    "
-  />
-
+<div style="width:100%; margin:0 auto 5px; text-align:center;">
+ <img
+  src="web2-web3-network.png"
+  alt="Web 2.0 centralized and Web 3.0 decentralized networks"
+  style="display:block; width:75%; max-width:900px; height:auto; margin:0 auto;"
+ />
 </div>
 
 </section>
 
 <!-- BLOCKCHAIN FAILURES -->
-
 <section>
 
-<div style="
-  max-width: 1050px;
-  margin: 0 auto;
-  padding-top: 5px;
-">
+<div class="blockchain-failures">
 
-  <h2 style="
-    color: #005437;
-    font-size: 38px;
-    margin: 15px 0 25px;
-  ">
-    Blockchain Failures
-  </h2>
+<h2 style="color:#005437; font-size:38px; margin:15px 0 25px;">
+ Blockchain Failures
+</h2>
 
-  <p style="
-    font-size: 19px;
-    line-height: 1.55;
-    margin: 0 0 20px;
-  ">
-    Although blockchain technology has brought
-    transformative changes through decentralization,
-    transparency, and security, its development
-    has also experienced setbacks and failures.
-  </p>
+<p style="font-size:19px; line-height:1.55; margin:0 0 20px;">
+ Although blockchain technology has brought
+ transformative changes through decentralization,
+ transparency, and security, its development
+ has also experienced setbacks and failures.
+</p>
 
-  <p style="
-    font-size: 19px;
-    line-height: 1.55;
-    margin: 0;
-  ">
-    Examples of blockchain ventures that have
-    experienced challenges include TradeLens,
-    we.trade, Everledger, Walmart, FTX,
-    the Australian Securities Exchange,
-    and Marco Polo.
-  </p>
+<p style="font-size:19px; line-height:1.55; margin:0;">
+ Examples of blockchain ventures that have
+ experienced challenges include TradeLens,
+ we.trade, Everledger, Walmart, FTX,
+ the Australian Securities Exchange,
+ and Marco Polo.
+</p>
 
 </div>
 
 <!-- RECOMMENDED READING -->
+<div class="recommended-reading">
 
-<div style="background:#eeeeee; padding:28px; margin:25px 0; display:flex; align-items:stretch; gap:20px; font-family:Arial,Helvetica,sans-serif;">
+<!-- BOOK ICON -->
+<div class="reading-icon">
 
-  <!-- BOOK ICON -->
-  <div style="width:220px; min-width:220px; display:flex; align-items:center; justify-content:center; padding:20px; border-right:5px solid #f47721;">
+<svg
+ width="155"
+ height="155"
+ viewBox="0 0 180 180"
+ role="img"
+ aria-label="Recommended reading book icon">
 
-    <svg width="155" height="155" viewBox="0 0 180 180"
-         role="img" aria-label="Recommended reading book icon">
+<g
+ fill="none"
+ stroke="#005437"
+ stroke-width="4"
+ stroke-linecap="round"
+ stroke-linejoin="round">
 
-      <g fill="none" stroke="#005437" stroke-width="4"
-         stroke-linecap="round" stroke-linejoin="round">
+<path d="M90 42 C70 23 48 22 28 27 L25 116 C49 111 71 115 90 131"/>
+<path d="M90 42 C110 23 132 22 152 27 L155 116 C131 111 109 115 90 131"/>
+<path d="M90 42 L90 131"/>
+<path d="M18 39 L12 40 L9 131 C40 126 66 132 82 147 C87 153 93 153 98 147 C114 132 140 126 171 131 L168 40 L162 39"/>
 
-        <path d="M90 42 C70 23 48 22 28 27 L25 116 C49 111 71 115 90 131"/>
-        <path d="M90 42 C110 23 132 22 152 27 L155 116 C131 111 109 115 90 131"/>
-        <path d="M90 42 L90 131"/>
-        <path d="M18 39 L12 40 L9 131 C40 126 66 132 82 147 C87 153 93 153 98 147 C114 132 140 126 171 131 L168 40 L162 39"/>
-
-      </g>
-    </svg>
-
-  </div>
-
-  <!-- GREEN PANEL -->
-  <div style="flex:1; min-width:0; background:#005437; padding:35px 38px; color:#ffffff;">
-
-    <h2 style="margin:0 0 25px; color:#ffffff; font-family:'Arial Narrow',Impact,Arial,sans-serif; font-size:42px; font-weight:700; line-height:1.1;">
-      RECOMMENDED READING
-    </h2>
-
-    <p style="margin:0 0 15px; color:#ffffff; font-size:20px; line-height:1.45;">
-      To read more about these failures, please read the following articles:
-    </p>
-
-    <ul style="margin:0; padding-left:35px; color:#ffffff; font-size:20px; line-height:1.55;">
-
-      <li>
-        <a href="https://www.supplychaindive.com/news/Maersk-IBM-shut-down-TradeLens/637580/"
-           target="_blank" rel="noopener noreferrer"
-           style="color:#ff6c18; text-decoration:underline;">
-          Maersk, IBM to Shut Down Blockchain Joint Venture TradeLens
-        </a>
-      </li>
-
-      <li>
-        <a href="https://www.gtreview.com/news/top-stories/we-trade-calls-it-quits-after-running-out-of-cash/"
-           target="_blank" rel="noopener noreferrer"
-           style="color:#ff6c18; text-decoration:underline;">
-          we.trade Calls it Quits After Running Out of Cash
-        </a>
-      </li>
-
-      <li>
-        <a href="https://cointelegraph.com/news/tencent-backed-everledger-collapses-amid-lack-of-funding-report"
-           target="_blank" rel="noopener noreferrer"
-           style="color:#ff6c18; text-decoration:underline;">
-          Tencent-backed Everledger Collapses Amid Lack of Funding: Report.
-        </a>
-      </li>
-
-      <li>
-        <a href="https://www.wsj.com/articles/blockchain-fails-to-gain-traction-in-the-enterprise-11671057528"
-           target="_blank" rel="noopener noreferrer"
-           style="color:#ff6c18; text-decoration:underline;">
-          Blockchain Fails to Gain Traction in the Enterprise.
-        </a>
-      </li>
-
-      <li>
-        <a href="https://www.coindesk.com/business/2022/11/17/australian-securities-exchange-cancels-blockchain-based-clearing-system-at-168m-cost?_gl=1*111xw8z*_up*MQ..*_ga*MTYwMzA3MDE1Ny4xNzA4NTEwOTY0*_ga_VM3STRYVN8*MTcwODUxMDk2Mi4xLjAuMTcwODUxMDk2Mi4wLjAuMA"
-           target="_blank" rel="noopener noreferrer"
-           style="color:#ff6c18; text-decoration:underline;">
-          Australian Securities Exchange Cancels Blockchain-Based Clearing System at $168M Cost.
-        </a>
-      </li>
-
-      <li>
-        <a href="https://www.gtreview.com/news/top-stories/marco-polo-brings-in-liquidators-as-funds-run-dry/"
-           target="_blank" rel="noopener noreferrer"
-           style="color:#ff6c18; text-decoration:underline;">
-          Marco Polo Brings in Liquidators as Funds Run Dry.
-        </a>
-      </li>
-
-    </ul>
-
-  </div>
+</g>
+</svg>
 
 </div>
-  
-<!-- LESSONS -->
+
+<!-- GREEN PANEL -->
+<div class="reading-panel">
+
+<h2>RECOMMENDED READING</h2>
+
+<p>
+ To read more about these failures, please read
+ the following articles:
+</p>
+
+<ul>
+
+<li>
+<a
+ href="https://www.supplychaindive.com/news/Maersk-IBM-shut-down-TradeLens/637580/"
+ target="_blank"
+ rel="noopener noreferrer">
+ Maersk, IBM to Shut Down Blockchain Joint Venture TradeLens
+</a>
+</li>
+
+<li>
+<a
+ href="https://www.gtreview.com/news/top-stories/we-trade-calls-it-quits-after-running-out-of-cash/"
+ target="_blank"
+ rel="noopener noreferrer">
+ we.trade Calls it Quits After Running Out of Cash
+</a>
+</li>
+
+<li>
+<a
+ href="https://cointelegraph.com/news/tencent-backed-everledger-collapses-amid-lack-of-funding-report"
+ target="_blank"
+ rel="noopener noreferrer">
+ Tencent-backed Everledger Collapses Amid Lack of Funding: Report.
+</a>
+</li>
+
+<li>
+<a
+ href="https://www.wsj.com/articles/blockchain-fails-to-gain-traction-in-the-enterprise-11671057528"
+ target="_blank"
+ rel="noopener noreferrer">
+ Blockchain Fails to Gain Traction in the Enterprise.
+</a>
+</li>
+
+<li>
+<a
+ href="https://www.coindesk.com/business/2022/11/17/australian-securities-exchange-cancels-blockchain-based-clearing-system-at-168m-cost?_gl=1*111xw8z*_up*MQ..*_ga*MTYwMzA3MDE1Ny4xNzA4NTEwOTY0*_ga_VM3STRYVN8*MTcwODUxMDk2Mi4xLjAuMTcwODUxMDk2Mi4wLjAuMA"
+ target="_blank"
+ rel="noopener noreferrer">
+ Australian Securities Exchange Cancels Blockchain-Based
+ Clearing System at $168M Cost.
+</a>
+</li>
+
+<li>
+<a
+ href="https://www.gtreview.com/news/top-stories/marco-polo-brings-in-liquidators-as-funds-run-dry/"
+ target="_blank"
+ rel="noopener noreferrer">
+ Marco Polo Brings in Liquidators as Funds Run Dry.
+</a>
+</li>
+
+</ul>
+
+</div>
+</div>
 
 <!-- LESSONS FROM BLOCKCHAIN FAILURES -->
+<div style="margin-top:45px;">
 
-<div style="margin-top: 45px;">
+<p style="font-size:23px; line-height:1.5; margin:0 0 35px; color:#092522;">
+ From the early enterprise Blockchain failures,
+ two key lessons have emerged:
+</p>
 
-  <p style="
-    font-size: 23px;
-    line-height: 1.5;
-    margin: 0 0 35px;
-    color: #092522;
-  ">
-    From the early enterprise Blockchain failures,
-    two key lessons have emerged:
-  </p>
+<!-- CLICK ARROW -->
+<div style="text-align:center; margin:15px 0 25px;">
+ <img
+  src="click-arrow.png"
+  alt="Click to explore the lessons"
+  style="display:block; width:85px; height:85px; object-fit:contain; margin:0 auto;"
+ />
+</div>
 
-  <!-- POINTER ICON -->
+<!-- LESSON 1 -->
+<details style="margin-bottom:20px;">
 
-  <div style="
-    text-align: center;
-    font-size: 44px;
-    color: #f47721;
-    margin: 20px 0 35px;
-  ">
- <!-- CLICK ARROW ICON -->
+<summary style="background:#eeeeee; color:#005437; padding:28px 30px; font-size:22px; line-height:1.4; cursor:pointer;">
+ Lesson 1: Private networks governed by a single entity
+ do not score well
+</summary>
 
-<div style="
-  text-align: center;
-  margin: 15px 0 25px;
-">
+<div style="background:#ffffff; border:3px solid #acd49d; padding:15px 25px; margin:15px 15px 0;">
 
-  <img
-    src="click-arrow.png"
-    alt="Click to explore the lessons"
-    style="
-      display: block;
-      width: 85px;
-      height: 85px;
-      object-fit: contain;
-      margin: 0 auto;
-    "
-  />
+<ul style="margin:0; padding-left:30px; color:#092522; font-size:21px; line-height:1.55;">
 
-  </div>
+<li>
+ Many private networks ran out of money
+ or experienced a lack of ROI.
+</li>
 
-  <!-- LESSON 1 -->
+<li>
+ Other ecosystem partners did not value
+ or trust the solution and feared vendor lock-in.
+</li>
 
-  <details style="margin-bottom: 20px;">
+<li>
+ Incompatibility among isolated private networks
+ reduces competitiveness.
+</li>
 
-    <summary style="
-      background: #eeeeee;
-      color: #005437;
-      padding: 28px 30px;
-      font-size: 22px;
-      line-height: 1.4;
-      cursor: pointer;
-    ">
-      Lesson 1: Private networks governed by a single entity
-      do not score well
-    </summary>
+</ul>
+</div>
+</details>
 
-    <div style="
-      background: #ffffff;
-      border: 3px solid #acd49d;
-      padding: 15px 25px;
-      margin: 15px 15px 0;
-    ">
+<!-- LESSON 2 -->
+<details>
 
-      <ul style="
-        margin: 0;
-        padding-left: 30px;
-        color: #092522;
-        font-size: 21px;
-        line-height: 1.55;
-      ">
+<summary style="background:#eeeeee; color:#005437; padding:28px 30px; font-size:22px; line-height:1.4; cursor:pointer;">
+ Lesson 2: Private networks governed by consortia work
+ well for learning and exploring but not for live
+ production systems
+</summary>
 
-        <li>
-          Many private networks ran out of money
-          or experienced a lack of ROI.
-        </li>
+<div style="background:#ffffff; border:3px solid #acd49d; padding:15px 25px; margin:15px 15px 0;">
 
-        <li>
-          Other ecosystem partners did not value
-          or trust the solution and feared vendor lock-in.
-        </li>
+<ul style="margin:0; padding-left:30px; color:#092522; font-size:21px; line-height:1.55;">
 
-        <li>
-          Incompatibility among isolated private networks
-          reduces competitiveness.
-        </li>
+<li>
+ Proof of concepts (POCs) only require a
+ memorandum of understanding (MOU) to establish
+ terms and conditions for any collaboration.
+</li>
 
-      </ul>
+<li>
+ Live production systems need legal and IP
+ governance frameworks.
+</li>
 
-    </div>
+<li>
+ Only 16% of POCs were ever implemented
+ as a production application (Gupta et al., 2020).
+</li>
 
-  </details>
-
-
-  <!-- LESSON 2 -->
-
-  <details>
-
-    <summary style="
-      background: #eeeeee;
-      color: #005437;
-      padding: 28px 30px;
-      font-size: 22px;
-      line-height: 1.4;
-      cursor: pointer;
-    ">
-      Lesson 2: Private networks governed by consortia work
-      well for learning and exploring but not for live
-      production systems
-    </summary>
-
-    <div style="
-      background: #ffffff;
-      border: 3px solid #acd49d;
-      padding: 15px 25px;
-      margin: 15px 15px 0;
-    ">
-
-      <ul style="
-        margin: 0;
-        padding-left: 30px;
-        color: #092522;
-        font-size: 21px;
-        line-height: 1.55;
-      ">
-
-        <li>
-          Proof of concepts (POCs) only require a
-          memorandum of understanding (MOU) to establish
-          terms and conditions for any collaboration.
-        </li>
-
-        <li>
-          Live production systems need legal and IP
-          governance frameworks.
-        </li>
-
-        <li>
-          Only 16% of POCs were ever implemented
-          as a production application (Gupta et al., 2020).
-        </li>
-
-      </ul>
-
-    </div>
-
-  </details>
+</ul>
+</div>
+</details>
 
 </div>
 
@@ -1395,57 +1007,67 @@ programmable transactions, and decentralized networks.
 
 </main>
 
-<!-- INTERACTIVE POP-UP -->
-
+<!-- INTERACTIVE POPUP -->
 <div class="modal" id="modal" hidden>
 
-<div class="dialog"
-     role="dialog"
-     aria-modal="true"
-     aria-labelledby="modalTitle">
+<div
+ class="dialog"
+ role="dialog"
+ aria-modal="true"
+ aria-labelledby="modalTitle">
 
 <h2 id="modalTitle"></h2>
 
 <ul id="modalPoints"></ul>
 
-<button type="button"
-        class="close"
-        id="closeModal">
-  Close
+<button
+ type="button"
+ class="close"
+ id="closeModal">
+ Close
 </button>
 
 </div>
+</div>
+
+<!-- BACK TO CANVAS -->
+<div class="back-area">
+
+<a
+ class="back-button"
+ href="https://miami.instructure.com/courses/1873/pages/demand-chain-digitization-and-internet-of-things-iot">
+
+<span>Back</span>
+<span style="font-size:30px;">↶</span>
+
+</a>
 
 </div>
 
 <script>
 
 const content = {
-
-  decentralized: {
-    title: "Decentralized",
-    points: [
-      "Control and power are not held by a single entity. Instead, they are distributed among multiple participants.",
-      "If one node fails, the network may continue operating when sufficient healthy nodes remain."
-    ]
-  },
-
-  peer: {
-    title: "Peer-to-peer",
-    points: [
-      "Participants can exchange data or value directly with one another.",
-      "Blockchain protocols can support trusted transactions between parties who do not know one another, subject to network rules and safeguards."
-    ]
-  },
-
-  distributed: {
-    title: "Distributed",
-    points: [
-      "Data is distributed among network nodes, including computers or storage systems.",
-      "Replication and verification can help detect tampering and preserve integrity when an individual node is compromised."
-    ]
-  }
-
+ decentralized: {
+  title: "Decentralized",
+  points: [
+   "Control and power are not held by a single entity. Instead, they are distributed among multiple participants.",
+   "If one node fails, the network may continue operating when sufficient healthy nodes remain."
+  ]
+ },
+ peer: {
+  title: "Peer-to-peer",
+  points: [
+   "Participants can exchange data or value directly with one another.",
+   "Blockchain protocols can support trusted transactions between parties who do not know one another, subject to network rules and safeguards."
+  ]
+ },
+ distributed: {
+  title: "Distributed",
+  points: [
+   "Data is distributed among network nodes, including computers or storage systems.",
+   "Replication and verification can help detect tampering and preserve integrity when an individual node is compromised."
+  ]
+ }
 };
 
 const modal = document.getElementById("modal");
@@ -1455,116 +1077,73 @@ const closeButton = document.getElementById("closeModal");
 
 let previousButton = null;
 
+/* OPEN POPUP */
 document.querySelectorAll("[data-modal]").forEach(function(button) {
 
-  button.addEventListener("click", function() {
+ button.addEventListener("click", function() {
 
-    previousButton = button;
+  previousButton = button;
 
-    const selected = content[button.dataset.modal];
+  const selected = content[button.dataset.modal];
 
-    title.textContent = selected.title;
+  if (!selected) {
+   return;
+  }
 
-    points.replaceChildren();
+  title.textContent = selected.title;
 
-    selected.points.forEach(function(text) {
+  points.replaceChildren();
 
-      const item = document.createElement("li");
+  selected.points.forEach(function(text) {
 
-      item.textContent = text;
+   const item = document.createElement("li");
 
-      points.appendChild(item);
+   item.textContent = text;
 
-    });
-
-    modal.hidden = false;
-
-    closeButton.focus();
+   points.appendChild(item);
 
   });
 
+  modal.hidden = false;
+
+  closeButton.focus();
+
+ });
+
 });
 
+/* CLOSE POPUP */
 function closeModal() {
 
-  modal.hidden = true;
+ modal.hidden = true;
 
-  if (previousButton) {
-    previousButton.focus();
-  }
+ if (previousButton) {
+  previousButton.focus();
+ }
 
 }
 
-closeButton.addEventListen<!-- CLICK ARROW -->
+closeButton.addEventListener("click", closeModal);
 
-<div style="
-  width: 100%;
-  text-align: center;
-  margin: 15px 0 20px;
-">
-
-  <img
-    src="click-arrow.png"
-    alt="Click the interactive illustrations below"
-    style="
-      display: block;
-      width: 75px;
-      height: 75px;
-      object-fit: contain;
-      margin: 0 auto;
-    "
-  />
-
-</div>er("click", closeModal);
-
+/* CLOSE BY CLICKING OUTSIDE */
 modal.addEventListener("click", function(event) {
 
-  if (event.target === modal) {
-    closeModal();
-  }
+ if (event.target === modal) {
+  closeModal();
+ }
 
 });
 
+/* CLOSE WITH ESCAPE */
 document.addEventListener("keydown", function(event) {
 
-  if (event.key === "Escape" && !modal.hidden) {
-    closeModal();
-  }
+ if (event.key === "Escape" && !modal.hidden) {
+  closeModal();
+ }
 
 });
 
 </script>
 
 </body>
-  <!-- BACK TO CANVAS BUTTON -->
-
-<div style="
-  display: flex;
-  justify-content: flex-end;
-  max-width: 1320px;
-  margin: 35px auto 40px;
-  padding: 0 42px;
-">
-
-  <a
-    href="https://miami.instructure.com/courses/1873/pages/demand-chain-digitization-and-internet-of-things-iot"
-    style="
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 18px;
-      background: #f47721;
-      color: #ffffff;
-      padding: 14px 28px;
-      min-width: 150px;
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 22px;
-      text-decoration: none;
-    "
-  >
-    <span>Back</span>
-    <span style="font-size: 30px;">↶</span>
-  </a>
-
-</div>
 </html>
